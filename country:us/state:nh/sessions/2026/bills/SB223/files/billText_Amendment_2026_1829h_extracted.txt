@@ -1,0 +1,41 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1829h
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Rep.See,Merr.26
+May4,2026
+2026-1829h
+07/05
+AmendmenttoSB223-FN
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relative valid photo identification for purposes of obtaining a ballot and relative to
+4 theproductionoflistsofcertainschoolsofhighereducation.
+5
+6 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+7
+8 1 ElectionProcedure;VotingProcedure;ObtainingaBallot. AmendRSA659:13,II(a)toreadas
+9 follows:
+10 II.(a) A valid photo identification shall show the name of the individual to whom the
+11 identification was issued, and the name shall substantially conform to the name in the individual's
+12 voterregistrationrecord;italsoshallshowaphotographoftheindividualtowhomtheidentification
+13 was issued. The photo identification shall also have an expiration date that has not been exceeded
+14 by a period of more than 5 years, except that a voter 65 years of age or older may use an otherwise
+15 qualified form of identification without regard to expiration date. [The] Only the following forms of
+16 identification bearing a photograph of the voter shall satisfy the identification requirements of
+17 paragraphI:
+18 2 Repeal. RSA 21-N:4, VII, relative to the duty of the commissioner of the department of
+19 educationtoprovidealistof certainschoolsoperatinginNewHampshiretothesecretaryofstate, is
+20 repealed.
+21 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+AmendmenttoSB223-FN
+-Page2-
+2026-1829h
+AMENDEDANALYSIS
+This bill requires that only the forms of identification listed in RSA 659:13, II(a) be used to
+satisfyvoteridentificationrequirements.

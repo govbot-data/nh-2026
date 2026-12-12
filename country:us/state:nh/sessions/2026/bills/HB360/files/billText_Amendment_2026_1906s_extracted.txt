@@ -1,0 +1,54 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1906s
+Media Type: application/pdf
+
+================================================================================
+
+Sen.Rochefort,Dist1
+Sen.Birdsell,Dist19
+May12,2026
+2026-1906s
+07/08
+FloorAmendmenttoHB360
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT prohibiting public schools from performing surgical procedures or prescribing
+4 pharmaceutical drugs, relative to licensing requirements for health care facilities
+5 established within a 15 mile radius of a critical access hospital, and relative to the
+6 administrationofprescriptionmedicationtominorsbyyouthcampstaff.
+7
+8 Amendthebillbyreplacingallaftersection1withthefollowing:
+9
+10 2 Residential CareandHealthFacilityLicensing;License orRegistrationRequired. RSA151:4-
+11 a,II(a)isrepealedandreenactedtoreadasfollows:
+12 II.(a) Any person or entity proposing to establish an ambulatory surgical center, emergency
+13 medical care center, hospital, birthing center, drop-in or walk-in care center, dialysis center, or
+14 special health care service within a radius of 15 miles of the primary physical location of a New
+15 Hampshire hospital certified as a critical access hospital pursuant to 42 C.F.R 485.610(b) and (c),
+16 shall give written notice of the intent to establish the health care facility within a 15 mile radius of
+17 the critical access hospital. The notice shall include a description of the facility and any health care
+18 services to be established and shall be sent by certified mail to the chief executive of the critical
+19 accesshospital.
+20 3 New Section; Child Day Care, Residential Care, and Child-Placing Agencies; Residential Care
+21 and Child-Placing Agency Licensing; Administration of Prescribed Medication. Amend RSA 170-E
+22 byinsertingaftersection30thefollowingnewsection:
+23 170-E:30-a Administration of Prescribed Medication. Notwithstanding any provision of law to
+24 the contrary, any youth camp licensed under this chapter may administer a pharmaceutical drug to
+25 a minor pursuant to a valid prescription issued by a licensed health care provider, including a
+26 providerlicensedinanotherstate,withthewrittenauthorizationofaparentorlegalguardian.
+27 4 EffectiveDate.
+28 I. Section1ofthisactshalltakeeffect60daysafteritspassage.
+29 II. Theremainderofthisactshalltakeeffectuponitspassage.
+
+FloorAmendmenttoHB360
+-Page2-
+2026-1906s
+AMENDEDANALYSIS
+Thisbill:
+I. Prohibits public schools from performing surgical procedures or prescribing pharmaceutical
+drugs.
+II. Requires a health care facility to provide certified, written notice to a critical access hospital
+ifthefacilitywillbelocatedwithina15mileradiusofthecriticalaccesshospital.
+III. Allows youth camps licensed under this chapter to administer pharmaceutical drugs to
+minorswiththewrittenauthorizationofaparentorguardian.

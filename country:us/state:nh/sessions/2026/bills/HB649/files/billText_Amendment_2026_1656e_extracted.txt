@@ -1,0 +1,24 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1656e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+April23,2026
+2026-1656-EBA
+12/05
+EnrolledBillAmendmenttoHB649-FN
+TheCommitteeonEnrolledBillstowhichwasreferredHB649-FN
+ANACT relativetothemaintenanceobligationsofmotorvehicleoperators.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB649-FN
+Thisenrolledbillamendmentmakesatechnicalandgrammaticalcorrectiontothebill.
+EnrolledBillAmendmenttoHB649-FN
+AmendRSA358-F:4asinsertedbysection3ofthebillbyreplacingline3withthefollowing:
+duringthe[inspectionrequested]examinationconductedunderRSA358-F:2isanunfairor

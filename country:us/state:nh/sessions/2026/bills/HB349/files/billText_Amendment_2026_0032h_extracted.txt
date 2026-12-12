@@ -1,0 +1,32 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-0032h
+Media Type: application/pdf
+
+================================================================================
+
+Rep.Layon,Rock.13
+Rep.Kofalt,Hills.32
+Rep.Gregg,Hills.7
+Rep.Long,Hills.26
+January5,2026
+2026-0032h
+05/09
+FloorAmendmenttoHB349-FN
+1 Amend RSA 327:6-d, II(b) and (c) as inserted by section 1 of the bill by replacing them with the
+2 following:
+3
+4 (b) Criteriaforrequiringproctoringandcriteriaforproctors;
+5 (c) Outcome reporting requirements for such procedures performed by certificate
+6 holders;and
+7 (d) A means of identification and verification of optometrists certified to perform
+8 advancedprocedures.
+9
+10 Amend RSA 327:6-d as inserted by section 1 of the bill by inserting after paragraph V the following
+11 newparagraph:
+12
+13 VI. Prior to any procedure permitted under paragraph I, the licensee shall obtain a patient-
+14 signed informed consent form that includes the nature of the procedure, known potential benefits
+15 and risks/complications, alternative treatment options, expected prognosis without treatment, and
+16 the provider's credentials. The signed informed consent form shall remain part of the patient's
+17 medicalrecord.

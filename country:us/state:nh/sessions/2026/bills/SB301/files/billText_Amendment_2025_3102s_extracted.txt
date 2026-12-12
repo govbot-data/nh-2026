@@ -1,0 +1,229 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2025-3102s
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Sen.Gray,Dist6
+November20,2025
+2025-3102s
+08/09
+AmendmenttoSB301
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relativetotheinternalreorganizationofthedepartmentofcorrections.
+4
+5 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+6
+7 1 Internal Organizational Units; Department of Corrections. Amend RSA 21-H:4 to read as
+8 follows:
+9 21-H:4 InternalOrganizationalUnits.
+10 The department shall include the following internal organizational units performing the
+11 followingmajorfunctions:
+12 I. The [division of administration, under the supervision of an] unclassified [director of
+13 administration,] chief financial and operating officer [who] shall, in accordance with applicable
+14 laws,beresponsiblefor:
+15 (a) Accounting,purchasing,andbudgetcontrol.
+16 (b) Property,contracts,andgrantmanagement.
+17 (c) Assistance to the commissioner with short and long range department-wide planning
+18 activities.
+19 (d) Logistics,facilitiesmanagement,andfoodservice.
+20 (e) Businessinformationandtechnology.
+21 (f) Otherdutiesassignedbythecommissioner.
+22 I-a. The unclassified director of personnel and information shall be renamed the
+23 director of operations and project management and shall report directly to the chief
+24 financialandoperatingofficer.
+25 II. The division of field services, under the supervision of an unclassified director of field
+26 services,whoshall,inaccordancewithapplicablelaws,beresponsiblefor:
+27 (a) Supervisingadultsplacedonprobationand[residents]inmatesplacedonparole.
+28 (b) Collectionofrestitutionfromindividualsunderthedepartment'ssupervision.
+29 [(c) The victim-offender dialogue program, which shall be a victim-initiated, voluntary
+30 program to assist crime victims who seek access to restorative justice programs as provided under
+31 RSA21-M:8-k,II(u),underthedirectionofthevictimservicescoordinator,whoshall:
+32 (1)Implementandoverseetheprogram.
+
+AmendmenttoSB301
+-Page2-
+1 (2) Advocatefortherightsofcrimevictims.
+2 (3) Providecorrections-basedvictimservicesincludingbutnotlimitedto:
+3 (A) Notificationofoffenderstatuschanges.
+4 (B) Victim-initiatedvictim-offenderdialogue.
+5 (C) Advocacy, safety, and support for victims during reduced custody, offender
+6 re-entry, and hearings of the adult parole board. Participation in the program shall not affect the
+7 court's decision relative to sentencing, parole, or other types of supervised or unsupervised release
+8 programs.]
+9 III. The division of medical and [psychiatric] forensic services, under the joint supervision
+10 ofamedicaldirectorandanunclassifiednon-medicaldirector,whoshallrespectivelyhavetheduties
+11 and responsibilities provided in RSA 622:43, and who shall act in an advisory and coordinative
+12 capacity in assisting other agencies and activities in the provision of mental health and psychiatric
+13 servicestopersonsinvolvedinthecriminaljusticesystem.
+14 IV. The [division] bureau of investigations and professional standards, under the
+15 supervision of [an unclassified director] a classified bureau chief of investigations of
+16 professionalstandards,whoshall,inaccordancewithapplicablelaws:
+17 (a) Conduct and supervise investigations and audits relating to all aspects of the
+18 operationsandprogramsofthedepartment,includingbutnotlimitedto,complaintsandgrievances.
+19 (b) [Coordinate and recommend policies designed to promote economy, efficiency, and
+20 effectiveness in the administration of the department, and to detect and prevent fraud and abuse in
+21 departmentalprogramsandoperations.
+22 (c)] Advise the commissioner concerning problems or deficiencies relating to the
+23 administration of departmental programs and operations, and provide advice on the necessity for,
+24 andprogressof,correctionalaction.
+25 [(d)](c) Performotherdutiesasassignedbythecommissioner.
+26 V. The [division of personnel and information,] human resources bureau under the
+27 direction of [an unclassified director of personnel and information] an unclassified human
+28 resources director, who shall, in accordance with applicable laws, be responsible for the following
+29 functions:
+30 (a) Personnel management, recruitment, and retention. The department shall develop a
+31 program for the recruitment, selection, placement, and retention of qualified applicants for the New
+32 Hampshiredepartmentofcorrections.
+33 (1) The program may include expenditures for recruitment and retention activities
+34 andincentives,includingbutnotlimitedto:
+35 (A) National Corrections Professionals Week recognition activities at all
+36 departmental sites to support employee retention, which may include a paid meal for the site during
+37 the week, physical awards and gift cards with a value of less than $25 as performance incentives
+
+AmendmenttoSB301
+-Page3-
+1 based on departmental policies for employee recognition, and items issued to employees that are
+2 within the financial scope of the department's current expense appropriations in expenditure class
+3 020.
+4 (B) Referral fees or bonuses for active employees or newly hired applicants who
+5 havenotbeenemployedbythestatethroughapolicyapprovedbythecommissioner.
+6 (2) Anyrecruitmentorretentionincentivesreceivedbyanemployeepursuanttothis
+7 subparagraphshallnotbeconsideredgiftsunderRSA15-B.
+8 (3) Referral of applicants by current department employees for the purpose of
+9 receiving a referral fee pursuant to this subparagraph shall not be considered a misuse of position
+10 under RSA 21-G:23, provided that any rules adopted by the commissioner and any directives issued
+11 bythedirector regardingthereferralprogram shallrequirethat thebenefits oftheprogramshall be
+12 equally available to all department employees, except as specified in subparagraph (1)(B), and
+13 subjecttouniformcriteriaestablishedbythedirector.
+14 (4) Any expenditures made for recruitment or retention incentives pursuant to this
+15 subparagraph shall be considered a matter of legislatively-enacted public policy designed to benefit
+16 employees and the state, and that is confined exclusively to the public employer by statute as
+17 providedinRSA273-A:1,XI,and whichshallnot besubjecttocollectivebargaining. Nothinginthis
+18 paragraph shall be construed to invalidate any portion of a collective bargaining agreement entered
+19 intobythestate.
+20 (b) [Employeetraininganddevelopment.
+21 (c) Internal and external communications, including management of the department's
+22 publiccommunicationsportals.
+23 (d) Businessinformationandtechnology.
+24 (e)] Otherdutiesasassignedbythecommissioner.
+25 (c) Upon completion of the appointment of the position identified in paragraph
+26 VII, the following position shall be abolished to allow for the transition of these classified
+27 positionswiththeiravailableappropriationsinto unclassifiedpositions. Fundingshall be
+28 transferred into expenditure class 011, within accounting unit 02-46-46-461510-6529. The
+29 incumbent in the abolished classified position shall be offered the opportunity to seek the
+30 commissioner's appointment to the unclassified position of 11-3120 Human Resources
+31 Managers-6,#12917.
+32 VI. The division of rehabilitative services, under the supervision of an unclassified director
+33 ofrehabilitativeservices,whoshall,inaccordancewithapplicablelaws:
+34 (a) Direct and oversee departmental rehabilitative services for [residents] inmates to
+35 preparethemforreleasefrominstitutionalsettingsintothecommunity.
+
+AmendmenttoSB301
+-Page4-
+1 (b) Coordinate with community organizations to provide a continuity of rehabilitative
+2 services for individuals under probation or parolesupervisioninorder toachieve stabilitywithin the
+3 communityandreducerecidivism.
+4 (c) Operate and administer all transitional work and housing units where [residents]
+5 inmatesareassignedforminimumsecurityandworkrelease.
+6 (d) Serve as the primary liaison between the department and community-based service
+7 providers, and municipal, county, and state entities with common issues and responsibilities,
+8 includingeducationalandvocationalorcareer-pathopportunities.
+9 (e) Work with the department of justice and other state and federal agencies to identify,
+10 secure, and manage grant funds to supplement services available to individuals under departmental
+11 supervision, including but not limited to housing and employment assistance, substance abuse
+12 treatment,mentalhealthtreatment,andmedicalandprescriptionservices.
+13 VII. The division of communications and external affairs, under the supervision of
+14 an unclassified director of communications and external affairs, who shall, in accordance
+15 withapplicablelawsberesponsiblefor:
+16 (a) Internal and external communications, including management of the
+17 department'spubliccommunicationsportals.
+18 (b) The victim-offender dialogue program, which shall be a victim-initiated,
+19 voluntary program to assist crime victims who seek access to restorative justice programs
+20 as provided under RSA 21-M:8-k, II(u), under the direction of the victim services
+21 coordinator,whoshall:
+22 (1) Implementandoverseetheprogram.
+23 (2) Advocatefortherightsofcrimevictims.
+24 (3) Providecorrections-basedvictimservicesincludingbutnotlimitedto:
+25 (A) Notificationofoffenderstatuschanges.
+26 (B) Victim-initiatedvictimoffenderdialogue.
+27 (C) Advocacy, safety, and support for victims during reduced custody,
+28 offender re-entry, and hearings of the adult parole board. Participation in the program
+29 shall not affect the court's decision relative to sentencing, parole, or other types of
+30 supervisedorunsupervisedreleaseprograms.
+31 (c) Coordinateandrecommendpoliciesdesignedtopromoteeconomy,efficiency,
+32 and effectiveness in the administration of the department, and to detect and prevent fraud
+33 andabuseindepartmentalprogramsandoperations.
+34 (d) Providelegislativeoversightforthedepartment.
+35 (e) Otherdutiesasassignedbythecommissioner.
+36 (f) Upon completion of the appointment of the position identified in paragraph
+37 VII, the following position shall be abolished to allow for the transition of these classified
+
+AmendmenttoSB301
+-Page5-
+1 positions with their available operations into unclassified positions. Funding shall be
+2 transferred into class 011, within accounting unit 02-46-46-460010-7101. The incumbent in
+3 the abolishedclassifiedpositionshall be offeredthe opportunity to seek the commissioner's
+4 appointment to the unclassified position of Administrator III (Legislative and Public
+5 PolicyAdministrator)#18467.
+6 VIII. The bureau of training under the direction of a classified training bureau
+7 chief, who shall, in accordance with applicable laws, be responsible for employee training
+8 anddevelopment.
+9 2 Commissioner and Other Department Officials; Department of Corrections. Amend RSA 21-
+10 H:6toreadasfollows:
+11 21-H:6 CommissionerandOtherDepartmentOfficials;Appointment;Term.
+12 I. The commissioner of the department shall be appointed by the governor, with the consent
+13 of the council, and shall serve for a term of 4 years from the date of appointment and until a
+14 successorisappointed.
+15 II. [The commissioner of the department shall nominate for appointment by the governor,
+16 with the consent of the council, an assistant commissioner who shall serve at the pleasure of the
+17 commissioner.
+18 III. The commissioner shall nominate for appointment by the governor, with the consent of
+19 thecouncil,aprofessionalstandardsdirectorwhoshallserveatthepleasureofthecommissioner.
+20 IV. The commissioner shall nominate for appointment by the governor, with the consent of
+21 the council, a director of personnel and information who shall serve at the pleasure of the
+22 commissioner.
+23 IV-a. Thecommissionershallnominateforappointmentbythegovernor,withtheconsentof
+24 thecouncil,adirectorofrehabilitativeserviceswhoshallserveatthepleasureofthecommissioner.
+25 V. The commissioner shall nominate for appointment by the governor, with consent of the
+26 council, each division director and warden of all the New Hampshire state prisons. All division
+27 directorsandthewardensshallserveatthepleasureofthecommissioner.
+28 VI. The commissioner of the department shall nominate for appointment by the governor,
+29 with the consent of the council, physicians, and dentists who shall serve at the pleasure of the
+30 commissioner.
+31 VII.] There shall be established within the department the following unclassified
+32 positions.
+33 (a) The commissioner of the department shall nominate for appointment by the
+34 governor, with the consent of the council, 2 assistant commissioners who shall serve for a
+35 term of 4 years from the date of appointment and until a successor is appointed.
+36 Notwithstanding RSA 100-A:3 or any other law to the contrary, membership in the
+37 retirement system shall be optional. If the incumbent opts to become a member of the
+
+AmendmenttoSB301
+-Page6-
+1 retirement system, the incumbent may enroll as a group II member if he or she was a group
+2 IImemberorwasreceivingagroupIIretirementallowancepriortoappointment.
+3 (b) The commissioner shall appoint a person to each unclassified position
+4 authorizedbythelegislature. Theannualsalaryofsuchunclassifiedemployeesshallbeas
+5 prescribed in RSA 94:1-a and RSA 94:3-b, II. The provisions of RSA 21:33-a shall not apply
+6 toappointmentsmadeunderthissubparagraph.
+7 (c) Each person appointed under subparagraph (b) shall serve at the pleasure
+8 ofthecommissioner.
+9 III. Wardens, physicians, and dentists may be assigned to any correctional facility at the
+10 discretionofthecommissioner.
+11 IV. The commissioner shall nominate for appointment a director of field services
+12 who shall serve at the pleasure of the commissioner. Notwithstanding RSA 100-A:3 or any
+13 other law to the contrary, membership in the retirement system shall be optional. If the
+14 incumbent opts to become a member of the retirement system, the incumbent may enroll as
+15 a group II member if he or she was a group II member or was receiving a group II
+16 retirementallowancepriortoappointment.
+17 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+AmendmenttoSB301
+-Page7-
+2025-3102s
+AMENDEDANALYSIS
+Thisbillupdatestheorganizationalstructureofthedepartmentofcorrections.

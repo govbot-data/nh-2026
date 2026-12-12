@@ -1,0 +1,59 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-2164e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+June16,2026
+2026-2164-EBA
+12/09
+EnrolledBillAmendmenttoHB241-FN
+TheCommitteeonEnrolledBillstowhichwasreferredHB241-FN
+ANACT relative to health insurance coverage of pain management services for the
+managementofchronicpain.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB241-FN
+This enrolled bill amendment inserts a contingency to avoid a conflict if SB 548 of the 2026
+regularlegislativesessionbecomeslaw.
+EnrolledBillAmendmenttoHB241-FN
+Amendthebillbyreplacingallaftersection2withthefollowing:
+3 New Section; Managed Care Law; Development of a Comprehensive Program of Pain
+Management Services for the Management of Chronic Pain. Amend RSA 420-J by inserting after
+section7-fthefollowingnewsection:
+420-J:7-g Development of a Comprehensive Program of Pain Management Services for the
+ManagementofChronicPain.
+I. Health carriers shall develop, in accordance with guidelines established by the insurance
+department, a program to provide access to a broad spectrum of covered pain management services,
+including, but not limited to, non-medication, nonsurgical treatment modalities, and non-opioid
+medication treatment options that serve as alternatives to opioid prescribing, including restorative
+therapies, behavioral health approaches, or integrative health therapies, such as acupuncture,
+chiropractic and osteopathic treatments, massage, or movement therapies. This plan shall be
+approvedbythedepartmentasacomponentoftheformfilingandapprovalprocess.
+II. Health carriers shall provide to covered persons who suffer from a chronic pain condition
+information regarding the pain management program and how to access services included in the
+program. Suchinformationshallalsobepubliclyavailableonthehealthcarrier’swebsite.
+
+ENROLLEDBILLAMENDMENTTOHB241-FN
+-Page2 -
+III. Health carriers shall annually distribute educational materials about the program to
+providerswithintheirnetworks.
+IV. Health carriers shall not require a covered person to obtain prior authorization for
+accesstotheprogramofpainmanagement.
+V. Carriers may establish utilization controls, including prior authorization or step therapy
+requirements, for clinically appropriate non-opioid drugs approved by the United States Food and
+DrugAdministrationforthetreatmentormanagementofpain,buttheyshallnotbemorerestrictive
+or extensive than the least restrictive or extensive utilization controls applicable to any clinically
+appropriateopioiddrug.
+4 Contingency. If SB 548 of the 2026 regular legislative session becomes law, section 2 of this
+act shall not take effect and section 3 of this act shall take effect January 1, 2027. If SB 548 of the
+2026regularlegislativesessiondoesnotbecomelaw,section2ofthisactshalltakeeffectJanuary1,
+2027andsection3ofthisactshallnottakeeffect.
+5 EffectiveDate.
+I. Sections2and3ofthisactshalltakeeffectasprovidedinsection4ofthisact.
+II. TheremainderofthisactshalltakeeffectJanuary1,2027.

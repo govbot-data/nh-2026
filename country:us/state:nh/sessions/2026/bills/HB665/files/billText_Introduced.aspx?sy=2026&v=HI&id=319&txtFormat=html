@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HB665 &#x2014; Introduced - NH General Court</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0.75rem 0.75rem 2rem;
+            background: #f2f2f2;
+            color: #000;
+        }
+        .doc-header, .doc-note {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 0.75rem;
+            max-width: 52rem;
+            margin: 0 auto 0.75rem;
+        }
+        .doc-header h1 { font-size: 1.05rem; color: #003366; margin: 0 0 0.25rem; }
+        .doc-header a { color: #000080; }
+        .doc-header a:hover { text-decoration: underline; }
+        .doc-note { border-left: 4px solid #c00; padding: 0.5rem 0.75rem; background: #fff; }
+        .bill-text { max-width: 52rem; margin: 0 auto; background: #fff; padding: 1.5rem; overflow-x: auto; }
+        /*
+            The stored text sets pixel widths (a 648px table in places). Overriding them
+            lets the document reflow at narrow widths, which 1.4.10 requires; anything that
+            genuinely cannot shrink scrolls inside .bill-text rather than the whole page.
+        */
+        .bill-text table { max-width: 100% !important; width: auto !important; }
+        .bill-text img { max-width: 100%; height: auto; }
+        .bill-text pre { white-space: pre-wrap; font-family: "Century Schoolbook", Georgia, serif; }
+        .skip-link { position: absolute; left: -9999px; top: 0; background: #fff; padding: 0.5rem 0.75rem; border: 2px solid #000080; }
+        .skip-link:focus { left: 0.5rem; }
+        :focus-visible { outline: 3px solid #000080; outline-offset: 2px; }
+        @media print {
+            body { background: #fff; padding: 0; }
+            .doc-header, .skip-link { display: none; }
+            .bill-text { max-width: none; padding: 0; }
+        }
+    </style>
+        <style>
+			.cs2E86D3A6{text-align:center;text-indent:0pt;margin:0pt 0pt 0pt 0pt}
+			.cs5925EB86{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:bold;font-style:normal;}
+			.cs95E872D0{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 0pt}
+			.csDD5E5F52{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:normal;font-style:normal;}
+			.csED7826F6{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:14pt;font-weight:bold;font-style:italic;}
+			.csE0B838BE{text-align:justify;text-indent:-86pt;margin:0pt 0pt 0pt 86pt}
+			.csA16174BA{color:#000000;background-color:transparent;font-family:Arial;font-size:10pt;font-weight:normal;font-style:normal;}
+			.cs9224F58F{text-align:justify;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:12pt;mso-line-height-rule:exactly}
+			.csC970676{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:12pt;mso-line-height-rule:exactly}
+			.cs5ADD8C59{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:9pt;font-weight:normal;font-style:normal;}
+			.csE2DB38B2{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:9pt;font-weight:bold;font-style:italic;}
+			.cs5D3E032C{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:9pt;font-weight:normal;font-style:normal;text-decoration: line-through;}
+			.cs41ED3027{text-align:center;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:12pt;mso-line-height-rule:exactly}
+			.csE3E0FE0B{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:normal;font-style:italic;}
+			.cs5CA3ADAD{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 54pt;line-height:12pt;mso-line-height-rule:exactly}
+			.csD15247B9{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:1.5}
+			.csF0A1D375{text-align:justify;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:1.5}
+			.cs22FF6315{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:bold;font-style:italic;}
+			.cs98AF35F2{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:normal;font-style:normal;text-decoration: line-through;}
+			.cs6404C4FA{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:bold;font-style:italic;text-decoration: line-through;}
+			.cs2C11128C{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:12pt;font-weight:normal;font-style:normal;}
+			.cs2222D344{text-align:center;text-indent:0pt;margin:3pt 0pt 3pt 0pt}
+			.csE4480EBF{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:bold;font-style:normal;text-transform:uppercase;}
+			.cs2D2816FE{}
+			.cs120CFF01{width:101.5pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:none;border-right:none;border-bottom:1pt #000000 solid;border-left:none}
+			.cs2CD9A2D1{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:11pt;font-weight:bold;font-style:normal;}
+			.cs5F47C4CE{width:195.6pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:none;border-right:none;border-bottom:1pt #000000 solid;border-left:none}
+			.csA46727D7{width:485.75pt;padding:0pt 5.4pt 0pt 5.4pt;background-color:#BFBFBF;border-top:1pt #000000 solid;border-right:1pt #000000 solid;border-bottom:1pt #000000 solid;border-left:1pt #000000 solid}
+			.cs177C9614{width:124pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:1pt #000000 solid;border-right:1pt #000000 solid;border-bottom:1pt #000000 solid;border-left:1pt #000000 solid}
+			.csA75787F1{width:94.5pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:1pt #000000 solid;border-right:1pt #000000 solid;border-bottom:1pt #000000 solid;border-left:1pt #000000 solid}
+			.cs2770FD8C{width:91.5pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:1pt #000000 solid;border-right:1pt #000000 solid;border-bottom:1pt #000000 solid;border-left:1pt #000000 solid}
+			.cs9F5BEA9A{width:86.1pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:1pt #000000 solid;border-right:1pt #000000 solid;border-bottom:1pt #000000 solid;border-left:1pt #000000 solid}
+			.cs9FFB5A9D{width:89.65pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:1pt #000000 solid;border-right:1pt #000000 solid;border-bottom:1pt #000000 solid;border-left:1pt #000000 solid}
+			.cs1157FFE2{text-align:right;text-indent:0pt;margin:0pt 0pt 0pt 0pt}
+			.cs29CF3B23{width:361.75pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:1pt #000000 solid;border-right:1pt #000000 solid;border-bottom:1pt #000000 solid;border-left:1pt #000000 solid}
+			.csC72AF33B{width:267.25pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:1pt #000000 solid;border-right:1pt #000000 solid;border-bottom:1pt #000000 solid;border-left:1pt #000000 solid}
+			.csEC46119A{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:normal;font-style:normal;text-decoration: underline;}
+			.csDC762FE{width:485.75pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:1pt #000000 solid;border-right:none;border-bottom:none;border-left:none}
+			.cs974456D2{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt -6pt}
+			.cs9ED7EBF2{width:485.75pt;padding:0pt 5.4pt 0pt 5.4pt;border-top:none;border-right:none;border-bottom:1pt #000000 solid;border-left:none}
+			.csB74A3FFF{text-align:justify;text-indent:0pt;margin:0pt 0pt 0pt 22pt;line-height:1.5}
+			.csA84BF7FB{text-align:justify;margin:0pt 0pt 0pt 18pt;line-height:1.5;list-style-type:disc;color:#000000;background-color:transparent;font-family:Arial;font-size:10pt;font-weight:normal;font-style:normal}
+			.cs43953F4D{text-align:justify;text-indent:0pt;margin:0pt 0pt 0pt 54pt;line-height:1.5}
+			.cs9D249CCB{color:#000000;background-color:transparent;font-family:'Times New Roman';font-size:12pt;font-weight:normal;font-style:normal;}
+			.cs136E1E1C{text-align:justify;margin:0pt 0pt 0pt 4pt;line-height:1.5;list-style-type:circle;color:#000000;background-color:transparent;font-family:'Courier New';font-size:10pt;font-weight:normal;font-style:normal}
+			.cs6D03A6DF{text-align:justify;margin:0pt 0pt 0pt 9pt;line-height:1.5;list-style-type:circle;color:#000000;background-color:transparent;font-family:'Courier New';font-size:10pt;font-weight:normal;font-style:normal}
+			.cs39729A68{text-align:justify;margin:0pt 0pt 0pt 26pt;line-height:1.5;list-style-type:disc;color:#000000;background-color:transparent;font-family:Arial;font-size:10pt;font-weight:normal;font-style:normal}
+		</style>
+</head>
+<body>
+    <a class="skip-link" href="#text">Skip to bill text</a>
+
+    <div class="doc-header">
+        <h1>HB665 &#x2014; Introduced</h1>
+        <p>
+            <a href="/bill_status/legacy/bs2016/default.aspx">New Bill Status Search</a>
+        </p>
+    </div>
+
+        <main id="text" class="bill-text">
+
+		<p class="cs2E86D3A6"><span class="cs5925EB86">HB 665-FN-A - AS INTRODUCED</span></p><p class="cs2E86D3A6"><span class="cs5925EB86">&nbsp;</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">2025 SESSION</span></p><p class="cs95E872D0" style="tab-stops:left 396pt;"><span class="csDD5E5F52">	25-0312</span></p><p class="cs95E872D0" style="tab-stops:left 396pt;"><span class="csDD5E5F52">	02/09</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs95E872D0" style="tab-stops:left 108pt;"><span class="csDD5E5F52">HOUSE BILL	</span><span class="csED7826F6">665-FN-A</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE"><span class="csDD5E5F52">AN ACT	</span><a name="bkTitleDraft0"><span class="csDD5E5F52">relative to eligibility for free school meals.</span></a></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE" style="tab-stops:left 86.45pt;"><span class="csDD5E5F52">SPONSORS:	Rep. M. Hall, Merr. 9; Rep. Damon, Sull. 8; Rep. Luneau, Merr. 9; Rep. Woodcock, Carr. 1; Rep. Colby, Merr. 9; Rep. Newsom, Merr. 9; Rep. Selig, Straf. 10; Rep. Cornell, Hills. 22; Rep. M. Murray, Hills. 37; Rep. Balboni, Rock. 38; Sen. Reardon, Dist 15</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE" style="tab-stops:left 86.45pt;"><span class="csDD5E5F52">COMMITTEE:	Education Funding </span></p><p class="cs95E872D0" style="tab-stops:left 90pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs95E872D0" style="tab-stops:left 90pt;"><span class="csA16174BA">─────────────────────────────────────────────────────────────────</span></p><p class="cs95E872D0" style="tab-stops:left 90pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">ANALYSIS</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs9224F58F" style="tab-stops:left 18pt left 86.45pt;"><span class="csDD5E5F52">	This bill increases the eligibility for free school meals to household incomes up to 300 percent of federal poverty guidelines, and provides funding from the education trust fund for the additional costs.</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs95E872D0"><span class="csDD5E5F52">- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - </span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csC970676" style="tab-stops:left 14.4pt left 82.8pt;"><span class="cs5ADD8C59">Explanation:	Matter added to current law appears in </span><span class="csE2DB38B2">bold italics.</span></p><p class="csC970676" style="tab-stops:left 14.4pt left 82.8pt;"><span class="cs5ADD8C59">		Matter removed from current law appears [</span><span class="cs5D3E032C">in brackets and struckthrough.</span><span class="cs5ADD8C59">]</span></p><p class="csC970676" style="tab-stops:left 14.4pt left 82.8pt;"><span class="cs5ADD8C59">		Matter which is either (a) all new or (b) repealed and reenacted appears in regular type.</span></p><p class="csC970676" style="tab-stops:left 396pt;"><span class="csDD5E5F52">	25-0312</span></p><p class="csC970676" style="tab-stops:left 396pt;"><span class="csDD5E5F52">	02/09</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csDD5E5F52">STATE OF NEW HAMPSHIRE</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csE3E0FE0B">In the Year of Our Lord Two Thousand Twenty Five</span></p><p class="csC970676" style="tab-stops:left 396pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE"><span class="csDD5E5F52">AN ACT	</span><a name="bkTitleDraft1"><span class="csDD5E5F52">relative to eligibility for free school meals.</span></a></p><p class="cs5CA3ADAD" style="tab-stops:left 396pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csE3E0FE0B">Be it Enacted by the Senate and House of Representatives in General Court convened:</span></p><p class="csD15247B9"><span class="csDD5E5F52">&nbsp;</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">	</span><a name="Chapt1"></a><span class="csDD5E5F52">1 &nbsp;Schools; Food and Nutrition Programs; School Lunch Eligibility. &nbsp;Amend RSA 189:11-a, I to read as follows:</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">		I.</span><span class="cs22FF6315">(a) &nbsp;</span><span class="csDD5E5F52">Each school board shall make at least one meal available during school hours to every pupil under its jurisdiction.  Such meals shall be served without cost [</span><span class="cs98AF35F2">or at a reduced cost to any child who meets</span><span class="cs6404C4FA"> </span><span class="cs98AF35F2">federal income eligibility guidelines</span><span class="csDD5E5F52">] </span><span class="cs22FF6315">to any child whose annual household income is less than or equal to 300 percent of the federal poverty guidelines as updated annually in the Federal Register by the United States Department of Health and Human Services under 42 U.S.C. section 9902(2)</span><span class="csDD5E5F52">.  The state board of education shall ensure compliance with this section and shall establish minimum nutritional standards for such meals as well as income guidelines set for the family size used in determining eligibility for free and reduced price meals.  Nothing in this section shall prohibit the operation of both a breakfast and lunch program in the same school.</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">			</span><span class="cs22FF6315">(b) &nbsp;All costs for the school meals program under subparagraph (a), in addition to sums allocated under RSA 186:13, XI, shall be funded by disbursements from the department of education to the school districts, made from funds appropriated for such purpose from the education trust fund. &nbsp;The amount necessary to fund this paragraph is hereby appropriated to the department from the education trust fund created under RSA 198:39. &nbsp;The governor is authorized to draw a warrant from the education trust fund to satisfy the state&#39;s obligation under this paragraph.</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">	</span><a name="Chapt2"></a><span class="csDD5E5F52">2 &nbsp;New Subparagraph; Education Trust Fund; School Meals. &nbsp;Amend RSA 198:39, I by inserting after subparagraph (n) the following new subparagraph:</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">			(o) &nbsp;To fund disbursements for school meals under RSA 189:11-a.</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">	</span><a name="Chapt3"></a><span class="csDD5E5F52">3 &nbsp;Effective Date. &nbsp;This act shall take effect July 1, 2025.</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="cs2C11128C">&nbsp;</span></p><p class="cs95E872D0" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt left 108pt left 244.8pt;"><a name="bkFiscalNote"><span class="csDD5E5F52">											LBA</span></a></p><p class="cs95E872D0" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt left 108pt left 244.8pt;"><span class="csDD5E5F52">											25-0312</span></p><p class="cs95E872D0" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt left 108pt left 244.8pt;"><span class="csDD5E5F52">											Revised 2/3/25</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs2222D344"><span class="cs5925EB86">HB 665-FN-A-</span><span class="csE4480EBF"> FISCAL NOTE</span></p><p class="cs2222D344"><span class="csDD5E5F52">AS INTRODUCED</span></p><p class="csE0B838BE" style="tab-stops:left 85.5pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE"><span class="csDD5E5F52">AN ACT	</span><a name="bkTitleDraftFN0"><span class="csDD5E5F52">relative to eligibility for free school meals.</span></a></p><p class="csD15247B9" style="tab-stops:left 85.5pt left 359.35pt;"><span class="cs5925EB86">&nbsp;</span></p><p class="csD15247B9" style="tab-stops:left 85.5pt;"><span class="cs5925EB86">FISCAL IMPACT:</span><span class="csDD5E5F52"> &nbsp;&nbsp;This bill does not authorize new positions.</span></p><table class="cs2D2816FE" border="0" cellspacing="0" cellpadding="0" width="648" align="center" style="border-collapse:collapse;">
+			<tr style="height:14.9pt;">
+				<td class="cs120CFF01" width="136"><p class="cs95E872D0"><span class="cs2CD9A2D1">&nbsp;</span></p></td><td class="cs5F47C4CE" colspan="3" width="261"><p class="cs2E86D3A6"><span class="cs2CD9A2D1">&nbsp;</span></p></td></tr>
+			<tr style="height:30.25pt;">
+				<td class="csA46727D7" colspan="7" width="648"><p class="cs2E86D3A6"><span class="cs2CD9A2D1">Estimated State Impact</span></p></td></tr>
+			<tr style="height:14.9pt;">
+				<td class="cs177C9614" colspan="2" width="166"><p class="cs95E872D0"><span class="cs5925EB86">&nbsp;</span></p></td><td class="csA75787F1" width="126"><p class="cs2E86D3A6"><span class="cs5925EB86">FY 2025</span></p></td><td class="cs2770FD8C" colspan="2" width="122"><p class="cs2E86D3A6"><span class="cs5925EB86">FY 2026</span></p></td><td class="cs9F5BEA9A" width="115"><p class="cs2E86D3A6"><span class="cs5925EB86">FY 2027</span></p></td><td class="cs9FFB5A9D" width="120"><p class="cs2E86D3A6"><span class="cs5925EB86">FY 2028</span></p></td></tr>
+			<tr style="height:14.9pt;">
+				<td class="cs177C9614" colspan="2" width="166"><p class="cs95E872D0"><span class="cs5925EB86">Revenue</span></p></td><td class="csA75787F1" width="126"><p class="cs1157FFE2"><span class="csDD5E5F52">$0</span></p></td><td class="cs2770FD8C" colspan="2" width="122"><p class="cs1157FFE2"><span class="csDD5E5F52">$0</span></p></td><td class="cs9F5BEA9A" width="115"><p class="cs1157FFE2"><span class="csDD5E5F52">$0</span></p></td><td class="cs9FFB5A9D" width="120"><p class="cs1157FFE2"><span class="csDD5E5F52">$0</span></p></td></tr>
+			<tr style="height:14.9pt;">
+				<td class="cs177C9614" colspan="2" width="166"><p class="cs1157FFE2"><span class="csE3E0FE0B">Revenue Fund(s)</span></p></td><td class="cs29CF3B23" colspan="5" valign="top" width="483"><p class="cs95E872D0"><span class="csDD5E5F52">None</span></p></td></tr>
+			<tr style="height:14.9pt;">
+				<td class="cs177C9614" colspan="2" width="166"><p class="cs95E872D0"><span class="cs5925EB86">Expenditures*</span></p></td><td class="csA75787F1" width="126"><p class="cs1157FFE2"><span class="csDD5E5F52">$0</span></p></td><td class="csC72AF33B" colspan="4" width="357"><p class="cs2E86D3A6"><span class="csEC46119A">Reimbursements</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">Indeterminable Increase - Up to $48M Per Year</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs2E86D3A6"><span class="csEC46119A">Department of Education Positions</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">$204K in FY 2026, FY 208K in FY 2027, and $214K in FY 2028</span></p></td></tr>
+			<tr style="height:14.9pt;">
+				<td class="cs177C9614" colspan="2" width="166"><p class="cs1157FFE2"><span class="csE3E0FE0B">Funding Source(s)</span></p></td><td class="cs29CF3B23" colspan="5" width="483"><p class="cs95E872D0"><span class="csDD5E5F52">Education Trust Fund</span></p></td></tr>
+			<tr style="height:14.9pt;">
+				<td class="cs177C9614" colspan="2" width="166"><p class="cs95E872D0"><span class="cs5925EB86">Appropriations*</span></p></td><td class="csA75787F1" width="126"><p class="cs1157FFE2"><span class="csDD5E5F52">$0</span></p></td><td class="csC72AF33B" colspan="4" width="357"><p class="cs2E86D3A6"><span class="csDD5E5F52">Open Warrant for Reimbursements</span></p></td></tr>
+			<tr style="height:14.9pt;">
+				<td class="cs177C9614" colspan="2" width="166"><p class="cs1157FFE2"><span class="csE3E0FE0B">Funding Source(s)</span></p></td><td class="cs29CF3B23" colspan="5" width="483"><p class="cs95E872D0"><span class="csDD5E5F52">Education Trust Fund</span></p></td></tr>
+			<tr style="height:7.6pt;">
+				<td class="csDC762FE" colspan="7" width="648"><p class="cs974456D2" style="tab-stops:left 343.6pt left 358.6pt;"><span class="cs5925EB86">*Expenditure = Cost of bill &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Appropriation = Authorized funding to cover cost of bill</span></p></td></tr>
+			<tr style="height:7.6pt;">
+				<td class="cs9ED7EBF2" colspan="7" width="648"><p class="cs95E872D0"><span class="cs5925EB86">&nbsp;</span></p></td></tr>
+			<tr style="height:30.8pt;">
+				<td class="csA46727D7" colspan="7" width="648"><p class="cs2E86D3A6"><span class="cs2CD9A2D1">Estimated Political Subdivision Impact</span></p></td></tr>
+			<tr style="height:14.9pt;">
+				<td class="cs177C9614" colspan="2" width="166"><p class="cs95E872D0"><span class="cs5925EB86">&nbsp;</span></p></td><td class="csA75787F1" width="126"><p class="cs2E86D3A6"><span class="cs5925EB86">FY 2025</span></p></td><td class="cs2770FD8C" colspan="2" width="122"><p class="cs2E86D3A6"><span class="cs5925EB86">FY 2026</span></p></td><td class="cs9F5BEA9A" width="115"><p class="cs2E86D3A6"><span class="cs5925EB86">FY 2027</span></p></td><td class="cs9FFB5A9D" width="120"><p class="cs2E86D3A6"><span class="cs5925EB86">FY 2028</span></p></td></tr>
+			<tr style="height:14.9pt;">
+				<td class="cs177C9614" colspan="2" width="166"><p class="cs95E872D0"><span class="cs5925EB86">Local Revenue</span></p></td><td class="csA75787F1" width="126"><p class="cs1157FFE2"><span class="csDD5E5F52">$0</span></p></td><td class="csC72AF33B" colspan="4" width="357"><p class="cs2E86D3A6"><span class="csDD5E5F52">Indeterminable Increase - Up to $48M Per Year</span></p></td></tr>
+			<tr style="height:14.9pt;">
+				<td class="cs177C9614" colspan="2" width="166"><p class="cs95E872D0"><span class="cs5925EB86">Local Expenditures</span></p></td><td class="csA75787F1" width="126"><p class="cs1157FFE2"><span class="csDD5E5F52">$0</span></p></td><td class="csC72AF33B" colspan="4" width="357"><p class="cs2E86D3A6"><span class="csDD5E5F52">Indeterminable Increase</span></p></td></tr>
+		</table>
+		<p class="csF0A1D375"><span class="cs5925EB86">&nbsp;</span></p><p class="csF0A1D375"><span class="cs5925EB86">METHODOLOGY:</span></p><p class="csB74A3FFF"><span class="csDD5E5F52">This bill, effective July 1, 2025, for the 2025-2026 school year, requires that each school board make at least one meal available to a child that qualifies based on a household income less than or equal to 300 percent of the federal poverty guidelines without cost.  The implementation of this bill will impact public schools that are currently serving a breakfast and/or lunch meal and increase the number of free meals to students.  There will be a fiscal liability for public schools that are currently serving a breakfast and/or lunch meal and there will be a fiscal liability for the state.  Ultimately, this bill&rsquo;s fiscal impact in FY 2026 and each year thereafter is indeterminable, however, it is expected to be significant and would be covered in full as this bill includes &ldquo;open warrant&rdquo; language for the Department to draw from the education trust fund to make all necessary payments.</span></p><p class="csB74A3FFF"><span class="csDD5E5F52">&nbsp;</span></p><p class="csB74A3FFF"><span class="csDD5E5F52">The Department of Education has provided the following information, and assumptions, to illustrate the potential fiscal impact of this bill:</span></p><p class="csB74A3FFF"><span class="csDD5E5F52">&nbsp;</span></p><ul style="margin-top:0;margin-bottom:0;">
+			<li class="csA84BF7FB"><span class="csDD5E5F52">This bill does not specify which meal is to be provided.  The cost of a breakfast meal differs from the cost of a lunch meal. </span></li></ul>
+		<p class="cs43953F4D"><span class="csDD5E5F52">&nbsp;</span></p><ul style="margin-top:0;margin-bottom:0;">
+			<li class="csA84BF7FB"><span class="csDD5E5F52">The USDA income eligibility guidelines for school year 2025-2026 for free meals is 130% of the federal poverty guidelines and the reduced-price meals is 185% of the federal poverty guidelines.  Therefore, the state would be required to pay the balance of the reduced-price meals for students qualifying from 131% through 185%, and fully fund the meals for the students qualifying from 186% through 300%.  The Department does not know how many students would qualify for the 186% to 300% as this data is not collected.</span></li></ul>
+		<p class="csF0A1D375"><span class="csDD5E5F52">&nbsp;</span></p><ul style="margin-top:0;margin-bottom:0;">
+			<li class="csA84BF7FB"><span class="csDD5E5F52">The state currently pays reimbursement for each breakfast meal served under the federal program at a rate of $0.03 per each free and paid meal and $0.30 per reduced priced meal. Current federal reimbursement rates are $2.37 free breakfast, $2.07 reduced breakfast, $0.39 paid breakfast, $4.52 free lunch, $4.12 reduced lunch, $0.51 paid lunch.  There is no state reimbursement for lunch.</span><span class="cs9D249CCB"> </span><span class="csDD5E5F52">It is estimated that the state reimbursement would be the difference between the free reimbursement and the students USDA eligibility reimbursement &nbsp;</span><ul style="margin-top:0;margin-bottom:0;">
+				<li class="cs136E1E1C"><span class="csDD5E5F52">Breakfast: 186%-300% = $1.98</span></li><li class="cs136E1E1C"><span class="csDD5E5F52">Lunch: 130%-185%= $.40, 186-300% = $4.01</span></li></ul>
+			</li></ul>
+		<p class="cs43953F4D"><span class="csDD5E5F52">&nbsp;</span></p><ul style="margin-top:0;margin-bottom:0;">
+			<li class="csA84BF7FB"><span class="csDD5E5F52">School Participation from September 2024:</span><ul style="margin-top:0;margin-bottom:0;">
+				<li class="cs136E1E1C"><span class="csDD5E5F52">Any school not operating the School Breakfast Program (SBP) is not serving breakfast under the USDA Program</span></li><li class="cs136E1E1C"><span class="csDD5E5F52">Number of schools in NH operating National School Lunch Program (NSLP) = 449</span></li><li class="cs136E1E1C"><span class="csDD5E5F52">Number of schools in NH operating NSLP but not operating SBP = 28</span></li><li class="cs136E1E1C"><span class="csDD5E5F52">Number of public charter schools not operating SPB or NSLP = 38</span></li></ul>
+			</li></ul>
+		<p class="csF0A1D375"><span class="csDD5E5F52">&nbsp;</span></p><ul style="margin-top:0;margin-bottom:0;">
+			<li class="csA84BF7FB"><span class="csDD5E5F52">Not all schools participate in the NSLP or SBP, and this bill does not require that they participate.  Therefore, the state would be required to pay the cost of the meals for all students that qualify.  It is not possible to determine how many students, and how many meals that would result in. </span></li></ul>
+		<p class="csF0A1D375"><span class="csDD5E5F52">&nbsp;</span></p><ul style="margin-top:0;margin-bottom:0;">
+			<li class="csA84BF7FB"><span class="csDD5E5F52">The Department anticipates additional costs relative to staffing and administration of the program as there would need to be a new process for eligibility determinations as the current process is under USDA and are done at the local level.  The Department estimates it would need at least two (2) new positions, a program specialist III and a data analyst (both SOC 13-5, step 3), to develop a process for eligibility determinations, and then to implement and manage the program.  The total estimated cost for these positions is $204,000 in FY 2026, $208,000 in FY 2027, and FY $214,000 in FY 2028.  This bill provides neither authorization nor appropriation for new personnel.</span></li></ul>
+		<p class="csF0A1D375"><span class="csDD5E5F52">&nbsp;</span></p><ul style="margin-top:0;margin-bottom:0;">
+			<li class="csA84BF7FB"><span class="csDD5E5F52">Under United States Poverty Guidelines for 2024, 300% of the federal poverty rate for a family of four is approximately $93,600 and demographic data in NH shows that median household income in 2023 was $95,628 (per the US Census Bureau).  It is estimated that 50% of total student population would fall at or below the 300% threshold.</span></li></ul>
+		<p class="cs43953F4D"><span class="csDD5E5F52">&nbsp;</span></p><ul style="margin-top:0;margin-bottom:0;">
+			<li class="csA84BF7FB"><span class="csDD5E5F52">Free and Reduced Priced Enrollment Data is from October 1, 2024, and is as follows:</span><ul style="margin-top:0;margin-bottom:0;">
+				<li class="cs6D03A6DF"><span class="csDD5E5F52">Free Eligible Students (&gt;130%)- 31,632</span></li><li class="cs6D03A6DF"><span class="csDD5E5F52">Reduced Priced Eligible Students (130%-185%) - 6,384</span></li><li class="cs6D03A6DF"><span class="csDD5E5F52">Paid Eligible Students (186% +) - 124,644</span></li></ul>
+			</li></ul>
+		<p class="csF0A1D375"><span class="csDD5E5F52">&nbsp;</span></p><p class="csB74A3FFF"><span class="csDD5E5F52">Based on the assumptions and information above, Department estimates the total cost of this bill could be up to $48+ million per year:</span></p><ul style="margin-top:0;margin-bottom:0;">
+			<li class="cs39729A68"><span class="csDD5E5F52">To provide breakfast funding for 50% of the total student population is estimated at approximately $16.6 million</span></li><li class="cs39729A68"><span class="csDD5E5F52">To provide lunch funding for 50% of the total student population is estimated at approximately $31.7 million</span></li></ul>
+		<p class="csB74A3FFF"><span class="csDD5E5F52">&nbsp;</span></p><p class="csB74A3FFF"><span class="csEC46119A">Local School District Expenditures</span></p><p class="csB74A3FFF"><span class="csDD5E5F52">Using the above assumptions and calculations, the Department states this bill&rsquo;s fiscal impact is indeterminable at the local level, but it is important to highlight there will be a significant amount of work needing to be done to make the eligibility determinations and there will definitely be costs incurred at the local level in order to meet the requirements.  The local education agencies currently have had significant issues with being able to collect free and reduced applications from families and this will require collecting applications from many more families/students.</span></p><p class="csB74A3FFF"><span class="cs5925EB86">&nbsp;</span></p><p class="csF0A1D375"><span class="cs5925EB86">AGENCIES CONTACTED:</span></p><p class="csB74A3FFF"><span class="csDD5E5F52">Department of Education</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="cs2C11128C">&nbsp;</span></p>        </main>
+</body>
+</html>

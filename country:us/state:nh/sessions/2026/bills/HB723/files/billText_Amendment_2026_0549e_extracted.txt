@@ -1,0 +1,25 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-0549e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+February19,2026
+2026-0549-EBA
+05/07
+EnrolledBillAmendmenttoHB723-FN
+TheCommitteeonEnrolledBillstowhichwasreferredHB723-FN
+ANACT repealingthemulti-useenergydataplatform.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB723-FN
+Thisenrolledbillamendmentmakesatechnicalcorrectiontothebill.
+EnrolledBillAmendmentto HB723-FN
+AmendparagraphIasinsertedbysection1ofthebillbyreplacingitwiththefollowing:
+I. RSA 378:50, relative to definitions of the multi-use energy data platform, and the
+subdivisionheadingprecedingRSA378:50.

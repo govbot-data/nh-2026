@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HB68 &#x2014; As Amended by the House - NH General Court</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0.75rem 0.75rem 2rem;
+            background: #f2f2f2;
+            color: #000;
+        }
+        .doc-header, .doc-note {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 0.75rem;
+            max-width: 52rem;
+            margin: 0 auto 0.75rem;
+        }
+        .doc-header h1 { font-size: 1.05rem; color: #003366; margin: 0 0 0.25rem; }
+        .doc-header a { color: #000080; }
+        .doc-header a:hover { text-decoration: underline; }
+        .doc-note { border-left: 4px solid #c00; padding: 0.5rem 0.75rem; background: #fff; }
+        .bill-text { max-width: 52rem; margin: 0 auto; background: #fff; padding: 1.5rem; overflow-x: auto; }
+        /*
+            The stored text sets pixel widths (a 648px table in places). Overriding them
+            lets the document reflow at narrow widths, which 1.4.10 requires; anything that
+            genuinely cannot shrink scrolls inside .bill-text rather than the whole page.
+        */
+        .bill-text table { max-width: 100% !important; width: auto !important; }
+        .bill-text img { max-width: 100%; height: auto; }
+        .bill-text pre { white-space: pre-wrap; font-family: "Century Schoolbook", Georgia, serif; }
+        .skip-link { position: absolute; left: -9999px; top: 0; background: #fff; padding: 0.5rem 0.75rem; border: 2px solid #000080; }
+        .skip-link:focus { left: 0.5rem; }
+        :focus-visible { outline: 3px solid #000080; outline-offset: 2px; }
+        @media print {
+            body { background: #fff; padding: 0; }
+            .doc-header, .skip-link { display: none; }
+            .bill-text { max-width: none; padding: 0; }
+        }
+    </style>
+        <style>
+			.cs2E86D3A6{text-align:center;text-indent:0pt;margin:0pt 0pt 0pt 0pt}
+			.cs5925EB86{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:bold;font-style:normal;}
+			.cs95E872D0{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 0pt}
+			.csDD5E5F52{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:normal;font-style:normal;}
+			.csED7826F6{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:14pt;font-weight:bold;font-style:italic;}
+			.csE0B838BE{text-align:justify;text-indent:-86pt;margin:0pt 0pt 0pt 86pt}
+			.csA16174BA{color:#000000;background-color:transparent;font-family:Arial;font-size:10pt;font-weight:normal;font-style:normal;}
+			.cs9224F58F{text-align:justify;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:12pt;mso-line-height-rule:exactly}
+			.csC970676{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:12pt;mso-line-height-rule:exactly}
+			.cs5ADD8C59{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:9pt;font-weight:normal;font-style:normal;}
+			.csE2DB38B2{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:9pt;font-weight:bold;font-style:italic;}
+			.cs5D3E032C{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:9pt;font-weight:normal;font-style:normal;text-decoration: line-through;}
+			.cs41ED3027{text-align:center;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:12pt;mso-line-height-rule:exactly}
+			.csE3E0FE0B{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:normal;font-style:italic;}
+			.cs5CA3ADAD{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 54pt;line-height:12pt;mso-line-height-rule:exactly}
+			.csD15247B9{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:1.5}
+			.csF0A1D375{text-align:justify;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:1.5}
+			.cs22FF6315{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:bold;font-style:italic;}
+		</style>
+</head>
+<body>
+    <a class="skip-link" href="#text">Skip to bill text</a>
+
+    <div class="doc-header">
+        <h1>HB68 &#x2014; As Amended by the House</h1>
+        <p>
+            <a href="/bill_status/legacy/bs2016/default.aspx">New Bill Status Search</a>
+        </p>
+    </div>
+
+        <main id="text" class="bill-text">
+
+		<p class="cs2E86D3A6"><span class="cs5925EB86">HB 68 - AS AMENDED BY THE HOUSE</span></p><p class="cs2E86D3A6"><span class="cs5925EB86">&nbsp;</span></p><p class="cs95E872D0"><span class="csDD5E5F52">20Mar2025... 0103h</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">2025 SESSION</span></p><p class="cs95E872D0" style="tab-stops:left 396pt;"><span class="csDD5E5F52">	25-0053</span></p><p class="cs95E872D0" style="tab-stops:left 396pt;"><span class="csDD5E5F52">	02/05</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs95E872D0" style="tab-stops:left 108pt;"><span class="csDD5E5F52">HOUSE BILL	</span><span class="csED7826F6">68</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE"><span class="csDD5E5F52">AN ACT	</span><a name="bkTitleDraft0"><span class="csDD5E5F52">making best interest placements within the same school district mandatory in the absence of a valid reason to deny the placement.</span></a></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE" style="tab-stops:left 86.45pt;"><span class="csDD5E5F52">SPONSORS:	Rep. Layon, Rock. 13; Rep. D. McGuire, Merr. 14; Rep. D. Thomas, Rock. 16; Rep. J. Aron, Sull. 4; Rep. Cordelli, Carr. 7; Rep. Thibault, Merr. 25; Sen. Murphy, Dist 16; Sen. Ward, Dist 8; Sen. Sullivan, Dist 18</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE" style="tab-stops:left 86.45pt;"><span class="csDD5E5F52">COMMITTEE:	Education Policy and Administration </span></p><p class="cs95E872D0" style="tab-stops:left 90pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs95E872D0" style="tab-stops:left 90pt;"><span class="csA16174BA">-----------------------------------------------------------------</span></p><p class="cs95E872D0" style="tab-stops:left 90pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">ANALYSIS</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs9224F58F" style="tab-stops:left 18pt left 86.45pt;"><span class="csDD5E5F52">	This bill requires superintendents to approve student requests for reassignment within the same school district, and requires superintendents to provide written reasons to parents for denials of requests.</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs95E872D0"><span class="csDD5E5F52">- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - </span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csC970676" style="tab-stops:left 14.4pt left 82.8pt;"><span class="cs5ADD8C59">Explanation:	Matter added to current law appears in </span><span class="csE2DB38B2">bold italics.</span></p><p class="csC970676" style="tab-stops:left 14.4pt left 82.8pt;"><span class="cs5ADD8C59">		Matter removed from current law appears [</span><span class="cs5D3E032C">in brackets and struckthrough.</span><span class="cs5ADD8C59">]</span></p><p class="csC970676" style="tab-stops:left 14.4pt left 82.8pt;"><span class="cs5ADD8C59">		Matter which is either (a) all new or (b) repealed and reenacted appears in regular type.</span></p><p class="csC970676" style="tab-stops:left 396pt;"><span class="csDD5E5F52">20Mar2025... 0103h	25-0053</span></p><p class="csC970676" style="tab-stops:left 396pt;"><span class="csDD5E5F52">	02/05</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csDD5E5F52">STATE OF NEW HAMPSHIRE</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csE3E0FE0B">In the Year of Our Lord Two Thousand Twenty Five</span></p><p class="csC970676" style="tab-stops:left 396pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE"><span class="csDD5E5F52">AN ACT	</span><a name="bkTitleDraft1"><span class="csDD5E5F52">making best interest placements within the same school district mandatory in the absence of a valid reason to deny the placement.</span></a></p><p class="cs5CA3ADAD" style="tab-stops:left 396pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csE3E0FE0B">Be it Enacted by the Senate and House of Representatives in General Court convened:</span></p><p class="csD15247B9"><span class="csDD5E5F52">&nbsp;</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">	</span><a name="Chapt1"></a><span class="csDD5E5F52">1 &nbsp;Change of School or Assignment; Best Interest of Student. &nbsp;Amend RSA 193:3, I(c) to read as follows:</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">			(c)  Prior to or at such meeting, the parent or guardian shall make a specific request that the student be re-assigned by the school board to another public school, public academy, or an approved private school within the district or to a public school, public academy, or an approved private school in another district.  </span><span class="cs22FF6315">If such request is made to re-assign the student to another public school or public academy within the school district, the superintendent shall approve the request unless it fails to meet the requirements under this section.</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">	</span><a name="Chapt2"></a><span class="csDD5E5F52">2 &nbsp;Change of School or Assignment; Finding Not in Best Interest. &nbsp;Amend RSA 193:3, I(i) to read as follows:</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">			(i) &nbsp;If the superintendent does not find that it is in the best interest of the student to change the student&#39;s school or assignment, the parent or guardian may request a hearing with the school board of residence to determine if the student is experiencing a manifest educational hardship under paragraph II. &nbsp;</span><span class="cs22FF6315">Within 10 days following such decision, the superintendent shall provide a written report to the parent or guardian providing the reasons why the request cannot be accommodated.</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">	</span><a name="Chapt3"></a><span class="csDD5E5F52">3 &nbsp;New Paragraph; Failure to Meet Requirements. &nbsp;Amend RSA 193:3 by inserting after paragraph I the following new paragraph:</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="cs22FF6315">		</span><span class="csDD5E5F52">I-a. &nbsp;If the superintendent fails to meet any requirements under this section, the request shall be approved.</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">	</span><a name="Chapt4"></a><span class="csDD5E5F52">4 &nbsp;Effective Date. &nbsp;This act shall take effect 60 days after its passage.</span></p>        </main>
+</body>
+</html>

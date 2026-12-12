@@ -1,0 +1,75 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1025s
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SenateElectionLawandMunicipalAffairs
+March3,2026
+2026-1025s
+09/08
+AmendmenttoHB244
+1 Amendthebillbyreplacingsection4withthefollowing:
+2
+3 4 StateBuildingCode. AmendRSA155-A:2,VItoreadasfollows:
+4 VI. For any municipality which has not adopted an enforcement mechanism under RSA
+5 [674:51] 155-A:3, the contractor of the building, building component, or structure shall notify the
+6 state fire marshal concerning the type of construction before construction begins excluding one- and
+7 2-family dwellings. Any municipality that has adopted an enforcement mechanism under RSA
+8 [674:51]155-A:3 may contract with a local enforcement agency or a qualified third party for these
+9 services as an alternative to establishing the position of building [inspector] official under RSA
+10 [674:51, III(c)] 155-A:3, and such agency or third party shall have the same authority as a building
+11 [inspector]officialasprovidedinthatsection.
+12
+13 Amendthebillbyreplacingsection7withthefollowing:
+14
+15 7 LocalAmendments;Application. AmendRSA155-A:3,VIItoreadasfollows:
+16 VII. ThestatebuildingcodeestablishedinRSA155-Ashallbeeffectiveinallmunicipalities,
+17 as defined in RSA [672:10] 155-A:1, XI, in the state, without further local modification, except as
+18 permitted by this section, and shall be enforced as provided in RSA 155-A:7. Notwithstanding any
+19 otherprovisionoflaw,nolocal legislativebodyshallenactor enforceanyordinance,adoptor enforce
+20 any rule, or implement any regulation that amends, overrides, or deviates from the state building
+21 code, or addresses any subject included in the state building code, except as otherwise permitted by
+22 this section or other statute, on or after the effective date of this section. All municipalities with an
+23 enforcement mechanism shall enforce and comply fully with the state building code without further
+24 localmodification,exceptasotherwisepermittedbythissectionorotherstatute
+25
+26 Amendthebillbyreplacingsection8withthefollowing:
+27
+28 8 LocalAmendments;Application. AmendRSA155-A:3,IXandXtoreadasfollows:
+29 IX. No municipality [or local land use board], as defined in RSA [672:7] 155-A:1, XI, shall
+30 enforce any ordinance, regulation, code, or administrative practice requiring the installation of
+31 automatic fire suppression sprinklers in any new or existing detached one- or two-family dwelling
+32 unit in a structure used only for residential purposes, or in existing buildings that contain, or will
+
+AmendmenttoHB244
+-Page2-
+1 contain, no more than four dwelling units, unless fire sprinklers are existing or are required by a
+2 nonresidentialoccupancy.
+3 X. Notwithstanding any provision of law to the contrary, no municipality, as defined in
+4 RSA 155-A:1, XI, [or local land use board] shall enforce any existing ordinance, regulation, code, or
+5 administrative practice requiring the installation or use of automatic fire suppression sprinklers in
+6 anymanufacturedhousingunit,asdefinedinRSA674:31,situatedinamanufacturedhousingpark,
+7 asdefinedinRSA205-A:1, II. Nothinginthisparagraphshallaffect theabilityofanapplicantfor a
+8 local land use permit to include the installation of fire suppression sprinklers pursuant to RSA
+9 674:36,[IV]VI,oraffectthevalidityorenforceabilityofsuchinclusion.
+10 [X.] XI. No county, city, town, village district, local land use board, or other subdivision of
+11 this state shall adopt any ordinance, regulation, code, or administrative practice that prohibits or
+12 restrictsapersonorentityfrom installingasafeand commerciallyavailableheatingor other energy
+13 system of their choice, or from engaging the services of an energy provider of their choice to install,
+14 connect, or resupply such energy system. In this paragraph, "energy provider" means a qualified
+15 and licensed distributor of oil, propane, natural gas, or other company or entity that supplies energy
+16 orrelatedservicestothepublic.
+17 XII. The building official shall have the authority to order occupants to vacate a
+18 building, structure, or other premises if the inspector determines, based on reasonable
+19 information and belief, that there is imminent danger of failure or collapse, or the
+20 conditionof such premisesotherwise constitutesa clear andimminent danger to the life or
+21 safety of occupants or other persons and that protection of life or safety requires vacating
+22 thepremises. SuchanordershallbesubjecttotheproceduresofRSA147:16-a,whichshall
+23 supersedeinconsistentprovisionscontainedinanylocalcodeorcodeadoptedbyreference.
+24 XIII. TheprovisionsofparagraphIshallnotapplytoaresidencewhichisoccupied
+25 by the owner and his or her immediate family, unless the condition of such premises
+26 constitutes a clear and imminent danger to the life or health of persons other than the
+27 occupantoroccupants.

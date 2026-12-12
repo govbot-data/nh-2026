@@ -1,0 +1,144 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1719s
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SenateCommerce
+April28,2026
+2026-1719s
+07/08
+AmendmenttoHB396
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relative to the processing of cattle, swine, sheep, and goats at facilities not certified
+4 bytheUnitedStatesDepartmentofAgriculture.
+5
+6 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+7
+8 1 Exemptions;FoodServiceLicensure. AmendRSA143-A:5,IXtoreadasfollows:
+9 IX. A farm owned or operated by any person, firm, or corporation that raises bison, elk, [or]
+10 red deer, cattle, swine, sheep, or goats for human consumption, and the direct sale within this
+11 state of the carcasses, parts, and meat[, and meat food products] of such animals, and meat food
+12 products of uninspected bison, elk, cattle, swine, sheep, goats, or red deer when slaughtered
+13 andprocessedinaccordancewithRSA427:2-a,IV,totheconsumerfromsuchfarm,attheproducer's
+14 farm stand, and by the producer at farmers' markets, or when sold to a licensed restaurant in
+15 accordancewithRSA143-A:20.
+16 2 Uninspected Bison, Elk, or Red Deer; Cattle, Swine, Sheep, and Goats Included. Amend RSA
+17 143-A:18toreadasfollows:
+18 143-A:18 DefinitionofUninspectedBison,Elk,[or]RedDeer,Cattle,Swine,Sheep,orGoats.
+19 For purposes of this subdivision, "uninspected bison, elk, [or] red deer, cattle, swine, sheep, or
+20 goats" means carcasses, parts, meat[, and meat food products] of bison, elk, [or] red deer, cattle,
+21 swine, sheep, or goats, and meat food products of bison, elk, or red deer slaughtered and
+22 processed [in accordance with RSA 427:16, XII] and sold or to be sold [as provided in RSA 427:2-a,
+23 IV].
+24 3 Labeling; Meat from Uninspected Bison, Elk, or Red Deer; Cattle, Swine, Sheep, and Goats
+25 Included. AmendRSA143-A:19toreadasfollows:
+26 143-A:19 Labeling; Meat from Uninspected Bison, Elk, [or] Red Deer, Cattle, Swine, Sheep,
+27 andGoats.
+28 All packaging containing uninspected bison, elk, [or] red deer, cattle, swine, sheep, or goats
+29 shall be clearly labeled to include a description of the product, the name, address, and telephone
+30 numberofthefarmwheretheproductoriginates,andthedateofslaughter.
+31 4 Purchase of Uninspected Bison, Elk, or Red Deer by Licensed Restaurants; Cattle, Swine,
+32 Sheep,andGoatsIncluded. AmendRSA143-A:20toreadasfollows:
+
+AmendmenttoHB396
+-Page2-
+1 143-A:20 Purchase of Uninspected Bison, Elk, [or] Red Deer, Cattle, Swine, Sheep, or Goats
+2 byLicensedRestaurants.
+3 I. A licensed restaurant, as defined in RSA 143-A:14, II, may purchase from bison, elk, [or]
+4 red deer, cattle, swine, sheep, or goat producers uninspected bison, elk, [or] red deer, cattle,
+5 swine,sheep,orgoatthatislabeledinaccordancewithRSA143-A:19.
+6 II. Foratleast90daysfromthedateofeachpurchase,thelicensedrestaurantshallkeepon
+7 file the receipt of purchase to include the product purchased, the date of purchase, the name of the
+8 producer,thenameandaddressofthefarm,andphonenumber.
+9 III. The licensed restaurant shall clearly label any menu item containing uninspected bison,
+10 elk, or red deer with the following statement: "This product was [slaughtered] initially processed
+11 atthefarmandisexemptfromstateandfederalinspection."
+12 III-a. The licensed restaurant shall clearly label any menu item containing
+13 uninspected cattle, swine, sheep, or goat with the following statement: "This product was
+14 initiallyprocessedatthefarmandisexemptfromstateinspection."
+15 5 Purchase of Uninspected Bison, Elk, or Red Deer by Retailers; Cattle, Swine, Sheep, and
+16 GoatsIncluded. AmendRSA143-A:20-atoreadasfollows:
+17 143-A:20-a Purchase of Uninspected Bison, Elk, [or] Red Deer, Cattle, Swine, Sheep, or Goat
+18 byRetailers.
+19 I. A retailer may purchase from bison, elk, [or] red deer, cattle, swine, sheep, or goat
+20 producers uninspected bison, elk, [or] red deer, cattle, swine, sheep, or goat that is labeled in
+21 accordancewithRSA143-A:19forresale.
+22 II. For at least 90 days from the date of each purchase, the retailer shall keep on file the
+23 receiptofpurchasetoincludetheproductpurchased,thedateofpurchase,thenameoftheproducer,
+24 thenameandaddressofthefarm,andphonenumber.
+25 III. The retailer shall clearly label any product containing uninspected bison, elk, or red
+26 deer withthefollowingstatement: "This product was [slaughtered] initially processedat the farm
+27 andisexemptfromstateandfederalinspection."
+28 IV. The retailer shall clearly label any product containing uninspected cattle,
+29 swine,sheep,orgoatwiththefollowingstatement: "Thisproductwasinitiallyprocessedat
+30 thefarmandisexemptfromstateinspection."
+31 6 Exemptions;Cattle,Swine,Sheep,andGoats. AmendRSA427:2-a,IVtoreadasfollows:
+32 IV. The slaughter of bison, elk, [or] red deer, cattle, swine, sheep, or goats on a farm for
+33 purposes of sale, as provided in RSA 143-A:5, IX, shall be exempt from the provisions of this
+34 subdivision requiring inspection of the slaughter of animals and preparation of the carcasses, parts
+35 thereof, meat of such animals, and meat food products of bison, elk, or red deer for sale within
+36 this state to the public. The slaughter of a bison, elk, [or] red deer, cattle, swine, sheep, or goats
+37 underthisparagraphshallbepermittedonly:
+
+AmendmenttoHB396
+-Page3-
+1 (a) When the owner of the bison, elk, [or] red deer, cattle, swine, sheep, or goat
+2 designatesaslaughterareaonthefarmpremiseswhichismaintainedinsanitarycondition.
+3 (b) When the bison, elk, [or] red deer, cattle, swine, sheep, or goat is slaughtered in a
+4 humane method, as defined in RSA 427:33, III, by the owner [or], the owner's full time or seasonal
+5 employee,ortheowner'sagent.
+6 (c) [FromSeptember1toApril30.
+7 (d)] When no more than 12 hours passes from the time of slaughter to the [placement]
+8 storageofthecarcass[inarefrigeratedfacility]atorbelow41degreesFahrenheit.
+9 [(e)] (d) When a veterinarian licensed under RSA 332-B conducts an ante-mortem
+10 examinationofeachnon-amenableherdonanannualbasisandthedocumentsrelatedtohisorher
+11 examinationarekeptonfilewithallrelevantinformationincluding:
+12 (1) Speciesbeinginspected;
+13 (2) Herdcondition;and
+14 (3) Locationandtimeofinspection.
+15 [(f)] (e) When such non-amenable animal is transported to and processed at a facility
+16 that is eligible to conduct custom exempt activities as regulated by the USDA pursuant to 21 U.S.C.
+17 section623(a)andassociateddepartmentalregulations.
+18 [(g)] (f) When the owner of the bison, elk, or red deer retains the original copy of the
+19 report made in [subparagraph(e)] subparagraph (d). A copy of such report shall accompany the
+20 bison, elk, or red deer carcass to theprocessing facility. The processingfacility shall retain acopy of
+21 thereportforoneyear.
+22 [(h)] (g) When bison, elk, or red deer meat is ground for sale, ground meat from every
+23 secondanimal processedshall betested bytheprocessingfacilityfor Escherichiacoli and salmonella
+24 at the owner's expense. All aspects of the testing, including sampling, shall be done in a manner
+25 that complies with standards and procedures of the USDA, and may include the services of an
+26 outside laboratory. The owner of the meat shall not sell it until he or she is in receipt of the test
+27 resultthatindicatestheproductissafetoeat. Thetestresultshallbekeptbytheownerforatleast
+28 oneyear.
+29 [(i)] (h) Prior to sale, as provided in RSA 143-A:5, IX, it is labeled as required in RSA
+30 143-A:19.
+31 [(j)] (i) When the elk or red deer are sourced, kept, and propagated consistent with the
+32 rulespursuanttoRSA207:14,RSA212:25,andRSA436:24.
+33 [(k)] (j) When, in the event any atypical death of a red deer or elk on the farm, that
+34 animal's carcass is tested for chronic wasting disease under rules established by the department of
+35 fishandgameandtheresultingtestisnegative.
+36 V. No more than the following number of animals shall be processed per month
+37 underthisparagraph:
+
+AmendmenttoHB396
+-Page4-
+1 (a) Threecattle.
+2 (b) Fiveswine.
+3 (c) Tensheeporgoats,oracombinationthereof.
+4 7 Department of Agriculture, Markets, and Food; Rulemaking. The department of agriculture,
+5 markets, and food, shall adopt rules under RSA 541-A relative to providing an annual training
+6 programforfarmerstoinclude,butnotbelimitedto,trainingaboutsafety,foodquality,andproduct
+7 labelinganddistribution.
+8 8 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+AmendmenttoHB396
+-Page5-
+2026-1719s
+AMENDEDANALYSIS
+Thisbill allowsfor alimited numberof cattle,swine, sheep,and goatstobeprocessed per month
+by a farm or a producer at a facility that is not certified by the United States Department of
+Agriculture.

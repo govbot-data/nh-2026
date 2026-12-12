@@ -1,0 +1,143 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB587 -ASINTRODUCED
+2026SESSION
+26-2242
+08/06
+587
+SENATEBILL
+ANACT creating criteria for redistricting of congressional districts, state senate districts,
+statehouseofrepresentativesdistricts,andexecutivecouncilordistricts.
+SPONSORS: Sen. Perkins Kwoka, Dist 21; Sen. Fenton, Dist 10; Sen. Rosenwald, Dist 13; Sen.
+Watters,Dist4;Sen.Long,Dist20;Sen.Prentiss,Dist5;Sen.Altschiller,Dist24;
+Rep.Telerski,Hills.11;Rep.Simpson,Rock.33
+COMMITTEE: ElectionLawandMunicipalAffairs
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill creates criteria for redistricting congressional districts, state senate districts, state
+houseofrepresentativesdistricts,andexecutivecouncilordistricts.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB587-ASINTRODUCED
+26-2242
+08/06
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Six
+ANACT creating criteria for redistricting of congressional districts, state senate districts,
+statehouseofrepresentativesdistricts,andexecutivecouncilordistricts.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 ShortTitle. Thisactshallbeknownasthe"FairMapsAct."
+2 2 Findings.
+3 I. The number of senate seats each party holds should be roughly proportional to the
+4 statewidevotepercentageforeachparty.
+5 II. In 2024, the statewide vote percentage for Democratic state senate candidates was 48.64
+6 percent, yet Democrats only won 33 percent of the state senate seats. In 2022, Democratic state
+7 senate candidates won a majority of votes statewide, 50.6 percent, yet only won 41.66 percent of
+8 seats. And once again in 2020, Democratic State Senate candidates earned 49.81 percent of votes
+9 statewide,yetonlywon41.66percentofseats.
+10 III. If state senate districts are to be drawn to accurately represent the makeup of New
+11 Hampshire voters across 24 seats, then the overall seat allocation should track closely with the
+12 overallstatewidevotebreakdown.
+13 3 New Section; Criteria for Redistricting Electoral Districts for Federal and State Offices.
+14 AmendRSA14byinsertingaftersection14-cthefollowingnewsection:
+15 14:14-d CriteriaforRedistrictingElectoralDistrictsforFederalandStateOffices.
+16 I. Whenapportioningthestateincongressionaldistricts,statehouseofrepresentative,state
+17 senate legislative districts, and executive council districts, the general court shall hold at least 10
+18 public hearings at locations throughout the state prior to proposing any reapportionment plan to
+19 gather information from the public about communities of interest and other matters relevant to the
+20 developmentofproposedreapportionmentplansbythegeneralcourt.
+21 II. InadditiontothehearingsrequiredunderparagraphI,thegeneralcourtshall:
+22 (a) Hold at least 3 public hearings after a reapportionment plan is proposed, but before
+23 the first vote of the general court or a committee of the general court is held in order to solicit public
+24 feedbackontheproposedplan.
+25 (b) Subject to subparagraph III(d), conduct the hearings required under this section
+26 either in different state senate districts of this state or with the use of video conferencing
+27 technologiesthatpermitactivecitizenparticipationthroughoutthestate.
+28 III. InholdingthehearingsrequiredunderparagraphsIandII,thegeneralcourtshall:
+
+SB587 -ASINTRODUCED
+-Page2-
+1 (a) Schedule hearings at times and locations that are broadly convenient to members of
+2 the public and that facilitate maximum meaningful public participation in the reapportionment
+3 process. Totheextentpossible,hearingsshallbeheldoutsideofregularbusinesshours.
+4 (b) Provide at least 5 business days’ public notice of the time and location of each
+5 hearing;
+6 (c) HoldatleastonehearingrequiredunderparagraphIineachcountyofthisstate;
+7 (d) Hold at least one hearing required under paragraph I and one hearing required
+8 underparagraphIIinareasthathaveexperiencedthelargestshiftsinpopulationsincetheprevious
+9 reapportionment,andprioritizeholdingpublichearingsintheseareas;and
+10 (e) Permit and make provision for individuals at remote sites throughout the state to
+11 providepublictestimonyathearingsthroughtheuseofvideoequipment.
+12 IV.(a) In addition to the public hearings required by paragraphs I and II, the public shall
+13 have the right to comment at any hearing of a committee of the general court held to discuss
+14 reapportionment matters. The general court may request that persons register in advance of the
+15 hearing, but shall not require pre-registration as a condition of participating in the public comment
+16 period. The committee may impose reasonable time limits for each speaker, provided such time
+17 limits are equal for all speakers. Nothing in this section shall restrict the general court from
+18 establishing other reasonable standards for the public comment period. The general court may
+19 reasonably restrict public comments that disclose personally identifiable information, or other
+20 confidentialorprivilegedinformation.
+21 (b) The requirement that a committee of the general court considering reapportionment
+22 matters provide the opportunity for public comment shall not apply when the sole purpose of the
+23 meetingistoenternon-publicsessionunderRSA91-A:3.
+24 (c) For reapportionment plans considered by a committee of the general court, a period
+25 of at least 5 business days after the hearing shall be provided for the submission of materials in
+26 writingorinelectronicformat,unlessashorterperiodisspecifiedinthenotice.
+27 (d) Every non-oral public comment on a proposed reapportionment plan that the general
+28 courtreceivesshallbepromptlyuploadedtothepublicInternetsiterequiredbyparagraphVI. Each
+29 proposed reapportionment plan shall have a separate location for all public comments received for
+30 that map. Duplicative comments may be consolidated at the general court’s discretion. Vulgar or
+31 inappropriatetestimonymaynotbepublished.
+32 (e) Public comments received via regular mail shall be scanned and added to the web
+33 pageaselectricdocuments.
+34 (f) All comments received as video, audio, or geographic files shall be available to the
+35 publicinthatformat.
+36 V.(a) All timely comments received by the general court from a member of the public on a
+37 proposedreapportionmentplanshallbeaddressedbythegeneralcourt.
+
+SB587 -ASINTRODUCED
+-Page3-
+1 (b) Such comments may be addressed by either incorporation into the proposed
+2 reapportionment plan or via a written report to be issued at least 2 weeks prior to any executive
+3 session or vote concerning such reapportionment plan, either in committee or before a vote of the
+4 legislative body. In addition to responding to public comments, such report shall set out for the
+5 public the reasons for the boundary choices made by proponents of the plan under consideration and
+6 provideanevaluationoftheplanusingrelevantmetrics.
+7 VI.(a) The general court shall maintain a free public Internet site for reapportionment
+8 relatedmattersonwhichmembersofthepubliccanaccess:
+9 (1) All reapportionment plans proposed by a member of the general court or a
+10 memberofthepublic.
+11 (2) All written comments received by the general court about a reapportionment
+12 plan.
+13 (3) The census, election, and demographic data necessary for the members of the
+14 publictoeasilyreviewandanalyzeareapportionmentplan.
+15 (4) Any report or other analysis provided to members of the general court or a
+16 committeeofthegeneralcourtpriortoavoteonareapportionmentplan.
+17 (5) Aportalformembersofthepublictosubmit:
+18 (A) Commentsonareapportionmentplan;
+19 (B) Communityofinterestmapping;
+20 (C) Alternativereapportionmentplans;or
+21 (D) Otherinformationrelevanttothereapportionmentprocess.
+22 VI. Thegeneralcourtshallmaintainameansbywhichmembersofthepubliccanwatchlive
+23 orarchivalfootageofproceedingsofthegeneralcourtorofacommitteeofthegeneralcourtatwhich
+24 areapportionmentplanisconsideredbythegeneralcourtorcommittee,asthecasemaybe.
+25 VII.(a) Any materials received by or reviewed by the committee or its members, in
+26 connectionwiththeconstructionofthereapportionmentplan,shallbeavailabletothepublic.
+27 (b) Such availability shall include any draft maps, statistics, reports, community of
+28 interest categorization, correspondence with any third party regarding the contents or design of a
+29 reapportionmentplan,orotherrelevantinformation.
+30 (c) No member of the general court, any employee or consultant of the general court or
+31 one of its members, or any other third party shall assert any legislative or other privilege to prevent
+32 disclosure of written or electronic information relevant to the reapportionment process. The
+33 foregoing shall not apply to the substance of oral discussions regarding a reapportionment plan that
+34 occurssolelybetweenmembersofthegeneralcourt.
+35 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.

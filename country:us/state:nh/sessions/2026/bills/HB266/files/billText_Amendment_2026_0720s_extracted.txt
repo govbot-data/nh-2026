@@ -1,0 +1,55 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-0720s
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Sen.Birdsell,Dist19
+February13,2026
+2026-0720s
+08/05
+FloorAmendmenttoHB266
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relativetostructuralchangestothedepartmentofenergyandrelativetotheeffectof
+4 murderonadecedent'sestate.
+5
+6 Amendthebillbyreplacingallaftersection4withthefollowing:
+7
+8 5 New Paragraph; Effect of Murder on Intestate Succession, Wills, Joint Assets, Life Insurance,
+9 andBeneficiaryDesignations; DefinitionAdded. Amend RSA562-A:1byinsertingafter paragraphI
+10 thefollowingnewparagraph:
+11 I-a. “Final criminal conviction” means a judgment of conviction that has become final upon
+12 conclusion of direct appellate review by the New Hampshire supreme court or expiration of the time
+13 toseeksuchreview.
+14 6 Effect of Murder on Intestate Succession, Wills, Joint Assets, Life Insurance, and Beneficiary
+15 Designations;Murder;HowDetermined. AmendRSA562-A:5,IandIItoreadasfollows:
+16 I. [After all right to appeal has been exhausted] Upon entry of a final criminal
+17 conviction, a judgment of conviction establishing criminal responsibility for commission of the
+18 murder of the decedent conclusively establishes the convicted individual as the decedent's killer for
+19 purposesofthischapter.
+20 II. [In the absence of] As an alternative to a final criminal conviction, an individual's
+21 status as the person responsible for commission of the murder of the decedent as defined in this
+22 chapter is conclusively established by a final civil judgment to that effect entered against the
+23 individualbyacourtofcompetentjurisdiction.
+24 7 Repeal. RSA12-P:2,III,relativetocertaindutiesofthedepartmentofenergy,isrepealed.
+25 8 EffectiveDate.
+26 I. Sections5and6ofthisactshalltakeeffectuponitspassage.
+27 II. Theremainderofthisactshalltakeeffect60daysafteritspassage.
+
+FloorAmendmenttoHB266
+-Page2-
+2026-0720s
+AMENDEDANALYSIS
+Thisbill:
+I. Ensures the department's full party status in proceedings before the public utilities
+commission.
+II. Requires the department to support the public utilities commission, site evaluation
+committee,officeoftheconsumeradvocate,andanyrelatedentities.
+III. Allow the department to demand documents and specific answers from public utilities or
+relatedentities.
+IV. Makes the final criminal conviction for murder, which is defined, the threshold for
+conclusive establishment of criminal responsibility for the commission of a murder, with respect to
+themurder'seffectonthedecedent'sestate.

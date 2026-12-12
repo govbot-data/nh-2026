@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-2065c
+Media Type: application/pdf
+
+================================================================================
+
+May26,2026
+2026-2065-CofC
+07/09
+1 Committee of Conference Report on HB 639-FN, relative to the use of and disputes over blockchain
+2 anddigitalcurrencies.
+3
+4 Recommendation:
+5 That the House recede from its position of nonconcurrence with the Senate amendment, and
+6 concurwiththeSenateamendment,and
+7 That the Senate and House adopt the following new amendment to the bill as amended by the
+8 Senate,andpassthebillassoamended:
+9
+10 Amend RSA 359-V:1 as inserted by section 3 of the bill by inserting after paragraph IV the following
+11 newparagraph:
+12
+13 IV-a. "Digital asset mining" or "mining" means using a computer or node for the purpose of
+14 securing a blockchain network through computational processes. For the purposes of this chapter
+15 only, miningshall alsoinclude securingablockchainthroughvalidationmechanisms based on proof-
+16 of-stake.
+17
+18 Amend RSA 359-V:3 as inserted by section 3 of the bill by inserting after paragraph V the following
+19 newparagraph:
+20
+21 VI. Notwithstanding any other provision of law, anyone engaged in digital asset mining,
+22 operating a node or series of nodes on a blockchain network, or providing digital asset mining or
+23 staking services for individuals or other businesses shall not face liability related to a specific
+24 transactionmerelybyvalidatingthattransaction.
+
+CommitteeofConferenceReportonHB639-FN
+-Page2-
+The signatures below attest to the authenticity of this Report on HB 639-FN, relative to the use of
+anddisputesoverblockchainanddigitalcurrencies.
+ConfereesonthePartoftheSenate ConfereesonthePartoftheHouse
+_________________________________________ _______________________________________
+Sen.Gray,Dist.6 Rep.Hunt,Ches.14
+_________________________________________ _______________________________________
+Sen.Innis,Dist.7 Rep.Ammon,Hills.42
+_________________________________________ _______________________________________
+Sen.Avard,Dist.12 Rep.D.McGuire,Merr.14
+_______________________________________
+Rep.Spier,Hills.6

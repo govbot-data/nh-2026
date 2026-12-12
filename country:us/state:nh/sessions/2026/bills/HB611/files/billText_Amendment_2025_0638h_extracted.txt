@@ -1,0 +1,88 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2025-0638h
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Rep.D.McGuire,Merr.14
+Rep.Lynn,Rock.17
+February28,2025
+2025-0638h
+09/05
+AmendmenttoHB611-FN
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relativetorepaymentregardingappointedcounselforindigentcriminaldefendants.
+4
+5 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+6
+7 1 Adequate Representation for Indigent Defendants in Criminal Cases; Repayment. RSA 604-
+8 A:9,I,I-a,I-b,andI-carerepealedandreenactedtoreadasfollows:
+9 I. Any adult defendant who has had counsel or a public defender assigned to the defendant
+10 at the expense of the state shall be ordered by the court under paragraph I-b to repay the state
+11 through the unit of cost containment, the fees and expenses paid by the state on the defendant's
+12 behalfaccordingtoascheduleestablishedbytheadministratorofthecostcontainmentunitwiththe
+13 approval of the administrative justices of the courts on such terms as the court may order consistent
+14 withthedefendant'spresentorfutureabilitytopay,suchabilitytobedeterminedbytheunitofcost
+15 containment. The state may collect from the defendant a service charge of up to 10 percent of the
+16 total amount of fees and expenses owed by such defendant. At no time shall the defendant be
+17 required to repay, for legal services, an amount greater than the state's flat rate for a contract
+18 attorney as established contractually pursuant to RSA 604-B. If the defendant is placed on
+19 probation or sentenced to a period of conditional discharge, the defendant shall repay the state,
+20 through the department of corrections, all fees and expenses paid on his behalf on such terms as the
+21 courtmayorderconsistentwiththedefendant'spresentorfutureabilitytopay.
+22 I-a. Notwithstanding the provisions of paragraph I, any juvenile charged with being
+23 delinquent who has had counsel or a public defender assigned to him or her at the expense of the
+24 state,oranypersonliableforthesupportofthejuvenilepursuanttoRSA604-A:2-a,shallbeordered
+25 by the court to repay the state through the unit of cost containment, the fees and expenses paid by
+26 the state on the defendant's behalf according to a schedule established by the administrator of the
+27 costcontainment unit withtheapproval of theadministrativejustices of thecourts onsuchterms as
+28 the court may order consistent with the defendant's present or future ability to pay. The office of
+29 cost containment maycollect from thedefendant or thepersonliablefor his support aservicecharge
+30 of up to 10 percent of the total amount of fees and expenses owed by such defendant. At no time
+31 shall the defendant be required to repay, for legal services, an amount greater than the state's flat
+
+AmendmenttoHB611-FN
+-Page2-
+1 rate for a contract attorney as established contractually pursuant to RSA 604-B. Liability for
+2 repaymentunderthisparagraphshallendwhenthejuvenilereachestheageofmajority,exceptina
+3 casewherethejuvenilewascertifiedandtriedasanadult.
+4 I-b. The court shall enter a separate order, pursuant to the rules adopted by the
+5 commissioner of administrative services under RSA 604-A:10, IV, setting forth the terms of
+6 repayment of fees and expenses to the state, or if the court finds that the defendant is financially
+7 unable to make such payment or payments setting forth the reasons therefor. A copy of each order
+8 shall be forwarded to the commissioner of administrative services. Any defendant subject to an
+9 order under this section may petition the court for relief from the obligation imposed by this section,
+10 which may be granted only upon a finding that the defendant is unable to comply with the terms of
+11 the court's order or any modification of the order by the court. If the court does not order full
+12 payment for representation under RSA 604-A, the commissioner of administrative services or his
+13 designee shall perform an investigation to determine the defendant's present financial condition and
+14 his ability to make repayment and may petition the court for a new repayment order at any time
+15 within6yearsfromthedateoftheoriginalorder.
+16 I-c. Inacasewherecounselhasbeenappointed,thedefendantshallberequiredtonotifythe
+17 clerk of the court and the office of cost containment of each change of mail address and actual street
+18 address. Whenever notice to the defendant is required, notice to the last mail address on file shall
+19 bedeemednoticetoandbindingonthedefendant.
+20 2 Adequate Representation for Indigent Defendants in Criminal Cases; Repayment. Amend
+21 RSA604-A:9,IItoreadasfollows:
+22 II. Allpetitionsforcourtappointedcounselshallbearthefollowingwordsincapitalletters:
+23 I UNDERSTAND THAT I MAY BE REQUIRED TO REPAY THE SERVICES PROVIDED TO ME
+24 BY COURT APPOINTED COUNSEL [IF I AM CONVICTED] UNLESS THE COURT FINDS THAT
+25 IAMORWILLBEFINANCIALLYUNABLETOPAY.
+26 3 Appointment of Counsel for Nonpayment or Performance; Reference Change. Amend RSA
+27 604-A:2-f,IVtoreadasfollows:
+28 IV. When the court appoints counsel to represent a defendant in a proceeding under this
+29 section,thecourtshallgrantthedefendantrelieffromtheobligationtorepaythestateforappointed
+30 counsel fees under [RSA 604-A:9, I(b)] RSA 604-A:9, I-b, if the court determines that the defendant
+31 isfinanciallyunabletorepay.
+32 4 EffectiveDate. ThisactshalltakeeffectJanuary1,2026.
+
+AmendmenttoHB611-FN
+-Page3-
+2025-0638h
+AMENDEDANALYSIS
+This bill amends the requirements and process for the repayment of counsel fees for indigent
+criminal defendants, reverting to a prior version of the law under which the repayment may be
+requiredregardlessofconviction.

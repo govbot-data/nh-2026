@@ -1,0 +1,125 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-2088c
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+May27,2026
+2026-2088-CofC
+07/09
+1 CommitteeofConferenceReportonHB155-FN,reducingtherateofthebusinessenterprisetax.
+2
+3 Recommendation:
+4 That the House recede from its position of nonconcurrence with the Senate amendment, and
+5 concurwiththeSenateamendment,and
+6 That the Senate and House adopt the following new amendment to the bill as amended by the
+7 Senate,andpassthebillassoamended:
+8
+9 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+10
+11 1 BusinessEnterpriseTax;Returns. AmendRSA77-E:5,Itoreadasfollows:
+12 I. Every business enterprise having gross business receipts in excess of [$250,000] $400,000
+13 as defined by RSA 77-E:1, X, during the taxable period or the enterprise value tax base of which is
+14 greater than [$250,000] $400,000 shall, on or before the fifteenth day of the third month in the case
+15 of enterprises required to file a United States partnership tax return, the fifteenth day of the fifth
+16 monthinthecaseofenterprisesrequiredtofileaUnitedStatesexemptorganizationreturn,andthe
+17 fifteenthdayof thefourthmonth inthecaseof all other business enterprises, followingexpiration of
+18 its taxable period, make a return to the commissioner. For tax years beginning January 1, [2015]
+19 2029, the commissioner shall biennially adjust these threshold amounts rounding to the nearest
+20 $1,000basedonthe2-year(24-month)percentagechangeintheConsumerPriceIndexforAllUrban
+21 Consumers, Northeast Region as published by the Bureau of Labor Statistics, United States
+22 DepartmentofLaborusingtheamountpublishedforthemonthofJuneintheyearpriortothestart
+23 of the tax year. All returns shall be signed by the business enterprise or by its authorized
+24 representative, subject to the pains and penalties of perjury and the penalties provided in RSA 21-
+25 J:39.
+26 2 Appropriation; Department of Health and Human Services. The sum of $2,500,000 for the
+27 biennium ending June 30, 2027, is hereby appropriated to the department of health and human
+28 services for the purpose of supporting per-diem nursing facility rates paid out of 05-95-48-482010-
+29 2152-504. Allfundsallocatedtothedepartmentforthispurposeshallbespentduringthebiennium.
+30 The department is authorized to accept and expend any matching federal funds without prior
+31 approval of the fiscal committee. The governor is authorized to draw a warrant out of any money in
+32 thetreasurynototherwiseappropriated.
+33 3 New Section; Business Enterprise Tax; Automatic Rate Reduction Upon Certified Business
+34 TaxSurplus. AmendRSA77-Ebyinsertingaftersection2thefollowingnewsection:
+
+CommitteeofConferenceReportonHB155-FN
+-Page2-
+1 77-E:2-a AutomaticRateReductionUponCertifiedBusinessTaxSurplus.
+2 I. Inthissection:
+3 (a) "Combined business tax revenue" means the total unrestricted revenue received by
+4 the state from the business profits tax under RSA 77-A and the business enterprise tax under RSA
+5 77-E for a completed fiscal year, net of refunds, as reported in the audited annual comprehensive
+6 financialreport.
+7 (b) "Combined business tax plan" means the sum of the final official revenue estimates
+8 for the business profits tax and the business enterprise tax as adopted in the biennial operating
+9 budgetandanyrevisionsenactedinstatutepriortothecloseoftheapplicablefiscalyear.
+10 (c) "Business tax surplus" means the amount, if any, by which combined business tax
+11 revenueexceedsthecombinedbusinesstaxplanforthesamefiscalyear.
+12 II. Not later than December 31 following the close of each fiscal year, the legislative budget
+13 assistant, based upon the audited annual comprehensive financial report prepared by the
+14 department of administrative services and the official revenue reports issued by the department of
+15 revenue administration, shall certify in writing to the governor, the speaker of the house of
+16 representatives, the president of the senate, the chairs of the house ways and means, senate ways
+17 and means, house finance, and senate finance committees, and the commissioner of the department
+18 ofrevenueadministration:
+19 (a) Thecombinedbusinesstaxrevenueforthecompletedfiscalyear;
+20 (b) Thecombinedbusinesstaxplanforthesamefiscalyear;and
+21 (c) Thebusinesstaxsurplus,ifany,calculatedunderthissection.
+22 III. For each full $100,000,000 of business tax surplus certified under paragraph II, and
+23 subject to the conditions and floor set forth in paragraphs IV through VI, the rate of tax imposed
+24 under RSA 77-E:2 shall be reduced by 0.05 percentage points, effective for taxable periods beginning
+25 on or after January 1 of the calendar year immediately following the calendar year in which the
+26 certificationisissued.
+27 IV.(a) No ratereductionshall take effect under this sectionif anyof thefollowing conditions
+28 aretrueatthecloseoftheapplicablefiscalyear:
+29 (1) The revenue stabilization reserve account established under RSA 9:13-e is below
+30 itsstatutorycap;
+31 (2) Combined general fund and education trust fund unrestricted revenue for the
+32 applicablefiscalyearislessthantheofficialrevenueplanforthosefunds;or
+33 (3) Combined business tax revenue for the applicable fiscal year is less than
+34 combinedbusinesstaxrevenuefortheimmediatelyprecedingfiscalyear.
+35 (b) If any of these conditions causes a reduction to be suspended, the certified business
+36 tax surplus shall carry forward and be applied in the next succeeding fiscal year in which none of
+37 theseconditionsistrue.
+
+CommitteeofConferenceReportonHB155-FN
+-Page3-
+1 V. The rate of tax imposed under RSA 77-E:2 shall not be reduced below 0.25 percent by
+2 operation of this section. Upon the rate reaching 0.25 percent, this section shall cease to operate,
+3 andanyfurtherreductionintherateshallrequireanaffirmativeenactmentofthegeneralcourt.
+4 VI. Notlaterthan60daysfollowingeachcertificationunderparagraphII,thecommissioner
+5 of the department of revenue administration shall publish notice of any rate reduction taking effect
+6 under this section and shall issue updated forms and guidance to taxpayers. Required updates to
+7 administrative rules shall be exempt from the procedures in RSA 541-A to the extent necessary to
+8 givetimelyeffecttoaratereductionunderthissection.
+9 4 EffectiveDate.
+10 I. Section2ofthisactshalltakeeffectJune30,2026.
+11 II. TheremainderofthisactshalltakeeffectJanuary1,2027.
+
+CommitteeofConferenceReportonHB155-FN
+-Page4-
+ThesignaturesbelowattesttotheauthenticityofthisReportonHB155-FN,reducingtherateofthe
+businessenterprisetax.
+ConfereesonthePartoftheSenate ConfereesonthePartoftheHouse
+_________________________________________ _______________________________________
+Sen.Lang,Dist.2 Rep.Janigian,Rock.25
+_________________________________________ _______________________________________
+Sen.Sullivan,Dist.18 Rep.Ulery,Hills.13
+_________________________________________ _______________________________________
+Sen.Murphy,Dist.16 Rep.Sweeney,Rock.25
+_______________________________________
+Rep.Ford,Rock.3
+
+CommitteeofConferenceReportonHB155-FN
+-Page5-
+2026-2088-CofC
+AMENDEDANALYSIS
+Thisbill:
+I. Raises the amount of income needed before businesses are required to file a business
+enterprisetaxreturnwiththedepartmentofrevenueadministration.
+II. Appropriates funds to the department of health and human services for certain nursing
+facilities.
+III. Reduces the rate of the business enterprise tax in the event of certain business tax revenue
+surpluses.

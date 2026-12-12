@@ -1,0 +1,24 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1673e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+April27,2026
+2026-1673-EBA
+04/09
+EnrolledBillAmendmenttoHB348
+TheCommitteeonEnrolledBillstowhichwasreferredHB348
+ANACT relativetoeligibilityforlocalassistance.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB348
+Thisenrolledbillamendmentmakesagrammaticalcorrectiontothebill.
+EnrolledBillAmendmenttoHB348
+AmendRSA165:2-a,II(a)asinsertedbysection3ofthebillbyreplacingline2withthefollowing:
+reimbursementforthecostsofrelievingandmaintainingtheapplicant;

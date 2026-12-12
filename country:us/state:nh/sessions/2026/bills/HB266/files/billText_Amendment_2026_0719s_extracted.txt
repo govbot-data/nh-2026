@@ -1,0 +1,55 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-0719s
+Media Type: application/pdf
+
+================================================================================
+
+Sen.Birdsell,Dist19
+February13,2026
+2026-0719s
+08/05
+FloorAmendmenttoHB266
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relative to structural changes to the department of energy and creating a limited
+4 exemption from parental consent required for certain recordings under the parental
+5 billofrights.
+6
+7 Amendthebillbyreplacingallaftersection4withthefollowing:
+8
+9 5 New Paragraph; Parental Bill of Rights; Definitions Added. Amend RSA 189-B:2 by inserting
+10 afterparagraphVIthefollowingnewparagraphs:
+11 VII. “Open to the general public” means an event that is generally open to parents,
+12 guardians, family, and members of the community, including events for which attendance may
+13 requireregistration,ticketing,orinvitationforadmissionduetospace,security,orotherconcerns.
+14 VIII. “Required assessment” means any standardized assessment that is required by state
+15 orfederalstatuteorregulation.
+16 6 Parental Rights; Consent to Recording; Limited Exemption for Required Assessments and
+17 EventsOpentotheGeneralPublic. AmendRSA189-B:4,I(p)toreadasfollows:
+18 (p) To consent in writing before the state or any of its political subdivisions, including,
+19 without limitation, any school pursuant alsoto the provisions of RSA189:68, III-V, makes a video or
+20 voice recording, unless such recording is made during or as part of a court proceeding or part of a
+21 forensic interview in a criminal or other investigation by the bureau of child protective services or it
+22 istobeusedsolelyforthepurposeofasafetydemonstration,includingthemaintenanceoforderand
+23 disciplinein thecommon areas of aschool or on student transportation vehicles, or such recording
+24 ismadeasacomponentoftheadministrationofarequiredassessmentorismadeduringa
+25 school-sponsoredeventthatisopentothegeneralpublic.
+26 7 Repeal. RSA12-P:2,III,relativetocertaindutiesofthedepartmentofenergy,isrepealed.
+27 8 EffectiveDate.
+28 I. Sections5and6ofthisactshalltakeeffectuponitspassage.
+29 II. Theremainderofthisactshalltakeeffect60daysafteritspassage.
+
+FloorAmendmenttoHB266
+-Page2-
+2026-0719s
+AMENDEDANALYSIS
+Thisbill:
+I. Ensures the department's full party status in proceedings before the public utilities
+commission.
+II. Requires the department to support the public utilities commission, site evaluation
+committee,officeoftheconsumeradvocate,andanyrelatedentities.
+III. Allow the department to demand documents and specific answers from public utilities or
+relatedentities.
+IV. Creates a limited exemption from the consent requirement under the parental bill of rights
+forrequiredassessmentsandschool-sponsoredeventsopentothegeneralpublic.

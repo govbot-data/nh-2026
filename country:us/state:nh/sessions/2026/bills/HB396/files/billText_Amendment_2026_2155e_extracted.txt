@@ -1,0 +1,26 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-2155e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+June16,2026
+2026-2155-EBA
+12/05
+EnrolledBillAmendmenttoHB396
+TheCommitteeonEnrolledBillstowhichwasreferredHB396
+ANACT relative to the processing of cattle, swine, sheep, and goats at facilities not
+certifiedbytheUnitedStatesDepartmentofAgriculture.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB396
+Thisenrolledbillamendmentmakesagrammaticalcorrectiontothebill.
+EnrolledBillAmendmenttoHB396
+AmendRSA143-A:18asinsertedbysection2ofthebillbyreplacingline3withthefollowing:
+goats" means carcasses, parts, and meat[, and meat food products] of bison, elk, [or] red deer,
+cattle,

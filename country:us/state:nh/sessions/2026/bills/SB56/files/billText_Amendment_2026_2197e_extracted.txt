@@ -1,0 +1,39 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-2197e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+June23,2026
+2026-2197-EBA
+08/05
+EnrolledBillAmendmenttoSB56
+TheCommitteeonEnrolledBillstowhichwasreferredSB56
+ANACT relative to consolidating the New Hampshire health and education facilities
+authority within the business finance authority and establishing a surplus land
+revitalizationprogram.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoSB56
+Thisenrolledbillamendment providesforcontingentrenumberingtoavoidaconflictwith2026,
+95(HB1444)aswellasHB1433andHB1588 ofthe2026generallegislativesession,shouldthey
+becomelaw.
+EnrolledBillAmendmenttoSB56
+Amendthebillbyreplacingallaftersection24withthefollowing:
+25 Contingent Renumbering. The following references to RSA 162-V in this act shall be
+renumbered as RSA 162-W, 162-X, or 162-Y, as appropriate, to avoid a numbering conflict based on
+thepassageof2026,95;HB1433(2026);andHB1588(2026):
+I. RSA 162-V, as inserted by section 22 of this act, including all cross-references within the
+chapter.
+II. RSA4:39-c,asamendedbysection20ofthisact.
+III. RSA4:40,Iasamendedbysection21ofthisact.
+IV. RSA228:31-b,VIII,asamendedbysection23ofthisact.
+V. RSA162-V:2,asreferencedinsection24ofthisact.
+26 EffectiveDate.
+I. Section24ofthisactshalltakeeffectJuly1,2031.
+II. TheremainderofthisactshalltakeeffectJuly1,2026.

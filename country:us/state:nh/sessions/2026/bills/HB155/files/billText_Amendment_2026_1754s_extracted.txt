@@ -1,0 +1,61 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1754s
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Sen.Lang,Dist2
+April29,2026
+2026-1754s
+07/09
+FloorAmendmenttoHB155-FN
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relative to business enterprise tax returns and appropriating funds to the
+4 departmentofhealthandhumanservicesforlicensednursingfacilities.
+5
+6 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+7
+8 1 BusinessEnterpriseTax;Returns. AmendRSA77-E:5,Itoreadasfollows:
+9 I. Every business enterprise having gross business receipts in excess of [$250,000] $375,000
+10 as defined by RSA 77-E:1, X, during the taxable period or the enterprise value tax base of which is
+11 greater than [$250,000] $375,000 shall, on or before the fifteenth day of the third month in the case
+12 of enterprises required to file a United States partnership tax return, the fifteenth day of the fifth
+13 monthinthecaseofenterprisesrequiredtofileaUnitedStatesexemptorganizationreturn,andthe
+14 fifteenthdayof thefourthmonth inthecaseof all other business enterprises, followingexpiration of
+15 its taxable period, make a return to the commissioner. For tax years beginning January 1, [2015]
+16 2029, the commissioner shall biennially adjust these threshold amounts rounding to the nearest
+17 $1,000basedonthe2-year(24-month)percentagechangeintheConsumerPriceIndexforAllUrban
+18 Consumers, Northeast Region as published by the Bureau of Labor Statistics, United States
+19 DepartmentofLaborusingtheamountpublishedforthemonthofJuneintheyearpriortothestart
+20 of the tax year. All returns shall be signed by the business enterprise or by its authorized
+21 representative, subject to the pains and penalties of perjury and the penalties provided in RSA 21-
+22 J:39.
+23 2 Appropriation; Department of Health and Human Services. The sum of $2,500,000 for the
+24 fiscal year ending June 30, 2026, which shall be nonlapsing, is hereby appropriated to the
+25 department of health and human services for the purpose of supporting nursing home Medicaid per
+26 diem rate stabilization. The funds shall be drawn first from excess Medicaid enhancement tax
+27 revenues above the estimates contained in the operating budget and any other accounts for fiscal
+28 year 2026, and then, in the event that available Medicaid enhancement tax revenues are
+29 insufficient, from state general funds. The department is authorized to accept and expend any
+30 matchingfederalfundswithoutpriorapprovalofthefiscalcommittee. Thegovernorisauthorizedto
+31 draw a warrant for the general fund share, if any, out of any money in the treasury not otherwise
+32 appropriated.
+
+FloorAmendmenttoHB155-FN
+-Page2-
+1 3 EffectiveDate.
+2 I. Section1ofthisactshalltakeeffectJanuary1,2027.
+3 II. Theremainderofthisactshalltakeeffectuponitspassage.
+
+FloorAmendmenttoHB155-FN
+-Page3-
+2026-1754s
+AMENDEDANALYSIS
+Thisbill:
+I. Raises the amount of income needed before businesses are required to file a business
+enterprisetaxreturnwiththedepartmentofrevenueadministration.
+II. Appropriates funds to the department of health and human services for certain licensed
+nursingfacilities.

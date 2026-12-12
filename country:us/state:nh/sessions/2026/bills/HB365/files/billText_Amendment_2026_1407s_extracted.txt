@@ -1,0 +1,62 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1407s
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Sen.PerkinsKwoka,Dist21
+April8,2026
+2026-1407s
+07/08
+FloorAmendmenttoHB365-FN
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relative to the sharing of data between the department of safety and the secretary of
+4 stateforthepurposesofverifyingtheaccuracyofinformationinthecentralizedvoter
+5 registrationdatabase.
+6
+7 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+8
+9 1 CentralizedVoterRegistrationDatabase. AmendRSA654:45,IV(b)toreadasfollows:
+10 (b) Voter [database record] registration data shall be verified by matching the records
+11 withthoseofthedepartmentofsafetyandthefederalSocialSecurityAdministrationasarerequired
+12 by law, and with the records of the state agency or division charged with maintaining vital records.
+13 For this purpose the voter registration record database may be linked to the state agency or division
+14 chargedwithmaintainingvitalrecordsandthedepartmentofsafety,providedthatnolinkedagency
+15 or division may save or retain voter information or use it for purposes other than verifying the
+16 accuracyof theinformation tobe entered or contained inthe voter database. The link authorized by
+17 this subparagraph shall not allow the department of state or election officials direct access to the
+18 motor vehicle registration or driver's license records maintained by the division of motor vehicles;
+19 provided that such link shall authorize the department of state to identify voter records with out-of-
+20 state driver's license information where the record cannot be matched to an in-state driver's license
+21 obtained within the deadline provided in RSA 263:35. The secretary of state shall authorize the
+22 release of information from the voter database necessary for the department of safety to notify an
+23 individualpursuanttoRSA263:35,II. Thecommissionerofsafety[may]shallauthorizetherelease
+24 of information from motor vehicle registration and driver's license records to the extent that the
+25 information is necessary to department of state and department of safety cooperation in a joint
+26 notification to individuals of apparent discrepancies in their records to the extent that the
+27 information is necessary to resolve those discrepancies or to complete voter registration. The
+28 commissioner of safety and the secretary of state [are authorized to] shall enter into an agreement
+29 that establishes the services to be provided by the department of safety and the cost for those
+30 services. Any agreement established shall be reviewed at least once every 3 years, or as
+31 needed. The department of safety shall not be required to provide any services under this
+32 subparagraph unless an agreement is in place and there are sufficient funds in the election fund to
+33 pay the cost for the services. The system shall facilitate the completion, identification, and
+
+FloorAmendmenttoHB365-FN
+-Page2-
+1 correction of voter registration records, including but not limited to when a registered voter has died
+2 orhasbeendisenfranchisedpursuanttopartI,article11oftheNewHampshireconstitutionorRSA
+3 654:5 through RSA 654:6, or when the domicile address does not match the address provided by the
+4 sameindividualtothedepartmentofsafetyortoverifycitizenshipforvoterregistration.
+5 2 EffectiveDate. ThisactshalltakeeffectJanuary1,2027.
+
+FloorAmendmenttoHB365-FN
+-Page3-
+2026-1407s
+AMENDEDANALYSIS
+This bill requires the commissioner of safety and the secretary of state to enter into an
+agreement that enables the sharing of voter information from the department of safety with the
+secretaryofstateforuseinthecentralizedvoterdatabase.

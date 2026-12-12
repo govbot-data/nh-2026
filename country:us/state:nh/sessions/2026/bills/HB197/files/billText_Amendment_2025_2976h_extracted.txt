@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2025-2976h
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Rep.Muns,Rock.29
+Rep.Ebel,Merr.7
+Rep.Rung,Hills.12
+October2,2025
+2025-2976h
+06/05
+AmendmenttoHB197-FN
+1 Amendthebillbyreplacingsection1,paragraphIwiththefollowing:
+2
+3 I. Thisactmaybeknownasthe"PropertyTaxReliefActof2026."
+4
+5 Amendthebillbyreplacingallaftersection1withthefollowing:
+6
+7 2 Retirement System; Employer Contributions; State Share of Contributions. Amend RSA 100-
+8 A:16,II(b)and(c)toreadasfollows:
+9 (b) The contributions of each employer for benefits under the retirement system on
+10 account of group II members shall consist of a percentage of the earnable compensation of its
+11 members to be known as the "normal contribution," and an additional amount to be known as the
+12 "accrued liability contribution;" provided that beginning with state fiscal year [2013] 2027 and for
+13 eachstatefiscal year thereafter, any employer [shall pay thefull amount of suchtotal contributions]
+14 other than the state, shall pay 92.5 percent of such total contributions, and 7.5 percent
+15 thereof shall be paid by the state; and provided further that, in case of group II members
+16 employed by the state, the state shall pay both normal and accrued liability contributions.
+17 The rate percent of such normal contribution, including contributions on behalf of group II members
+18 whose group II creditable service is in excess of 40 years, in each instance shall be fixed on the basis
+19 of the liabilities of the system with respect to the particular members of the various member
+20 classificationsasshownbyactuarialvaluations,exceptasprovidedinsubparagraph(i).
+21 (c) The contributions of each employer for benefits under the retirement system on
+22 account of group I members shall consist of a percentage of the earnable compensation of its
+23 members to be known as the "normal contribution," and an additional amount to be known as the
+24 "accrued liability contribution;" provided that beginning with state fiscal year [2013] 2027 and for
+25 each state fiscal year thereafter, in the case of teachers, any employer other than the state,
+26 shall pay 92.5 percent of such total contributions, and 7.5 percent thereof shall be paid by
+27 the state; and provided further that, in case of teacher members employed by the state, the
+28 state shall pay both normal and accrued liability contributions. The rate percent of such normal
+29 contributionineachinstanceshallbefixedonthebasisoftheliabilitiesofthesystemwithrespectto
+
+AmendmenttoHB197-FN
+-Page2-
+1 the particular members of the various member classifications as shown by actuarial valuation,
+2 exceptasprovidedinsubparagraph(i).
+3 3 Appropriations. Thesumsnecessarytopaythestateshareofemployercontributionsrequired
+4 underRSA100-A:16,II(b)and(c)forthefiscalyearendingJune30,2027areherebyappropriatedto
+5 theNewHampshireretirementsystem. Thegovernorisauthorizedtodrawawarrantforsaidsums
+6 out of any money in the treasury not otherwise appropriated. Any costs of the state share of
+7 employer contributions arising in fiscal year 2028 and thereafter shall be included in the operating
+8 budgetoftheNewHampshireretirementsystem andaddressedthroughtheregularbiennial budget
+9 process.
+10 4 EffectiveDate. ThisactshalltakeeffectJuly1,2026.
+
+AmendmenttoHB197-FN
+-Page3-
+2025-2976h
+AMENDEDANALYSIS
+This bill provides that the state shall pay 7.5 percent of contributions of retirement system
+employers other than the state for group I teachers and group II members. The bill makes an
+appropriationforthispurposeforfiscalyear2027andprovidesforitsinclusioninthebudgetprocess
+infuturefiscalyears.

@@ -1,0 +1,31 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2025-3091h
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Rep.Kesselring,Hills.18
+November10,2025
+2025-3091h
+09/06
+AmendmenttoSB36
+1 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+2
+3 1 CollectionandReportingofAbortionStatistics. AmendRSA329:49-a,I(f)toreadasfollows:
+4 (f) [Estimated]Gestationalagewhentheabortionwasperformed.
+5 2 Collection and Reporting of Abortion Statistics; Effective Date. Amend 2025, 287:15, III to
+6 readasfollows:
+7 III. Section14ofthisactshalltakeeffectJuly[January]1,2027.
+8 3 EffectiveDate.
+9 I. Section1ofthisactshalltakeeffectJuly1,2027at12:01a.m.
+10 II. Theremainderofthisactshalltakeeffectuponitspassage.
+
+AmendmenttoSB36
+-Page2-
+2025-3091h
+AMENDEDANALYSIS
+This bill delays the effective date for the collection and reporting of abortion statistics, and
+changes the information required to be obtained from "estimated gestational age when the abortion
+wasperformed"to"gestationalagewhentheabortionwasperformed."

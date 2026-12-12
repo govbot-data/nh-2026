@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2025-2982h
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Rep.Ulery,Hills.13
+October3,2025
+2025-2982h
+05/09
+AmendmenttoHB524-FN
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relative to disbursement of funds by the New Hampshire vaccine association and
+4 establishing a committee to study the efficacy of the New Hampshire vaccine
+5 association.
+6
+7 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+8
+9 1 New Paragraph; New Hampshire Vaccine Association; Powers and Duties. Amend RSA 126-
+10 Q:5byinsertingafterparagraphIIthefollowingnewparagraph:
+11 III. Assessments collected by the association, including funds deposited in the state vaccine
+12 purchasefundunderRSA141-C:17-a,shallbedisbursedbytheendofeachfiscalyear.
+13 2 VaccineAssociation;CollectionofAssessments. AmendRSA126-Q:3,V(m)toreadasfollows:
+14 (m) Collect assessments from assessable entities as calculated under RSA 126-Q:4 and
+15 annually deposit said assessments, less the association's administrative costs [annually] and
+16 reserves, with the state treasurer [to the credit of] for deposit in the vaccine purchase fund
+17 established pursuant to RSA 141-C:17-a. At the written request of the association following a
+18 majority vote of the board of directors, any funds forwarded to the state treasurer for the vaccine
+19 purchase fund remaining unexpended for childhood vaccines, shall promptly be returned to the
+20 association.
+21 3 CommitteeEstablished.
+22 I. There is established a committee to study the efficacy of the New Hampshire vaccine
+23 association.
+24 II. Themembersofthecommitteeshallbeasfollows:
+25 (a) Three members of the house of representatives, appointed by the speaker of the
+26 houseofrepresentatives.
+27 (b) Twomembersofthesenate,appointedbythepresidentofthesenate.
+28 III. Members of the committee shall receive mileage at the legislative rate when attending
+29 tothedutiesofthecommittee.
+30 IV. The committee shall study the efficacy of the New Hampshire vaccine association. The
+31 committee may solicit information and testimony from any individual, agency, or entity with
+32 experienceorexpertiserelevanttothestudy.
+
+AmendmenttoHB524-FN
+-Page2-
+1 V. The members of the study committee shall elect a chairperson from among the members.
+2 The first meeting of the committee shall be called by the first-named house member. The first
+3 meeting of the committee shall be held within 45 days of the effective date of this section. Four
+4 membersofthecommitteeshallconstituteaquorum.
+5 VI. The committee shall report its findings and any recommendations for proposed
+6 legislation to the speaker of the house of representatives, the president of the senate, the house
+7 clerk,thesenateclerk,thegovernor,andthestatelibraryonorbeforeNovember1,2026.
+8 4 EffectiveDate.
+9 I. Sections1and2ofthisactshalltakeeffect60daysafteritspassage.
+10 II. Theremainderofthisactshalltakeeffectuponitspassage.
+
+AmendmenttoHB524-FN
+-Page3-
+2025-2982h
+AMENDEDANALYSIS
+This bill directs the New Hampshire vaccine association to disburse funds collected through
+assessments by the end of each fiscal year. The bill also establishes a committee to study the
+efficacyoftheNewHampshirevaccineassociation.

@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1913s
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SenateFinance
+May12,2026
+2026-1913s
+07/05
+AmendmenttoHB155-FN
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relative to business enterprise tax returns and relative to appropriations for nursing
+4 homepayments.
+5
+6 Amendthebillbyreplacingallaftersection1withthefollowing:
+7
+8 2 Department of Health and Human Services; Division of Long Term Supports and Services;
+9 Nursing Home Payments. Amend 2025, 140, 05-95-48-482010-2152, Class Note 504 to read as
+10 follows:
+11 504 The appropriation in Class 504 shall not lapse, except where noted below, shall not be used
+12 for any other purpose, and shall not be considered for budget reductions required pursuant to any
+13 section of this act or any other budget reduction, including executive orders, required of the
+14 department of health and human services. To the extent that nursing home rates paid to providers
+15 in 504-Nursing Home Payments are less than the rates established by the department, prior to
+16 applying the budget adjustment factor, any balance remaining, less transfers made into class 504
+17 [whichshall lapse], shall bepaid out to providers as alump sum payment within30 days of the year
+18 end, proportionally based on Medicaid class 504 payments made to such providers during the fiscal
+19 year. All funds which are transferred into class 504 during the fiscal year ending June 30,
+20 2026, that will not be expended, shall not lapse and are hereby appropriated to the
+21 departmentof health and human services for the state fiscal year ending June 30, 2027, for
+22 thepurposesofsupportingClass504NursingHomePayments.
+23 3 EffectiveDate.
+24 I. Section1ofthisactshalltakeeffectJanuary1,2027.
+25 II. TheremainderofthisactshalltakeeffectJune30,2026.
+
+AmendmenttoHB155-FN
+-Page2-
+2026-1913s
+AMENDEDANALYSIS
+Thisbill:
+I. Raises the amount of income needed before businesses are required to file a business
+enterprisetaxreturnwiththedepartmentofrevenueadministration.
+II. Makes all unexpended funds transferred into Class 504 during the fiscal year ending June
+30, 2026 nonlapsing and appropriates such funds to the department of health and human services
+forthepurposesofsupportingClass504nursinghomepayments.

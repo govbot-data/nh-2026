@@ -1,0 +1,101 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB455-FN-ASINTRODUCED
+2026SESSION
+26-2204
+05/08
+455-FN
+SENATEBILL
+ANACT relativetohealthplancoverageofGLP-1medications.
+SPONSORS: Sen.Prentiss,Dist5
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+ThisbillrequireshealthplanstocoverGLP-1medicationsundercertaincircumstances.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB455-FN-ASINTRODUCED
+26-2204
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Six
+ANACT relativetohealthplancoverageofGLP-1medications.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; Managed Care Law; Coverage for GLP-1 Medications. Amend RSA 420-J by
+2 insertingaftersection6-ethefollowingnewsection:
+3 420-J:6-f CoverageforGLP-1Medication.
+4 Each health carrier offering a health benefit plan in this state shall provide coverage for GLP-1
+5 medicationsif:
+6 I. Thecoveredperson'sBMIisequaltoorgreaterthan40;or
+7 II. Thecoveredperson'sBMIisequaltoorgreaterthan35,withoneormoreofthefollowing
+8 co-morbidities:
+9 (a) Type2diabetes.
+10 (b) Highbloodpressureorhypertension.
+11 (c) Coronaryarterydisease.
+12 (d) Sleepapnea.
+13 (e) Highcholesterolorhyperlipidemia.
+14 (f) Severeosteoarthritis.
+15 2 EffectiveDate. Thisactshalltakeeffect60daysafteritpassage.
+
+LBA
+26-2204
+11/15/25
+SB455-FN-FISCALNOTE
+ASINTRODUCED
+ANACT relativetohealthplancoverageofGLP-1medications.
+FISCALIMPACT:
+Estimated State Impact
+FY2026 FY2027 FY2028 FY2029
+Indeterminable Indeterminable Indeterminable
+Increase Increase Increase
+Revenue $0 (rangenot (rangenot (rangenot
+providedby providedby providedby
+agency) agency) agency)
+RevenueFund(s) GeneralFund
+Expenditures* $0 $0 $0 $0
+FundingSource(s) GeneralFund
+Appropriations* $0 $0 $0 $0
+FundingSource(s)
+*Expenditure=Costofbill *Appropriation=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2026 FY2027 FY2028 FY2029
+CountyRevenue $0 $0 $0 $0
+CountyExpenditures $0 Indeterminable Indeterminable Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalExpenditures $0 Indeterminable Indeterminable Indeterminable
+METHODOLOGY:
+This bill requires commercial health insurance carriers to provide coverage for glucagon-like
+peptide-1 receptor agonist (GLP-1) medications for individuals with a body mass index (BMI) of
+40 or higher, or for those with a BMI of 35 or higher with at least one qualifying comorbidity
+such as Type 2 diabetes, hypertension, coronary artery disease, sleep apnea, high cholesterol, or
+severeosteoarthritis.
+The Insurance Department notes this bill expands the eligible population for GLP-1 medications
+beyond the current commercial coverage model, which largely mirrors Medicare’s eligibility
+criteria. Expanding eligibility would likely increase total claims for this class of drugs, which
+
+may lead to higher overall premiums. Increased premiums could result in higher Insurance
+PremiumTaxrevenuetothestate.
+To estimate the fiscal impact precisely, the Department indicates additional analysis of NH
+Comprehensive Health Information System (CHIS) claims data would be required to model the
+expanded eligible population. Because of significant overlap among conditions such as obesity,
+diabetes, hypertension, and hyperlipidemia, the marginal increase in eligible participants and
+resulting premium impact cannot be determined. However, the Department reports that as of
+June 30, 2025, gross expenditures for commonly prescribed GLP-1/GIP drugs exceeded $650
+million statewide and are projected to surpass $1 billion by the end of plan year 2025. Based on
+potentialinduced demandof 10to20percent,increased expenditures of$100to$200millionare
+possible. TheDepartmentisabletoprovidearangeifneeded.
+The Department of Administrative Services states the bill will have no impact on the State
+Employee and Retiree Health Benefit Plan, as the RSA amended applies to fully insured
+commercial health insurance plans and does not apply to self-funded health benefit plans like
+theStateEmployeeHealthBenefitPlan.
+AGENCIESCONTACTED:
+InsuranceDepartmentandDepartmentofAdministrativeServices

@@ -1,0 +1,55 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-0268s
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Sen.Carson,Dist14
+January23,2026
+2026-0268s
+09/08
+AmendmenttoHB510-FN
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relative to establishing certain due process rights for students, student
+4 organizations, and faculty members facing disciplinary actions by state institutions
+5 ofhigherlearning,andrelativetotheeffectofmurderonadecedent'sestate.
+6
+7 Amendthebillbyreplacingallaftersection1withthefollowing:
+8
+9 2 New Paragraph; Effect of Murder on Intestate Succession, Wills, Joint Assets, Life Insurance,
+10 andBeneficiaryDesignations; DefinitionAdded. Amend RSA562-A:1byinsertingafter paragraphI
+11 thefollowingnewparagraph:
+12 I-a. “Final criminal conviction” means a judgment of conviction that has become final upon
+U1N3 conclusiAon of direct aPppellate rePview by theRNew HampsOhire supremeVcourt or expEiration of thDe time
+14 toseeksuchreview.
+15 3 Effect of Murder on Intestate Succession, Wills, Joint Assets, Life Insurance, and Beneficiary
+1 16 Designations;Murder;HowDetermined. AmendRSA562-A:5,IandIItoreadasfollows:
+17 I. [After all right to appeal has been exhausted] Upon entry of a final criminal
+18 conviction, a judgment of conviction establishing criminal responsibility for commission of the
+19 murder of the decedent conclusively establishes the convicted individual as the decedent's killer for
+20 purposesofthischapter.
+21 II. In the absence of a final criminal conviction, an individual's status as the person
+22 responsible for commission of the murder of the decedent as defined in this chapter is conclusively
+23 established by a final civil judgment to that effect entered against the individual by a court of
+24 competentjurisdiction.
+25 4 EffectiveDate.
+26 I. Section1ofthisactshalltakeeffectJuly1,2026.
+27 II. Theremainderofthisactshalltakeeffectuponitspassage.
+
+AmendmenttoHB510-FN
+-Page2-
+2026-0268s
+AMENDEDANALYSIS
+Thisbill:
+I. Establishes for students, student organizations, and faculty members of publicly funded New
+Hampshire colleges and universities the right to certain due process protections when disciplinary
+proceedings are brought against them by such institutions, and addresses the provisions'
+applicabilitytocollectivebargainingagreements.
+II. Makes thefinal criminal convictionformurder, whichis defined,thethreshold for conclusive
+establishmentofcriminalresponsibilityforthecommissionofamurder,withrespecttothemurder's
+effectonthedecedent'sestate.
+UNAPPROVED
+1

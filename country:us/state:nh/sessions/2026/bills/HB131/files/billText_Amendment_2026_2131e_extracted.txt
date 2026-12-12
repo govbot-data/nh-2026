@@ -1,0 +1,31 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-2131e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+June3,2026
+2026-2131-EBA
+05/07
+EnrolledBillAmendmenttoHB131
+TheCommitteeonEnrolledBillstowhichwasreferredHB131
+ANACT relativetobullyingandcyberbullyingprevention.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB131
+Thisenrolledbillamendmentmakestechnicalandgrammaticalcorrectionstothebill.
+EnrolledBillAmendmenttoHB131
+Amendsection1ofthebillbyreplacingline2withthefollowing:
+readasfollows:
+193-F:4PupilSafetyandViolencePrevention.
+AmendRSA193-F:6,IIasinsertedbysection2ofthebillbyreplacinglines3-5withthefollowing:
+of such incidents in the schools and the number of waivers granted for parental notification,
+the number of waivers granted for investigation extensions, and the number of out-of-state
+cyberbullyingcasesreported,investigated,andreportedtotheattorneygeneral’soffice.
+AmendparagraphIofsection5ofthebillbyreplacingitwiththefollowing:
+I. Section3ofthisactshalltakeeffectJanuary1,2027.

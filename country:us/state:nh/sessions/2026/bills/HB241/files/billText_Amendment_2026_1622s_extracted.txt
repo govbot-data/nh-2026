@@ -1,0 +1,31 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1622s
+Media Type: application/pdf
+
+================================================================================
+
+SenateHealthandHumanServices
+April22,2026
+2026-1622s
+05/07
+AmendmenttoHB241-FN
+1 AmendRSA420-J:7-f,Iasinsertedbysection2ofthebillbyreplacingitwiththefollowing:
+2
+3 I. Health carriers shall develop, in accordance with guidelines established by the insurance
+4 department, a program to provide access to a broad spectrum of covered pain management services,
+5 including, but not limited to, non-medication, nonsurgical treatment modalities, and non-opioid
+6 medication treatment options that serve as alternatives to opioid prescribing, including restorative
+7 therapies, behavioral health approaches, or integrative health therapies, such as acupuncture,
+8 chiropractic and osteopathic treatments, massage, or movement therapies. This plan shall be
+9 approvedbythedepartmentasacomponentoftheformfilingandapprovalprocess.
+10
+11 AmendRSA420-J:7-f,IVandVasinsertedbysection2ofthebillbyreplacingitwiththefollowing:
+12
+13 IV. Health carriers shall not require a covered person to obtain prior authorization for
+14 accesstotheprogramofpainmanagement.
+15 V. Carriers may establish utilization controls, including prior authorization or step therapy
+16 requirements, for clinically appropriate non-opioid drugs approved by the United States Food and
+17 DrugAdministrationforthetreatmentormanagementofpain,buttheyshallnotbemorerestrictive
+18 or extensive than the least restrictive or extensive utilization controls applicable to any clinically
+19 appropriateopioiddrug.

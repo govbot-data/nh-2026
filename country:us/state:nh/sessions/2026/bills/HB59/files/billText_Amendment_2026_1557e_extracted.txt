@@ -1,0 +1,30 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1557e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+April29,2026
+2026-1557-EBA
+04/07
+EnrolledBillAmendmenttoHB59-FN
+TheCommitteeonEnrolledBillstowhichwasreferredHB59-FN
+ANACT relative to the assault of a firefighter, emergency medical care provider, or law
+enforcementofficer.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB59-FN
+Thisenrolledbillamendmentmakestechnicalcorrectionstothebill.
+EnrolledBillAmendmenttoHB59-FN
+Amend the bill by inserting after section 3 the following and renumbering the original section 4 to
+readas6,respectively:
+4 FirstDegreeAssault;Elements. AmendRSA631:1,I(d)toreadasfollows:
+(d) Knowingly or recklessly causes serious bodily injury to a person under 13 years of
+age[.];or
+5 SecondDegreeAssault;Elements. AmendRSA631:2,I(f)toreadasfollows:
+(f) Purposelyorknowinglyengagesinthestrangulationofanother[.];or

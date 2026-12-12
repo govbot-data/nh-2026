@@ -1,0 +1,84 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1751h
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Rep.Grote,Rock.24
+April29,2026
+2026-1751h
+09/08
+AmendmenttoSB298-FN
+1 Amendthebillbyreplacingsection1withthefollowing:
+2
+3 1 NewParagraph; Alcoholismand Alcohol Abuse;Definitions. Amend RSA172-B:1byinserting
+4 afterparagraphXIIIthefollowingnewparagraph:
+5 XIII-a. "Recoveryresidence" means ahome-like environment for individuals recoveringfrom
+6 substance use disorder centered around peer-support that provides an alcohol-free and drug-free
+7 living environment or any other business holding themselves out as recovery housing, sober living,
+8 or a recovery residence. This term shall not include a halfway house, treatment unit, or
+9 detoxificationfacility.
+10
+11 AmendRSA172-B:2,V(a)(3)asinsertedbysection2ofthebillbyreplacingitwiththefollowing:
+12
+13 (3) Criteria by which the department may revoke certification of [exclude] a
+14 residence [from the list] if the frequency [or] and/or severity of complaints received supports a
+15 determination that the recovery [housing] residence at issue does not maintain standards or
+16 provideanenvironmentthatappropriatelysupportsrecovery.
+17
+18 AmendRSA172-B:2,VII(b)-(d)asinsertedbysection2ofthebillbyreplacingitwiththefollowing:
+19
+20 (b) The certifying body shall investigate complaints received by the department
+21 regarding non-compliance with [NARR] nationally recognized standards. The certifying body
+22 shall provide an annual report to the department, and shall report quarterly on any newly certified
+23 [houses] residences or [houses] residences that are out of compliance. The certifying body shall
+24 inform the department and the municipality in which a recovery house operates within [5] 3
+25 businessdaysif[arecoveryhouse's]certificationissuspendedorrevoked.
+26 [(c) The department shall identify certified recovery houses in good-standing on the
+27 registrycreatedpursuanttoparagraphV.
+28 (d) The department shall adopt rules, pursuant to RSA 541-A, relative to the process for
+29 certificationandtherequirementsofthisparagraph.]
+30
+31 Amend RSA 172-B:2, VIII and IX as inserted by section 2 of the bill by replacing it with the
+32 following:
+
+AmendmenttoSB298-FN
+-Page2-
+1 VIII. AllrecoveryresidencesoperatinginthestateofNewHampshireshallfilewith
+2 the department, on a form prescribed by the department, within 120 days of the effective
+3 date of this section to initiate the certificationprocess. For any recovery housing residence
+4 that begins operations after the effective date of this section, the required form shall be
+5 filed with the department no later than 30 days before the first resident begins occupancy.
+6 Thefollowinginformationshallbeincludedontheform:
+7 (a) Thenameandcontactinformationoftheoperator;
+8 (b) Thefirstdateofoccupancy;
+9 (c) Information related to any existing certification or equivalent accreditation
+10 theresidencehasobtainedorisintheprocessofobtaining;and
+11 (d) Anyotherinformationrequiredbythedepartmentthroughrule.
+12 IX. All recovery residences operating within the state of New Hampshire shall
+13 obtain and maintain certification directly or through a contracted entity pursuant to the
+14 rulesadoptedunderthischapterandthefollowing:
+15 (a) Certification shall be completed within 12 months of filing. A recovery
+16 residence shall not operate without certification unless it is actively engaged in efforts to
+17 obtain certification. For purposes of identifying this 12-month time frame, a recovery
+18 housing residence is considered to begin operating on the date that the first resident
+19 occupiestheresidence.
+20 (b) If the department finds that a recovery residence is operating without
+21 certification, the department shall issue by certified mail a cease operations notice. The
+22 department shall notify the municipality in which a recovery house operates and the
+23 attorneygeneralforprosecution.
+24 (c) No person, business, or government entity shall advertise or represent any
+25 residence or other building to be a recovery residence, sober living home, or any other
+26 alcohol and drug free housing for persons recovering from substance use disorder unless
+27 theresidenceorbuildingmeetsoneofthefollowingconditions:
+28 (1) Theresidenceorbuildingiscertifiedunderthischapter;or
+29 (2) Theresidenceorbuildingisregulatedandlicensedbythedepartment.
+30
+31 Amendthebillbyreplacingallaftersection3withthefollowing:
+32
+33 4 Department of Health and Human Services; Funding. The department shall not be required
+34 to implement the provisions of this act until such date that the program is sufficiently funded to
+35 meettherequirementsofsections1through3ofthisact.
+36 5 EffectiveDate. ThisactshalltakeeffectJuly1,2027.

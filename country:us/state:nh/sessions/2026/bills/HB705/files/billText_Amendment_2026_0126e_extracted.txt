@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-0126e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+January15,2026
+2026-0126-EBA
+09/05
+EnrolledBillAmendmenttoHB705
+TheCommitteeonEnrolledBillstowhichwasreferredHB705
+ANACT relativetohealthcarecosttransparency.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB705
+Thisenrolledbillamendmentmakestechnicalchangestothebill,includingrenumberingsection
+numberstoavoidconflictwith2025,262.
+EnrolledBillAmendmenttoHB705
+Amend RSA 420-J:20 through 420-J:26, as inserted by section 1 of the bill, by renumbering sections
+RSA420-J:20through420-J:26toreadasRSA420-J:27throughRSA420-J:33,respectively.
+Amendsection1ofthebillbyreplacingline2withthefollowing:
+insertingaftersection26thefollowingnewsubdivision:
+AmendRSA420-J:28,IIIasinsertedbysection1ofthebillbyreplacinglines2-3withthefollowing:
+under RSA 420-J:29 in 3 machine-readable files, in accordance with the method and format
+requirementsdescribedinRSA420-J:30,andupdatedasrequiredunderRSA420-J:30,III.
+Amend the introductory paragraph of RSA 420-J:29, II(c) as inserted by section 1 of the bill by
+replacingline7withthefollowing:
+ConsistentwithRSA420-J:32,II,nothinginthisparagraphrequiresthedisclosureofinformation
+
+ENROLLEDBILLAMENDMENTTOHB705
+-Page2 -
+Amend RSA 420-J:29, III(d)(3) as inserted by section 1 of the bill by replacing line 6 with the
+following:
+RSA420-J:32,II,nothinginthisparagraphrequiresthedisclosureofinformationthatwouldviolate
+AmendtheintroductoryparagraphofRSA420-J:30,Iasinsertedbysection1ofthebillbyreplacing
+line1withthefollowing:
+I. Pricinginformationfromthemachine-readablefilesdescribedinRSA420-J:29shallbe
+AmendRSA420-J:30,IIIasinsertedbysection1ofthebillbyreplacingline2withthefollowing:
+420-J:29andtheinformationsubmittedtothecommissionerdescribedinthissubdivisionona
+AmendRSA420-J:30,IVasinsertedbysection1ofthebillbyreplacingline2withthefollowing:
+thissubdivisionandmakeitavailabletothepublicthroughanonlinetoolthatfacilitatesmarket

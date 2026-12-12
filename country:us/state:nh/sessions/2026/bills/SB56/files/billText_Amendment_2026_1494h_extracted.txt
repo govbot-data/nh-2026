@@ -1,0 +1,134 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1494h
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Rep.Layon,Rock.13
+Rep.Slottje,Hills.13
+April14,2026
+2026-1494h
+07/08
+AmendmenttoSB56
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relative to consolidating the New Hampshire health and education facilities
+4 authority within the business finance authority and establishing a surplus land
+5 revitalizationprogram.
+6
+7 Amendthebillbyreplacingallaftersection19withthefollowing:
+8
+9 20 Powers Of The Governor And Council In Certain Cases; Acquisition And Disposal Of Real
+10 Estate; Disposal of Highway, Federal, or Turnpike Funded Real Estate. Amend the introductory
+11 paragraphofRSA4:39-ctoreadasfollows:
+12 [Disposal] Except as provided in RSA 204-D, RSA 162-V, and RSA 228:31-b, disposal of
+13 real estate purchased with state or federal highway funds, or both, or with turnpike funds shall
+14 occurasfollows:
+15 21 Powers Of The Governor And Council In Certain Cases; Acquisition And Disposal Of Real
+16 Estate;DisposalofRealEstate. AmendRSA4:40,Itoreadasfollows:
+17 I. Except as provided in RSA 4:39-c, RSA 162-V, RSA 228:31-b, and RSA 204-D, upon
+18 recommendation of the head of any state department having jurisdiction over the same, all requests
+19 for the disposal or leasing of state-owned properties shall be reviewed and approved by the long
+20 range capital planning and utilization committee, with advice from the council on resources and
+21 development,prior tosubmissiontothegovernor and councilfor approval. Upondeterminationthat
+22 thepropertyisnolongerneededbythestate,thegovernorandcouncilshallfirstofferittothetown,
+23 city, or county in which the property is located. If the town, city, or county refuses the offer, the
+24 governorandcouncilmaysell,convey,transfer,orleasetherealproperty.
+25 22 New Chapter; Surplus Land Revitalization Program. Amend RSA by inserting after chapter
+26 162-Uthefollowingnewchapter:
+27 CHAPTER162-V
+28 SURPLUSLANDREVITALIZATIONPROGRAM
+29 162-V:1 Definitions. Asusedinthischapter:
+30 I. “Authority”meansthebusinessfinanceauthorityestablishedunderRSA162-A.
+31 II. “Department”meansthedepartmentoftransportationestablishedunder21-L:2.
+32 III. “Commissioner”meansthecommissionerofthedepartmentoftransportation.
+
+AmendmenttoSB56
+-Page2-
+1 IV. “Committee” means the long range capital planning and utilization committee
+2 establishedunderRSA17-M.
+3 V. “Stateownedproperty”meansrealpropertyheldbythedepartmentoftransportation.
+4 162-V:2 Transfer of Property. The provisions of RSA 4:40 and 4:39-c notwithstanding, the
+5 governor and council may transfer surplus state owned property to the authority for certain uses
+6 consistentwiththeauthority’spurposeunderthefollowingprocedure:
+7 I. The authority shall petition the department to acquire property the authority determines
+8 to be suitable for purposes authorized by RSA 162-A:6, V, VI, VII, VIII, XIV, and XXIII, and such
+9 petition shall include a certification of the authority’s intention to use the property for such
+10 authorizedpurposes. Thepetitionshallalsostatewhethertheauthoritydesirestoleaseorpurchase
+11 thepropertyfromthedepartment.
+12 II. The department shall, in response to such petition, notify the authority in writing
+13 whether the department considers the property surplus and whether it agrees with the authority’s
+14 determination that the property is suitable for use or uses authorized by RSA 162-A:6, V, VI, VII,
+15 VIII,XIV,andXXIII. Thisdeterminationshallbeatthedepartment’ssolediscretion.
+16 III. If the department considers the property surplus and suitable for the authority’s
+17 intendeduseoruses,thedepartmentmaydecidetoleaseorsellthepropertytotheauthority. Upon
+18 making such determination, the department shall include in its written notice any terms and
+19 conditionsofsuchtransfer,includingthepriceasprovidedforbyRSA162-V:3.
+20 IV. If the department and the authority reach an agreement on the transfer of the property,
+21 the department may submit the proposed transfer to the committee for review of whether the
+22 propertyisnolongerneededbythestate.
+23 V. If thecommitteehasalreadydetermined thatthepropertyissurplus undertheprocesses
+24 set forth in RSA 4:39-c or RSA 4:40, then the committee’s review shall be limited to whether any
+25 circumstances have changed that would affect its original determination. If the committee
+26 determines the property is surplus, it shall notify the authority and the department. The
+27 department may then request that the governor and council approve the agreement to transfer, and
+28 thesameshallbeeffectiveuponapproval.
+29 VI. The department may, at any time prior to approval of the governor and council, rescind
+30 anyagreementwiththeauthority. Nothinghereinshallrequirethedepartmenttotransferproperty
+31 totheauthority.
+32 162-V:3 Compensation. Transfer of property under this chapter shall be for such price and
+33 subject to said further terms and conditions as in the opinion of the commissioner, are reasonable
+34 andappropriatetoeffectuatethepurposesofthischapter,provided,however,that:
+35 I. All proceeds from salesof surplus propertyowned bythedepartment shall bedeposited in
+36 thefundfromwhichtheyoriginated.
+
+AmendmenttoSB56
+-Page3-
+1 II. Surplus property held by the department which was acquired, in whole or in part, with
+2 highway funds shall be transferred to the authority for not less than the minimum compensation
+3 required to replenish the highway fund in the amount for which the property was originally
+4 acquired.
+5 III. Surplus property held by the department which was acquired, in whole or in part, with
+6 federal or turnpike funds shall be transferred to the authority for no less than the minimum
+7 compensationrequiredbyfederallaworcontrollingturnpikerevenuebondresolution.
+8 162-V:4 UsesofPropertySoAcquired.
+9 I. After acquiring state owned property through the procedure set forth in this chapter, the
+10 authority may develop such land and take any actions it deems necessary to further use or uses
+11 authorizedbyRSA162-A:6,V,VI,VII,VIII,XIV,andXXIII.
+12 II. The authority may lease, sell, or otherwise transfer property it acquires under this
+13 chapter if the tenant, purchaser, or transferee enters into a written agreement with the authority
+14 that the property will be used in a manner authorized by RSA 162-A:6, V, VI, VII, VIII, XIV, and
+15 XXIII. If any property so leased, sold, or transferred ceases to be used in such a manner, ownership
+16 and/orcontrolofthepropertyshallreverttotheauthority.
+17 III. If the authority seeks to transfer the property to any third party for use or uses not
+18 authorized by RSA 162-A:6, V, VI, VII, VIII, XIV, and XXIII, the authority shall first offer to sell the
+19 property to the State of New Hampshire for an amount of compensation equal to that which the
+20 authoritypaidtoacquirethepropertyunderRSA162-V:3.
+21 23 Administration of Transportation Laws; Commissioner, Deputy and Assistant
+22 Commissioners; Disposal of Highway or Turnpike Funded Real Estate. Amend RSA 228:31-b, VIII
+23 toreadasfollows:
+24 VIII. [All] Subject to the specific processes set forth more fully in RSA 4:39-c, RSA
+25 4:40, RSA 162-V, and RSA 204-D, all requests for disposal of surplus property owned by the
+26 departmentoftransportationshallbereviewedandapprovedbythelongrangecapitalplanningand
+27 utilizationcommitteepriortosubmissiontothegovernorandcouncilforapproval.
+28 24 Prospective Repeal. RSA 162-V:2, relative to the transfer of property under the surplus land
+29 revitalizationprogram,isrepealed.
+30 25 EffectiveDate.
+31 I. Section24ofthisactshalltakeeffectJuly1,2031.
+32 II. TheremainderofthisactshalltakeeffectJuly1,2026.
+
+AmendmenttoSB56
+-Page4-
+2026-1494h
+AMENDEDANALYSIS
+Thisbill:
+I. Provides for the consolidation of the New Hampshire health and education facilities authority
+with and into the New Hampshire business finance authority, including the transfer of all assets,
+assumption of all debts and obligations, transfer of all employees, and the establishment of the New
+Hampshire Business finance authority as the successor in interest for all rights and obligations of
+theNewHampshirehealthandeducationfacilitiesauthority.
+II. Makeschangestoprovisionsofstatutegoverningthebusinessfinanceauthority’sissuanceof
+bonds.
+III. Establishesasurpluslandrevitalizationprogram.

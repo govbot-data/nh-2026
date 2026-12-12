@@ -1,0 +1,35 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-2188e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+June22,2026
+2026-2188-EBA
+09/07
+EnrolledBillAmendmenttoHB244
+TheCommitteeonEnrolledBillstowhichwasreferredHB244
+ANACT updatingandrecodifyingthemunicipalenforcementofthebuildingandfirecode.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB244
+Theenrolledbillamendmentmakesgrammaticalcorrectionstothebill.
+EnrolledBillAmendmenttoHB244
+AmendRSA155-A:3-i,IIIasinsertedbysection9ofthebillbyreplacingline4withthefollowing:
+amendmenttoabuildingcodetobesentelectronicallyorbyfirstclassmailshallincludea
+AmendRSA155-A:8-b,IVasinsertedbysection14ofthebillbyreplacingline1withthefollowing:
+IV. A copy of the order with proof of service shall be filed with the clerk of the district court
+of
+Amend paragraphs II through V as inserted by section 64 of the bill by replacing them with the
+following:
+II. RSA 673:3, IV, relative to the zoning board of adjustment and building code board of
+appeals.
+III. RSA 673:22, II, relative to the transfer of documents upon abolition of a zoning
+ordinanceorbuildingcode.
+IV. RSA674:34,relativetothepowersofthebuildingcodeboardofappeals.
+V. RSA674:52-a,relativetoorderingabuildingvacated.

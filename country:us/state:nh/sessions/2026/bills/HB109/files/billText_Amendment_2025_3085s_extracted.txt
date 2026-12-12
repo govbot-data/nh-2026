@@ -1,0 +1,31 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2025-3085s
+Media Type: application/pdf
+
+================================================================================
+
+SenateJudiciary
+November5,2025
+2025-3085s
+09/05
+AmendmenttoHB109-FN
+1 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+2
+3 1 CriminalCode;FalseReportstoLawEnforcement. AmendRSA641:4toreadasfollows:
+4 641:4 FalseReportstoLawEnforcement.
+5 ApersonisguiltyofaclassAmisdemeanorifheorshe:
+6 I. Knowingly gives or causes to be given false information to any law enforcement officer
+7 withthepurposeofinducingsuchofficertobelievethatanotherhascommittedanoffense;or
+8 II. Knowingly gives or causes to be given information to any law enforcement officer
+9 concerning the commission of an offense, or the danger from an explosive or other dangerous
+10 substance, knowing that the offense or danger did not occur or exist or knowing that he or she has
+11 noinformationrelatingtotheoffenseordanger.
+12 2 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+AmendmenttoHB109-FN
+-Page2-
+2025-3085s
+AMENDEDANALYSIS
+This bill enhances the penalty for the offense of false reports to law enforcement from a
+misdemeanortoaclassAmisdemeanor.

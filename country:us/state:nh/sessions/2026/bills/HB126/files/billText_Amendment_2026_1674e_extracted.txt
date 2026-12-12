@@ -1,0 +1,24 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1674e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+April27,2026
+2026-1674-EBA
+04/09
+EnrolledBillAmendmenttoHB126
+TheCommitteeonEnrolledBillstowhichwasreferredHB126
+ANACT relativetoprescriptionsforcertaincontrolleddrugs.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB126
+Thisenrolledbillamendmentmakesagrammaticalcorrectiontothebill.
+EnrolledBillAmendmenttoHB126
+AmendRSA318-B:9,IV(a)asinsertedbysection1ofthebillbyreplacingline1withthefollowing:
+(a) ScheduleIIorIIIcontrolleddrugsthatarecommerciallypackagedfordispensing

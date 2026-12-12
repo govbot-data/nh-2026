@@ -1,0 +1,53 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1083s
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Sen.Gray,Dist6
+March6,2026
+2026-1083s
+08/07
+FloorAmendmenttoHB317
+1 AmendRSA659:13,I(c)(2)asinsertedbysection1ofthebillbyreplacingitwiththefollowing:
+2
+3 (2) A moderator, clerk, supervisor, or selectman may verify a voter's identity if such
+4 moderator,clerk,supervisor,orselectmanpersonallyknowsthevoter.
+5
+6 AmendRSA659:13,I(c)(4)asinsertedbysection1ofthebillbyreplacingitwiththefollowing:
+7
+8 (4) A moderator, clerk, supervisor, or selectman of the checklist that verifies a
+9 voter's identity pursuant to subparagraph (2) shall be required to complete and retain the following
+10 form:
+11 AttestationOfIdentityForARegisteredVoterOnElectionDay
+12 (Note:thevotermustbelistedonthechecklistatthevotinglocation.)
+13 I__________(PrintedName),inaccordancewiththeauthoritygrantedtomeinRSA659:13,I(c)asa
+14 moderator, clerk, supervisor, or selectman of the checklist (circle one) do attest under the penalty of
+15 perjurythat:
+16 __________(PrintedNameofVoter)__________(NHVoterIdentificationNumber)
+17 Isknowntomeasstatedhere:
+18 ______________________________
+19 __________Signature__________Office
+20 I __________, in accordance with the authority granted to me in RSA 659:13, I(c) as a moderator or
+21 clerk (circle one) do attest under the penalty of perjury that I have witnessed the above attestation
+22 and believe it to be true and in accordance with the provisions of RSA 659:13, I(c) and that I did not
+23 maketheattestationabove.
+24 __________Signature__________Office
+25
+26 Amend the bill by inserting after section 1 the following and renumbering the original section 2 to
+27 readas3:
+28
+29 2 VerificationofIdentityforPurposesofVoting. AmendRSA654:12,I(d)(4)toreadasfollows:
+30 (4) Any other evidence that reasonably establishes that it is more likely than not
+31 that the person is who they claim to be[, including verification of the person's identity by the
+32 moderator or another election official]. Notwithstanding any law to the contrary, [Residents]
+
+FloorAmendmenttoHB317
+-Page2-
+1 residents of a nursing home or similar facility may prove their identity through verification of
+2 identity by the administrator of the facility or by his or her designee. For the purposes of this
+3 section, the application of a person whose identity has been verified by an official of a nursing home
+4 or similar facility shall be treated in the same manner as the application of a person who proved his
+5 orheridentitywithaphotoidentification.

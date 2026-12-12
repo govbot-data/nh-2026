@@ -1,0 +1,51 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1015s
+Media Type: application/pdf
+
+================================================================================
+
+SenateElectionLawandMunicipalAffairs
+March3,2026
+2026-1015s
+07/09
+AmendmenttoHB317
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT allowingasupervisorofthechecklisttoverifyaperson'sidentity,withidentification,
+4 iftheypersonallyknowthatperson.
+5
+6 AmendRSA659:13,I(c)asinsertedbysection1ofthebillbyreplacingitwiththefollowing:
+7
+8 (c)(1) If the voter does not have a valid photo identification, the ballot clerk shall direct
+9 thevotertoseethesupervisorofthechecklist.
+10 (2) A moderator, clerk, or supervisor may verify a voter's identity if such moderator,
+11 clerk,orsupervisorpersonallyknowsthevoter.
+12 (3) The supervisor of the checklist shall review the voter's qualifications and
+13 determine if the voter's identity can be verified. If the supervisor of the checklist determines that
+14 the voter's qualifications and identity are established, the voter shall be allowed to vote. If the
+15 supervisor of the checklist determines that the voter's qualifications and identity have not been
+16 established, the voter shall not be allowed to vote. A voter not allowed to vote as a result of the
+17 determination of the supervisor of the checklist may take an immediate appeal to the superior court
+18 asprovidedinRSA654:12,V.
+19 (4) A moderator, clerk, or supervisor of the checklist that verifies a voter's identity
+20 pursuanttosubparagraph(2)shallberequiredtocompleteandretainthefollowingform:
+21 AttestationOfIdentityForARegisteredVoterOnElectionDay
+22 (Note:thevotermustbelistedonthechecklistatthevotinglocation.)
+23 I__________(PrintedName),inaccordancewiththeauthoritygrantedtomeinRSA659:13,I(c)asa
+24 moderator,clerk,supervisorofthechecklist(circleone)doattestunderthepenaltyofperjurythat:
+25 __________(PrintedNameofVoter)__________(NHVoterIdentificationNumber)
+26 Isknowntomeasstatedhere:
+27 ______________________________
+28 __________Signature__________Office
+29 I __________, in accordance with the authority granted to me in RSA 659:13, I(c) as a moderator or
+30 clerk (circle one) do attest under the penalty of perjury that I have witnessed the above attestation
+31 andbelieveittobetrueandinaccordancewiththeprovisionsofRSA659:13,I(c).
+32 __________Signature__________Office
+
+AmendmenttoHB317
+-Page2-
+2026-1015s
+AMENDEDANALYSIS
+This bill allows a supervisor of the checklist to verify a person's identity, with identification, if
+theypersonallyknowthatperson.

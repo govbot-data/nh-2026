@@ -1,0 +1,29 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1048s
+Media Type: application/pdf
+
+================================================================================
+
+SenateFinance
+March4,2026
+2026-1048s
+07/09
+AmendmenttoHB639-FN
+1 AmendRSA359-V:1,Vasinsertedbysection3ofthebillbyreplacingitwiththefollowing:
+2
+3 V. "Digital asset exchange" means any platform or network established for purchasing,
+4 selling,staking,orexchangingdigitalassets.
+5
+6 AmendRSA359-V:3,IVandVasinsertedbysection3ofthebillbyreplacingitwiththefollowing:
+7
+8 IV. A person engaging in the act of digital asset mining or staking solely with that person’s
+9 own funds or digital assets and not the funds or digital assets of another, shall not be deemed to be
+10 offeringorsellingasecuritypursuanttoRSA421-B.
+11 V. Adigitalassetexchangethatofferstoprovidestakingasaservicetoanypersonshallnot
+12 bedeemedtobeofferingorsellingasecuritypursuanttoRSA421-Bprovidedthat:
+13 (a) Thedigitalassetsstakeddonotleavethecontrolofthedigitalassetexchange;or
+14 (b) The digital assets remain under the control of the person who owns them. Nothing
+15 in this chapter shall preclude the secretary of state or the secretary of state's designee from
+16 instituting appropriate proceedings against a person or digital asset exchange that falsely claims to
+17 beofferingdigitalassetstakingasaserviceunderRSA421-B.

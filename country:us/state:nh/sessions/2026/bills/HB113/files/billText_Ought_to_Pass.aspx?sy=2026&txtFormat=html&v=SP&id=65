@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HB113 &#x2014; Version adopted by both bodies - NH General Court</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0.75rem 0.75rem 2rem;
+            background: #f2f2f2;
+            color: #000;
+        }
+        .doc-header, .doc-note {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 0.75rem;
+            max-width: 52rem;
+            margin: 0 auto 0.75rem;
+        }
+        .doc-header h1 { font-size: 1.05rem; color: #003366; margin: 0 0 0.25rem; }
+        .doc-header a { color: #000080; }
+        .doc-header a:hover { text-decoration: underline; }
+        .doc-note { border-left: 4px solid #c00; padding: 0.5rem 0.75rem; background: #fff; }
+        .bill-text { max-width: 52rem; margin: 0 auto; background: #fff; padding: 1.5rem; overflow-x: auto; }
+        /*
+            The stored text sets pixel widths (a 648px table in places). Overriding them
+            lets the document reflow at narrow widths, which 1.4.10 requires; anything that
+            genuinely cannot shrink scrolls inside .bill-text rather than the whole page.
+        */
+        .bill-text table { max-width: 100% !important; width: auto !important; }
+        .bill-text img { max-width: 100%; height: auto; }
+        .bill-text pre { white-space: pre-wrap; font-family: "Century Schoolbook", Georgia, serif; }
+        .skip-link { position: absolute; left: -9999px; top: 0; background: #fff; padding: 0.5rem 0.75rem; border: 2px solid #000080; }
+        .skip-link:focus { left: 0.5rem; }
+        :focus-visible { outline: 3px solid #000080; outline-offset: 2px; }
+        @media print {
+            body { background: #fff; padding: 0; }
+            .doc-header, .skip-link { display: none; }
+            .bill-text { max-width: none; padding: 0; }
+        }
+    </style>
+        <style>
+			.cs2E86D3A6{text-align:center;text-indent:0pt;margin:0pt 0pt 0pt 0pt}
+			.cs5925EB86{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:bold;font-style:normal;}
+			.cs95E872D0{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 0pt}
+			.csDD5E5F52{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:normal;font-style:normal;}
+			.csED7826F6{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:14pt;font-weight:bold;font-style:italic;}
+			.csE0B838BE{text-align:justify;text-indent:-86pt;margin:0pt 0pt 0pt 86pt}
+			.csA16174BA{color:#000000;background-color:transparent;font-family:Arial;font-size:10pt;font-weight:normal;font-style:normal;}
+			.cs9224F58F{text-align:justify;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:12pt;mso-line-height-rule:exactly}
+			.csC970676{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:12pt;mso-line-height-rule:exactly}
+			.cs5ADD8C59{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:9pt;font-weight:normal;font-style:normal;}
+			.csE2DB38B2{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:9pt;font-weight:bold;font-style:italic;}
+			.cs5D3E032C{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:9pt;font-weight:normal;font-style:normal;text-decoration: line-through;}
+			.cs41ED3027{text-align:center;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:12pt;mso-line-height-rule:exactly}
+			.csE3E0FE0B{color:#000000;background-color:transparent;font-family:'Century Schoolbook';font-size:10pt;font-weight:normal;font-style:italic;}
+			.cs5CA3ADAD{text-align:left;text-indent:0pt;margin:0pt 0pt 0pt 54pt;line-height:12pt;mso-line-height-rule:exactly}
+			.csF0A1D375{text-align:justify;text-indent:0pt;margin:0pt 0pt 0pt 0pt;line-height:1.5}
+			.cs640F44ED{color:#000000;background-color:transparent;font-family:Cambria;font-size:10pt;font-weight:normal;font-style:normal;}
+		</style>
+</head>
+<body>
+    <a class="skip-link" href="#text">Skip to bill text</a>
+
+    <div class="doc-header">
+        <h1>HB113 &#x2014; Version adopted by both bodies</h1>
+        <p>
+            <a href="/bill_status/legacy/bs2016/default.aspx">New Bill Status Search</a>
+        </p>
+    </div>
+
+        <main id="text" class="bill-text">
+
+		<p class="cs2E86D3A6"><span class="cs5925EB86">HB 113 - VERSION ADOPTED BY BOTH BODIES</span></p><p class="cs2E86D3A6"><span class="cs5925EB86">&nbsp;</span></p><p class="cs95E872D0"><span class="csDD5E5F52">5Mar2026... 0541h</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">2025 SESSION</span></p><p class="cs95E872D0" style="tab-stops:left 396pt;"><span class="csDD5E5F52">	25-0059</span></p><p class="cs95E872D0" style="tab-stops:left 396pt;"><span class="csDD5E5F52">	08/11</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs95E872D0" style="tab-stops:left 108pt;"><span class="csDD5E5F52">HOUSE BILL	</span><span class="csED7826F6">113</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE"><span class="csDD5E5F52">AN ACT	</span><a name="bkTitleDraft0"><span class="csDD5E5F52">relative to OHRV operation on certain highways within the town of Windsor.</span></a></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE" style="tab-stops:left 86.45pt;"><span class="csDD5E5F52">SPONSORS:	Rep. Colcombe, Hills. 30; Rep. Creighton, Hills. 30</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE" style="tab-stops:left 86.45pt;"><span class="csDD5E5F52">COMMITTEE:	Resources, Recreation and Development</span></p><p class="cs95E872D0" style="tab-stops:left 90pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs95E872D0" style="tab-stops:left 90pt;"><span class="csA16174BA">-----------------------------------------------------------------</span></p><p class="cs95E872D0" style="tab-stops:left 90pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">ANALYSIS</span></p><p class="cs2E86D3A6"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs9224F58F" style="tab-stops:left 18pt left 86.45pt;"><span class="csDD5E5F52">	This bill designates a portion of certain highways within the town of Windsor for OHRV operation.</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs95E872D0"><span class="csDD5E5F52">- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - </span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="csC970676" style="tab-stops:left 14.4pt left 82.8pt;"><span class="cs5ADD8C59">Explanation:	Matter added to current law appears in </span><span class="csE2DB38B2">bold italics.</span></p><p class="csC970676" style="tab-stops:left 14.4pt left 82.8pt;"><span class="cs5ADD8C59">		Matter removed from current law appears [</span><span class="cs5D3E032C">in brackets and struckthrough.</span><span class="cs5ADD8C59">]</span></p><p class="csC970676" style="tab-stops:left 14.4pt left 82.8pt;"><span class="cs5ADD8C59">		Matter which is either (a) all new or (b) repealed and reenacted appears in regular type.</span></p><p class="csC970676" style="tab-stops:left 396pt;"><span class="csDD5E5F52">5Mar2026... 0541h	25-0059</span></p><p class="csC970676" style="tab-stops:left 396pt;"><span class="csDD5E5F52">	08/11</span></p><p class="cs95E872D0"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csDD5E5F52">STATE OF NEW HAMPSHIRE</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csE3E0FE0B">In the Year of Our Lord Two Thousand Twenty Five</span></p><p class="csC970676" style="tab-stops:left 396pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="csE0B838BE"><span class="csDD5E5F52">AN ACT	</span><a name="bkTitleDraft1"><span class="csDD5E5F52">relative to OHRV operation on certain highways within the town of Windsor.</span></a></p><p class="cs5CA3ADAD" style="tab-stops:left 396pt;"><span class="csDD5E5F52">&nbsp;</span></p><p class="cs41ED3027" style="tab-stops:left 396pt;"><span class="csE3E0FE0B">Be it Enacted by the Senate and House of Representatives in General Court convened:</span></p><p class="csF0A1D375"><span class="csDD5E5F52">&nbsp;</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">	</span><a name="Chapt1"></a><span class="csDD5E5F52">1 &nbsp;New Subparagraph; OHRV Operation on Certain Designated Highways. &nbsp;Amend RSA 215-A:10, IV by inserting after subparagraph (d) the following new subparagraph:</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">			(e)  The following sections of state highway may be designated for OHRV use: &nbsp;Windsor Road in Windsor from the Hillsborough town line to the intersection of Black Pond Road; Black Pond Road in Windsor from the intersection of Windsor Road to Miller Road. </span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">				(1) &nbsp;This use may be authorized by the town board of selectmen pursuant to RSA 215-A:15, and following a duly noticed public hearing advertised at least 14 days in advance in a public location in the city or town and notification to abutters by verified mail pursuant to RSA 21:53, with the approval of the department of transportation and the department of safety. </span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">				(2) &nbsp;The bureau, or its designee, shall sign any approved sections of highway for OHRV use. &nbsp;</span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">				(3) &nbsp;Following a duly noticed public hearing, except in the case of an emergency closure, such town board of selectmen may change the allowable usage of said highways by OHRVs by giving notification to the supervisor of the bureau and the department of transportation and removing any signs that no longer apply.</span><span class="cs640F44ED">?</span><span class="csDD5E5F52"> </span></p><p class="csF0A1D375" style="tab-stops:left 18pt left 36pt left 54pt left 72pt left 90pt;"><span class="csDD5E5F52">	</span><a name="Chapt2"></a><span class="csDD5E5F52">2 &nbsp;Effective Date. &nbsp;This act shall take effect 45 days after its passage.</span></p>        </main>
+</body>
+</html>

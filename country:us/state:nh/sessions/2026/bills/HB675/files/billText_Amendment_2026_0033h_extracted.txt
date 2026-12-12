@@ -1,0 +1,47 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-0033h
+Media Type: application/pdf
+
+================================================================================
+
+Rep.Rice,Hills.38
+January5,2026
+2026-0033h
+07/05
+FloorAmendmenttoHB675-FN-A-LOCAL
+1 Amend the bill by inserting after section 1 the following and renumbering the original section 2 to
+2 readas3:
+3
+4 2 New Section; Education; Miscellaneous Provisions; Limitation on Central Office
+5 Administrative Expenditures. Amend RSA 198 by inserting after section 20-d the following new
+6 section:
+7 198:20-eLimitationonCentralOfficeAdministrativeExpenditures.
+8 I. Notwithstanding any other provision of law to the contrary, beginning July 1, 2026, no
+9 schooldistrictshallexpendmorethan6percentofitstotalannualoperatingexpendituresoncentral
+10 officeadministrativefunctions.
+11 II. For purposes of this section, “central office administrative functions” shall include, but
+12 notbelimitedto,expendituresassociatedwith:
+13 (a) District-wideadministrationandgovernance;
+14 (b) Superintendentandassistantsuperintendentoffices;
+15 (c) Central office personnel, human resources, finance, accounting, legal,
+16 communications, and information technology services not directly assigned to an individual school;
+17 and
+18 (d) Other district-level overhead costs as defined by the department of education
+19 throughrules.
+20 III. Total annual operating expenditures shall include all general fund operating
+21 expenditures of the school district, excluding capital expenditures, debt service, and federally
+22 restrictedgrantfunds.
+23 IV. AschooldistrictexceedingthelimitationinparagraphIshallbeineligibletoreceiveany
+24 additional state aid increases in the subsequent fiscal year until the district demonstrates
+25 compliancewiththissection.
+26 V. The department of education shall adopt rules pursuant to RSA 541-A to implement this
+27 section, including uniform reporting standards to ensure transparency and consistency across school
+28 districts.
+
+FloorAmendmenttoHB675-FN-A-LOCAL
+-Page2-
+2026-0033h
+AMENDEDANALYSIS
+This bill establishes a tax cap for local school districts and limits school district expenditures on
+centralofficeadministrativefunctions.

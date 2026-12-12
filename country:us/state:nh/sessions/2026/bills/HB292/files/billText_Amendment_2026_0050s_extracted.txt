@@ -1,0 +1,82 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-0050s
+Media Type: application/pdf
+
+================================================================================
+
+Sen.Altschiller,Dist24
+January7,2026
+2026-0050s
+07/08
+FloorAmendmenttoHB292
+1 Amendthetitleofthebillbyreplacingitwiththefollowing:
+2
+3 ANACT relativetorevolvingloanfundsforschooldistricts.
+4
+5 Amend RSA 194:67 through 194:68 as inserted by section 2 of the bill by replacing it with the
+6 following:
+7
+8 194:67 LoanConditions.
+9 I. Funding under the school district adequacy revolving loan fund shall be available to any
+10 school district that makes a request and receives approval from the commissioner of the department
+11 ofeducation,thestatetreasurer,andthejointfiscalcommitteeofthegeneralcourt.
+12 II. Interest rates for fundingreceived under theschool district adequacyrevolvingloan fund
+13 shallbedeterminedbythestatetreasurer,butshallbenolowerthantheeffectivefederalfundsrate
+14 (EFFR)publishedbytheFederalReserveBankofNewYork.
+15 III. Funds received under the school district adequacy revolving loan fund may be used to
+16 fulfill the obligations under a revenue anticipation note or tax anticipation note, but no school
+17 district shall receive funds if they would still have an outstanding obligation under a revenue
+18 anticipationnoteorataxanticipationnote.
+19 IV. No school district shall apply for loans under the school district adequacy revolving loan
+20 fundformorethan3consecutiveacademicyears.
+21 V. No school may submit a new application for funds under the school district adequacy
+22 revolvingloanfundafterJune30,2030.
+23 194:68 ConditionforAcceptance.
+24 I. School districts shall report monthly deficit, status, cash flows, outside audits, and the
+25 state of any outstanding audits to the legislative budget assistant of the general court, the state
+26 treasurer, the commissioner of the department of education, the commissioner of the department of
+27 revenue administration, the governor, the president of the senate, and the speaker of the house of
+28 representatives.
+29 II. Any school district participating in this program shall place a question of whether to
+30 adopt the provision of RSA 32:5-b on the ballot at its next annual school district meeting, unless the
+31 schooldistricthasalreadyadoptedtheprovisionsofRSA32:5-b.
+
+FloorAmendmenttoHB292
+-Page2-
+1 III. Any school district within a school administrative unit that is comprised on 2 or more
+2 school districts and participates in the school district adequacy revolving loan fund shall place a
+3 question of whether to adopt the provisions of RSA 194-C:9-a on its local ballot at its next annual
+4 school district meeting, unless theschool district has alreadyadopted theprovisions of RSA194C:9-
+5 a.
+6 194:69 Default. A school district's failure to fulfill all of the obligations and conditions of this
+7 subdivisionshall constitute default. Notwithstanding any other provision of law to the contrary, the
+8 statetreasurershallorchestratethereturnofalloutstandingloanproceedsuntilthedefaultiscured
+9 andtheschooldistricthasrepaidtheloaninfull.
+10
+11 Amendthebillbyreplacingallaftersection3withthefollowing:
+12
+13 4 DepartmentofEducation;ETFRecipientDirective. AllrecipientsofETFfundsshallannually
+14 submittothedepartmentofeducationthefollowing:
+15 I. Amountinrevenuesbysource.
+16 II. Amountinexpendituresbycategory.
+17 III. Curricularpurchasesandvendoragreements.
+18 IV. Nutritionalrelatedexpenses.
+19 V. Attendanceandparticipationrecords.
+20 5 Repeals. Thefollowingshallberepealed:
+21 I. RSA 6:12, I(b)(411), relative to moneys received by the school district adequacy revolving
+22 loanfund.
+23 II. RSA 194:62 through RSA 194:69, relative to the school district adequacy revolving loan
+24 fund.
+25 III. RSA 198:39, V, relative to the use of education trust funds for the school district
+26 adequacyrevolvingloanfund.
+27 6 EffectiveDates.
+28 I. Section5ofthisactshalltakeeffectJuly1,2030.
+29 II. Theremainderofthisactshalltakeeffectuponitspassage.
+
+FloorAmendmenttoHB292
+-Page3-
+2026-0050s
+AMENDEDANALYSIS
+Thisbillestablishesarevolvingloanfund forschooldistricts andcreatesreportingrequirements
+forrecipientsofETFfunds.

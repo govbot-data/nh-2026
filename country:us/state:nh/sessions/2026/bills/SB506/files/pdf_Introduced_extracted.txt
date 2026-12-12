@@ -1,0 +1,143 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB506-FN-ASINTRODUCED
+2026SESSION
+26-2102
+05/08
+506-FN
+SENATEBILL
+ANACT relative to community engagement and work requirements under the state
+Medicaidprogram.
+SPONSORS: Sen. Pearl, Dist 17; Sen. Gray, Dist 6; Sen. Innis, Dist 7; Sen. Sullivan, Dist 18;
+Sen. Avard, Dist 12; Sen. McGough, Dist 11; Sen. Gannon, Dist 23; Sen. Lang,
+Dist 2; Sen. Murphy, Dist 16; Sen. Abbas, Dist 22; Rep. Moffett, Merr. 4; Rep. W.
+MacDonald,Rock.16
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill directs the department of health and human services to establish community
+engagement and work requirements under the New Hampshire granite advantage health care
+program, or the state's expanded Medicaid program, pursuant to authorization for such
+requirementsestablishedintheOneBigBeautifulBillActof2025,PublicLaw119-21.
+Thisbillisarequestofthedepartmentofhealthandhumanservices.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB506-FN-ASINTRODUCED
+26-2102
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Six
+ANACT relative to community engagement and work requirements under the state
+Medicaidprogram.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Hampshire Granite Advantage Health Care Program; Community Engagement and
+2 WorkRequirements. Amend2025,141:412toreadasfollows:
+3 141:412 New Hampshire Granite Advantage Health Care Program, [1115 Demonstration;
+4 RenewedApplicationtoCMS]CommunityEngagementandWorkRequirements.
+5 I. On or before[ January] December 1, 2026, or on an earlier date within 30 calendar
+6 days after publication of the federal application template, the department of health and
+7 human services shall [resubmit] submit to the Center for Medicare and Medicaid Services (CMS) [a
+8 Section 1115 demonstration waiver to the state Medicaid plan relative to enforcing] required
+9 documentation relative to implementing community engagement and work requirements as a
+10 condition of Granite Advantage eligibility in accordance with the One Big Beautiful Bill Act of
+11 2025, Public Law 119-21, Section 71119 (2025). Prior to submitting the [Section 1115 waiver]
+12 required documentation to CMS, the department shall submit the proposed [waiver] plan to
+13 implement community engagement and work requirements to the fiscal committee of the
+14 generalcourtfor[approval]review.
+15 II. Beginning November 1, 2025 and [annually] quarterly thereafter through December
+16 31, 2026, and then annually thereafter, the department shall provide a report regarding the
+17 status of the [waiver application] plan under review by CMS and implementation of the
+18 community engagement and work requirements [in RSA 126-AA:2, III] eligibility in accordance
+19 with Public Law 119-21, Section 71119 (2025), to the senate president, the speaker of the house
+20 ofrepresentatives,thesenateclerk,thehouseclerk,andthegovernor.
+21 2 New Hampshire Granite Advantage Health Care Program Established; Community
+22 Engagement and Work Requirements; Suspended. The provisions of RSA 126-AA:2, directly related
+23 to the community engagement and work requirements, shall be suspended for the duration of the
+24 federal community engagement and work requirements under Public Law 119-21, Section 71119
+25 (2025), as amended. If the federal community engagement and work requirements are subsequently
+26 eliminated, the commissioner of the department of health and human services shall immediately
+27 certifyinwritingtheremoval ofthesuspensiontothedirectoroftheofficeoflegislativeservices, the
+28 secretaryofstate,thesenatepresident,thespeakerofthehouseofrepresentatives,thesenateclerk,
+29 thehouseclerk,andthegovernor.
+
+SB506-FN-ASINTRODUCED
+-Page2-
+1 3 New Hampshire Granite Advantage Health Care Program Established. Amend RSA 126-
+2 AA:2,I(a)toreadasfollows:
+3 I.(a) The commissioner shall apply for any necessary waivers and state plan amendments to
+4 implement [a 5-year demonstration program beginning on January 1, 2019 to create] and
+5 administer the New Hampshire granite advantage health care program which shall be funded
+6 exclusively from non-general fund sources, including federal funds. The commissioner shall include
+7 in an application for the necessary waivers submitted to the Centers for Medicare and Medicaid
+8 Services (CMS) a waiver of the requirement to provide 90-day retroactive coverage and a state plan
+9 amendment allowing state and county correctional facilities to conduct presumptive eligibility
+10 determinations for incarcerated inmates to the extent provided under federal law. To receive
+11 coverage under the program, those individuals in the new adult group who are eligible for benefits
+12 shallchoosecoverageofferedbyoneofthemanagedcareorganizations(MCOs)awardedcontractsas
+13 vendors under Medicaid managed care, pursuant to RSA 126-A:5, XIX(a). The program shall make
+14 coverage available in a cost-effective manner and shall provide cost transparency measures, and
+15 ensure that patients are utilizing the most appropriate level of care. Cost effectiveness shall be
+16 achieved by offering cash incentives and other forms of incentives to the insured by choosing
+17 preferred lower cost medical providers. Loss of incentives shall also be employed. MCOs shall
+18 employreference-based pricing, cost transparency, and the use of incentives and loss of incentives to
+19 theMedicaidandnewlyeligiblepopulation. Forthepurposesofthissubparagraph,"reference-based
+20 pricing"meanssettingamaximumamountpayableforcertainmedicalprocedures.
+21 4 EffectiveDate. Thisactshalltakeeffectuponitspassage.
+
+LBA
+26-2102
+Revised1/28/26
+SB506-FN-FISCALNOTE
+ASINTRODUCED
+ANACT relative to community engagement and work requirements under the state
+Medicaidprogram.
+FISCALIMPACT: Thisbilldoesnotprovidefunding,nordoesitauthorizenewpositions.
+Estimated State Impact
+FY2026 FY2027 FY2028 FY2029
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+$37,500state; $62,500state; $407,800state;
+$407,800state;
+Expenditures* $1,017,892 $1,042,892 $250,000
+$250,000federal
+federal federal federal
+FundingSource(s) Generalfunds,federalfunds,GraniteAdvantageTrustFund
+Appropriations* $0 $0 $0 $0
+FundingSource(s) None
+*Expenditure=Costofbill *Appropriation=Authorizedfundingtocovercostofbill
+METHODOLOGY:
+This bill requires the Department of Health and Human Services to establish community
+engagement and work requirements under the Granite Advantage Health Care Program. The
+Department notes that the bill aligns state law with federal legislation, specifically HR 1, also
+known as the One Big Beautiful Bill Act and the Working Families Tax Cut. The federal
+legislation allows states to implement community engagement requirements through a state
+plan amendment, rather than through an 1115 waiver as previously required. The Department
+states that this approach is more flexible and less administratively burdensome than a waiver,
+and will be implemented more quickly. Finally, the Department notes that approximately $2.2
+million in federal grant funding will be available for computer systems costs. The Department
+received $1.9 million in December 2025 and anticipates that another $200,000 to $300,000 will
+soonbeavailable.
+ThetablebelowdepictstheDepartment'sprojectedexpenditures:
+FY26 FY27 FY28 FY29
+SystemsUpgrades, $980,392 $980,392 $200,000 Indeterminable
+ModificationsandMaintenance
+
+Memorandumof $0 $0 $357,800 $357,000
+UnderstandingwithNew
+HampshireEmployment
+Security
+CommunityOutreachEfforts $75,000 $125,000 $100,000 $100,000
+Total: $1,055,392 $1,105,392 $657,800 $457,000
+StateShare: $37,500 $62,500 $407,800 $407,800
+FederalShare: $1,017,892 $1,042,892 $250,000 $250,000
+AGENCIESCONTACTED:
+DepartmentofHealthandHumanServices

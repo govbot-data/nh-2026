@@ -1,0 +1,91 @@
+Title: 
+Official Title: 
+Source: versions - As Amended by the Senate
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB455-FN-ASAMENDEDBYTHESENATE
+03/05/2026 0836s
+2026SESSION
+26-2204
+05/08
+455-FN
+SENATEBILL
+ANACT relativetocoverageforGLP-1medicationunderthestateMedicaidplan.
+SPONSORS: Sen.Prentiss,Dist5
+COMMITTEE: HealthandHumanServices
+─────────────────────────────────────────────────────────────────
+AMENDEDANALYSIS
+This bill directs the department of health and human services to provide coverage for GLP-1
+medication under the state Medicaid plan if such medication is medically necessary for a patient
+basedoncertainhealthconditions.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB455-FN-ASAMENDEDBYTHESENATE
+03/05/2026 0836s 26-2204
+05/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Six
+ANACT relativetocoverageforGLP-1medicationunderthestateMedicaidplan.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 New Section; State Medicaid Plan; GLP-1 Medication. Amend RSA 167 by inserting after
+2 section3-mthefollowingnewsection:
+3 167:3-n StateMedicaidPlan;GLP-1Medication.
+4 I. Medical assistance under the state Medicaid plan shall include coverage for GLP-1
+5 medication if a health care provider licensed in the state of New Hampshire has determined that
+6 such medication is medically necessary for the patient and the patient meets one or more of the
+7 following:
+8 (a) BMIgreaterthanorequalto30kg/m²(obesity);or
+9 (b) BMI greater than or equal to 27 kg/m² with at least one weight-related comorbidity,
+10 including:
+11 (1) Type2diabetes.
+12 (2) Hypertension.
+13 (3) Dyslipidemia.
+14 (4) Obstructivesleepapnea.
+15 (5) Cardiovasculardisease.
+16 (6) Prediabetes.
+17 (7) Metabolicdysfunctionassociatedsteatoticliverdisease.
+18 II. The department of health and human services shall submit to CMS any amendment to
+19 thestateMedicaidplannecessaryforimplementationnolaterthanJanuary1,2027.
+20 2 EffectiveDate. Thisactshalltakeeffect60daysafteritpassage.
+
+LBA
+26-2204
+04/10/2026
+SB455-FN-FISCALNOTE
+ASAMENDEDBYTHESENATE(AMENDMENT#2026-0836s)
+ANACT relativetohealthplancoverageofGLP-1medications.
+FISCALIMPACT: Thisbilldoesnotprovidefunding,nordoesitauthorizenewpositions.
+Estimated State Impact
+FY2026 FY2027 FY2028 FY2029
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+$2million $4.3million $4.7million
+generalfunds; generalfunds; generalfunds;
+Expenditures* $0
+$6.5million $14.4million $15.9million
+federalfunds federalfunds federalfunds
+FundingSource(s) Generalfunds,matchingfederalMedicaidfunds
+Appropriations* $0 $0 $0 $0
+FundingSource(s) None
+*Expenditure=Costofbill *Appropriation=Authorizedfundingtocovercostofbill
+METHODOLOGY:
+This bill requires the state Medicaid program to cover GLP-1 medications if determined
+medically necessary and if the patient meets certain criteria. The bill requires the Department
+of Health and Human Services to submit any necessary waiver requests to the federal Centers
+for Medicare and Medicaid Services by January 1, 2027, which the Department takes to mean
+that coverage for such medications will begin approximately on that date. The Department
+notes that utilization of GLP-1 drugs for weight loss has significantly increased in recent years.
+The Department assumes the bill will result in an expenditure increase of approximately $8.5
+millionin total funds in thesecond half of FY27 (of which $2 millionwill be statefunds and $6.5
+millionwillbefederalfunds),$18,700,000inFY28($4.3millionstate,$14.4millionfederal),and
+$20.6 million in FY29 ($4.7 million state, $15.9 million federal). These calculations do not
+include the state share of additional administration margin or premium tax that are included in
+themanagedcarecontractcapitationrates.
+AGENCIESCONTACTED:
+DepartmentofHealthandHumanServices

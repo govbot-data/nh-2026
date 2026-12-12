@@ -1,0 +1,126 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB591-FN-ASINTRODUCED
+2026SESSION
+26-2169
+06/09
+591-FN
+SENATEBILL
+ANACT allowingutilitycompaniestoownorbuildgenerationfacilities.
+SPONSORS: Sen. Avard, Dist 12; Sen. Lang, Dist 2; Sen. Pearl, Dist 17; Sen. Carson, Dist 14;
+Sen.Birdsell,Dist19;Rep.Notter,Hills.12
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill authorizes limited exceptions allowing electric distribution utilities to construct or own
+generationfacilitiesinNewHampshire,subjecttoapprovalbythepublicutilitiescommission.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB591-FN-ASINTRODUCED
+26-2169
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Six
+ANACT allowingutilitycompaniestoownorbuildgenerationfacilities.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Electric Utility Restructuring; Benefits for All Consumers. RSA 374-F:3, VI is repealed and
+2 reenactedtoreadasfollows:
+3 VI. Utility Ownership of Generation. Utilities shall not own or operate generation facilities
+4 orcontrolgenerationcapacity,exceptasprovidedinsubparagraphs(a)and(b):
+5 (a) A utility may continue to own generating facilities or power supply resources that
+6 were in operation on January 1, 1996, to the extent previously authorized by the commission for
+7 purposes of system reliability or recovery of stranded costs during the transition to a competitive
+8 market.
+9 (b) An electric distribution utility may, with the approval of the public utilities
+10 commission,own,build,oroperateelectricgenerationfacilitieslocatedinNewHampshire,subjectto
+11 thefollowingconditions:
+12 (1) Nosinglefacilityshallexceedanameplatecapacityof400megawatts.
+13 (2) The commission shall approve such ownership or construction only upon a
+14 findingthatitservesthepublicinterestandprovidesbenefitstoratepayersandtaxpayers.
+15 (3) The commission may authorize long-term power purchase or sale agreements
+16 relatedtosuchfacilities,fortermsnotexceeding20years.
+17 (4) The utility shall comply with all applicable state and federal permitting and
+18 environmentalrequirements.
+19 2 New Paragraph; Purpose. Amend RSA 374-F:1 by inserting after paragraph III the following
+20 newparagraph:
+21 IV. It is hereby declared to be the policy of the state of New Hampshire to permit limited
+22 reentry by electric utilities into the generation market, under the oversight of the public utilities
+23 commission, when such action demonstrably serves the long-term interests of ratepayers and
+24 taxpayers,ensuresenergyreliability,andsupportsthestate’seconomicvitality.
+25 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+LBA
+26-2169
+Revised12/26/25
+SB591-FN-FISCALNOTE
+ASINTRODUCED
+ANACT allowingutilitycompaniestoownorbuildgenerationfacilities.
+FISCALIMPACT: Thisbilldoesnotprovidefunding,nordoesitauthorizenewpositions.
+Estimated State Impact
+FY2026 FY2027 FY2028 FY2029
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Indeterminable Indeterminable Indeterminable
+Increase Increase Increase
+$277,000+ $930,000+ $930,000+
+Expenditures* $0
+Indeterminable Indeterminable Indeterminable
+Increase(State Increase(State Increase(State
+UtilityCosts) UtilityCosts) UtilityCosts)
+UtilityAssessmentsperRSA363-A:1,GeneralFund,HighwayFundand
+FundingSource(s)
+VariousAgencyFunds
+Appropriations* $0 $0 $0 $0
+FundingSource(s) None
+*Expenditure=Costofbill *Appropriation=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2026 FY2027 FY2028 FY2029
+CountyRevenue $0 $0 $0 $0
+CountyExpenditures $0 Indeterminable Indeterminable Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalExpenditures $0 Indeterminable Indeterminable Indeterminable
+METHODOLOGY:
+This bill authorizes limited exceptions allowing electric distribution utilities to own, build, or
+operateelectricgenerationfacilitieslocatedinNewHampshire,subjecttoapprovalbythePublic
+Utilities Commission, and declares it state policy to permit limited reentry by utilities into the
+generation market when such action serves the public interest and provides benefits to
+ratepayersandtaxpayers.
+The Department of Energy states this bill would increase the Department’s workload related to
+review of utilitypetitions seekingapproval to own, build, or operateelectric generation facilities.
+
+The Department indicates it would require specialized consulting expertise to evaluate proposed
+projectsandassesswhethertheyservethepublicinterestandprovidebenefitstoratepayersand
+taxpayers. The Department estimates consulting costs would range from $150,000 to $250,000
+per petition and states these costs would be paid by the petitioning utility through a special
+assessment. As a result, the Department reports no direct impact to state funds; however,
+increased utility costs would ultimately be recoverable from ratepayers. The Department
+further notes that the State of New Hampshire represents approximately 1% of electric sales
+statewide, and any increase in electric rates would result in higher state utility costs, which are
+indeterminable. Lastly, county and local governments may experience increased electric costs
+resultingfromfutureratechanges. Thefiscalimpactisindeterminable.
+The Public Utilities Commission states this bill would significantly increase the Commission’s
+workload. To carry out these responsibilities, the Commission indicates additional staffing
+wouldberequired. TheCommissionestimatestheneedforUtilityAnalystpositionswouldramp
+up over time, with 1 position in FY 2027, 2 positions in FY 2028, and 3 positions in FY 2029, as
+utilityfilingsandassociatedregulatoryoversightincrease. Inaddition,theCommissionstatesit
+would require additional legal staff. The Commission estimates the need for 2 Lawyer III
+positions and 2 Lawyer IV positions beginning in FY 2027 and continuing in subsequent fiscal
+years.
+PositionsRequestedbyPUC FY2027 FY2028 FY2029
+UtilityAnalysts(13-1190MiscellaneousBusiness $127,000 $266,000 $420,000
+OperationsSpecialist-5)1xFY2027,2xFY2028and
+3xinFY2029
+LawyerIII(23-1010LawyersandJudicialLawClerks-3)x2 $236,000 $248,000 $260,000
+LawyerIV(23-1010LawyersandJudicialLawClerks-4)x2 $254,000 $266,000 $280,000
+TotalSalary,BenefitsandOperatingExpenses $617,000 $780,000 $960,000
+AGENCIESCONTACTED:
+DepartmentofEnergyandPublicUtilitiesCommission

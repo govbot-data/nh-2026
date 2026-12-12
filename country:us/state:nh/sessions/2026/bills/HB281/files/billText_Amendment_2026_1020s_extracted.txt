@@ -1,0 +1,22 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1020s
+Media Type: application/pdf
+
+================================================================================
+
+SenateElectionLawandMunicipalAffairs
+March3,2026
+2026-1020s
+07/05
+AmendmenttoHB281
+1 AmendRSA657:15,IIIasinsertedbysection1ofthebillbyreplacingitwiththefollowing:
+2
+3 III. Candidates whose names appear on the ballot for statewide office and persons bearing a
+4 notarized request from candidates whose names appear on the ballot for statewide office may obtain
+5 a statewide list of absentee voter applicants, excluding voters who have presented to the supervisors
+6 of the checklist valid protective orders pursuant to RSA 173-B from the secretary of state.
+7 Information on the statewide absentee voter list shall be limited to voter name and address where
+8 registered, voter ID number, voter's party, the type of election the absentee ballot was requested in,
+9 the date the absentee ballot was requested, the date the absentee ballot was sent or handed to the
+10 voter,andthedatethattheabsenteeballotenvelopewasreturned.

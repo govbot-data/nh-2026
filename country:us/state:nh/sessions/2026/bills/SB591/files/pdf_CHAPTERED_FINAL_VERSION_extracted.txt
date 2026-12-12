@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - CHAPTERED FINAL VERSION
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+CHAPTER108
+SB591-FN-FINALVERSION
+03/05/2026 0779s
+2026SESSION
+26-2169
+06/09
+591-FN
+SENATEBILL
+ANACT relativetoelectricutilityinvestmentindistributedenergyresources.
+SPONSORS: Sen.Avard,Dist12;Sen.Lang,Dist2;Sen.Pearl,Dist17;Sen.Carson,Dist14;Sen.
+Birdsell,Dist19;Rep.Notter,Hills.12
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+AMENDEDANALYSIS
+This bill amends certain standards governing electric utility investment in distributed energy
+resources.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+CHAPTER108
+SB591-FN-FINALVERSION
+03/05/2026 0779s 26-2169
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Six
+ANACT relativetoelectricutilityinvestmentindistributedenergyresources.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 108:1 ElectricUtilityInvestmentinDistributedEnergyResources. AmendRSA374-G:4,II-IIItoread
+2 asfollows:
+3 II. Distributedelectric generation ownedby or receivinginvestments from anelectric utility under
+4 this section shall be limited to a cumulative maximum in megawatts of [6]10percent of the utility's total
+5 distributionpeakloadinmegawatts. Thislimitationshallnotapplyto[front-of-meter]energystorage[, the
+6 energystoragepilotapprovedbycommissionordernumber26,209,]ordemandresponse.
+7 [III. In addition, once the cumulative generation authorized under this chapter for a given public
+8 utility reaches 3 percent of the utility's total distribution peak load in megawatts, then that utility shall not
+9 be allowed to add any additional non-renewable generation under this chapter, until the cumulative
+10 renewable generation installed pursuant to this chapter, as a percentage of total generation installed
+11 pursuant to this chapter, shall equal or exceed twice the sum of the then-applicable percentage
+12 requirementsforclassIandclassIIunderRSA362-F:3.]
+13 108:2 Electric Utility Investment in Distributed Energy Resources; Authorization. Amend RSA 374-
+14 G:5,II(h)toreadasfollows:
+15 (h) Whether the expected value of the economic benefits,directandindirect, of the
+16 investment to the utility's ratepayers over the life of the investment outweigh the economic costs to the
+17 utility'sratepayers.
+18 108:3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage. 108:
+Approved:May28,2026
+EffectiveDate:July27,2026

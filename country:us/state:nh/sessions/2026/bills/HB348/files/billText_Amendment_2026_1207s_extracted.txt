@@ -1,0 +1,130 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1207s
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SenateElectionLawandMunicipalAffairs
+March17,2026
+2026-1207s
+05/09
+AmendmenttoHB348
+1 Amendthebillbyreplacingallaftertheenactingclausewiththefollowing:
+2
+3 1 Aid to Assisted Persons; Who Entitled; Local Responsibility. Amend RSA 165:1 to read as
+4 follows:
+5 165:1 WhoEntitled;LocalResponsibility.
+6 I. Whenever a person in any town is poor and unable to support [himself, he] themselves,
+7 he or she shallberelievedandmaintained bytheoverseersofpublicwelfareofsuchtown[, whether
+8 or not he has residence there. For the purposes of this chapter the term "residence" shall have the
+9 samedefinitionasinRSA21:6-a]inaccordancewiththischapter.
+10 II. The local governing body, as defined in RSA 672:6, of every town and city in the state
+11 shalladoptwrittenguidelinesrelativetogeneralassistance. Theguidelinesshallinclude,butnotbe
+12 limitedto,thefollowing:
+13 (a) Theprocessforapplicationforgeneralassistance.
+14 (b) The criteria for determining eligibility, which may require an individual to
+15 provideproofofresidencypriortobeingapprovedforsuchassistance. Ifproofofresidency
+16 is required, acceptable proof shall include the documentation or attestation listed below,
+17 unless the welfare official identifies specific, substantiated evidence contradicting the
+18 documentationorattestation:
+19 (1) A current lease, car registration, utility bill, or any government or court
+20 issued document with an address matching the stated physical residency dated within the
+21 last60days.
+22 (2) Attestation on official agency letterhead, which includes the last date of
+23 contact,andissignedanddatedbyanauthorizedofficiallistedbelow:
+24 (A) Thewelfareofficial.
+25 (B) Astateorlocallawenforcementorfireofficial.
+26 (C) Anemergencymedicalservicesprovider.
+27 (D) Alocalthirdpartysocialservicesproviderhavinganexistingservice
+28 relationshipwiththeapplicant.
+29 (c) Theprocessforappealingadecisionrelativetothegrantingofgeneralassistance.
+30 (d) The process for the application of rents under RSA 165:4-b, if the municipality uses
+31 theoffsetprovisionsofRSA165:4-a.
+
+AmendmenttoHB348
+-Page2-
+1 (e) A statement that qualified state assistance reductions under RSA 167:82, VIII may
+2 be deemed as income, if the local governing body has permitted the welfare administrator to treat a
+3 qualifiedstateassistancereductionasdeemedincomeunderRSA165:1-e.
+4 (f) A statement describing the municipality’s policy for referring residency
+5 disputes to the inter-municipal hearing process pursuant to RSA 165:2-a when an
+6 applicant is believed to be a resident of another New Hampshire municipality or of a
+7 jurisdictionoutsideNewHampshire.
+8 III. Non-residents of the town or city who have left their town of origin due to
+9 domestic violence, stalking, sexual assault, or human trafficking shall not be disqualified
+10 duetoresidency.
+11 IV.(a) Upon adoption by the local governing body, the municipality shall establish
+12 financial standards, including allowable amounts for basic allowable costs, in its local
+13 welfare guidelines. Such standards shall reflect prevailing local market costs by
+14 household size. The municipality shall review such standards annually and adjust if
+15 necessary to reflect changes in local market costs. Such standards shall be based on
+16 objective cost information that is publicly available or issued by service providers or
+17 governmentalentities. Allowableamountsforpermanenthousingshallnotbeconstruedto
+18 govern temporary emergency housing assistance, which shall be evaluated using local or
+19 regional market rates applicable to available temporary emergency housing placements at
+20 thetimeoftheemergency.
+21 (b) Nothing in this paragraph or RSA 165:1-f shall be construed to prohibit the
+22 welfare official from authorizing, on a documented, case-by-case basis, a deviation as
+23 necessary to relieve a basic needs emergency or avert a more costly future need for
+24 assistance, provided that no less costly available alternative is sufficient. Any such
+25 deviation shall not be construed to create an entitlement and shall not be considered
+26 precedential.
+27 [III.]V. Whenever atownprovidesassistanceunderthis section,no suchassistanceshall be
+28 provideddirectlytoapersonorhouseholdintheformofcashpayments.
+29 2 New Section; Temporary EmergencyAssistance. Amend RSA165 byinserting after section 1-
+30 ethefollowingnewsection:
+31 165:1-f Temporary Emergency Assistance. The welfare official shall provide temporary
+32 emergency assistance for up to 6 days to individuals, as necessary to relieve a basic needs
+33 emergency. Such temporary assistance shall be provided to individuals temporarily in the town or
+34 city and for the purpose of obtaining proof of residency, completing an application to the
+35 municipalityoforigin,orcoordinatingwithsuchmunicipality. Ifthemunicipalityinitiatestheinter-
+36 municipal hearing process under RSA 165:2-a to determine residency and financial responsibility,
+37 temporary emergency assistance shall be extended until a final decision on residency or
+
+AmendmenttoHB348
+-Page3-
+1 responsibility is rendered by the hearing officer pursuant to RSA 165:2-a, III, provided the applicant
+2 remains in compliance with the municipality’s general assistance guidelines. The provision of
+3 temporary emergency assistance under this subdivision shall not, for local welfare purposes, be
+4 construedasestablishingresidencyinthemunicipalitywheretheassistanceisrendered.
+5 3 ExpenseofGeneralAssistance. AmendRSA165:2-atoreadasfollows:
+6 165:2-a ExpenseofGeneralAssistance.
+7 I. The financial responsibility for general assistance for assisted persons shall be the
+8 responsibilityofthetownorcityinwhichthepersonmakingapplication[resides]hasresidencefor
+9 local welfare purposes, as defined in RSA 165:1 and RSA 21:6-a, except as otherwise provided
+10 inRSA165:1-c.
+11 II. Whenever any town or city assists a person pursuant to this chapter who is
+12 believed to be a resident of another New Hampshire municipality or outside of New
+13 Hampshire,theassistingmunicipalityshall:
+14 (a) Contact the welfare official for the alleged municipality of residency to seek
+15 reimbursementforthecostsofrelievingandmaintainingtheapplicantperson;
+16 (b) Request the municipality of residency undertake ongoing relief and
+17 maintenance of the applicant pursuant to the municipality of residency’s welfare
+18 guidelines;or
+19 (c) Requestahearingtodeterminetheresidencyoftheassistedperson.
+20 III. Hearings conducted pursuant to subparagraph II(c) shall be conducted by an
+21 agreed-upon current or former welfare official of a third municipality, with the consent of
+22 such welfare official, or an attorney familiar with this chapter. The hearing shall be
+23 conducted according to the fair hearing provisions described by the welfare guidelines of
+24 the alleged municipality of residency, except that the hearing may be conducted by
+25 telephoneorvideoconferencebyagreementoftheparticipants.
+26 IV. If the hearing results in a determination that another municipality is
+27 responsible for providing the assistance, that municipality shall reimburse the assisting
+28 municipality for the costs of assistance previously rendered at the rate consistent with that
+29 municipality’swelfareguidelines,andshalleither:
+30 (a) Continue to reimburse the assisting municipality so long as the person
+31 remainsinneedofassistance;or
+32 (b) Undertake relief and maintenance of the assisted person according to that
+33 municipality’swelfareguidelines.
+34 4 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+AmendmenttoHB348
+-Page4-
+2026-1207s
+AMENDEDANALYSIS
+This bill enables municipalities to establish residency requirements for local assistance, requires
+short-term emergency aid while residency is verified, requires special consideration of individuals
+who have left their town of origin due to domestic or sexual violence, and establishes an
+administrativeprocessforresolvingfinancialresponsibilityamongmunicipalities.

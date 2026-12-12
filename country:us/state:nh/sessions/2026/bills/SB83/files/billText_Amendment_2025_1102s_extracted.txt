@@ -1,0 +1,33 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2025-1102s
+Media Type: application/pdf
+
+================================================================================
+
+SenateFinance
+March18,2025
+2025-1102s
+07/02
+AmendmenttoSB83-FN
+1 AmendRSA287-J:1,IIIasinsertedbysection4ofthebillbyreplacingitwiththefollowing:
+2
+3 III. “Gross video lottery revenue” means the total of all sums actually received by a VLT
+4 licensee from operation of video lottery terminals, minus the total of all sums actually paid out as
+5 winnings to patrons, less any free play paid to patrons. The maximum amount of free play that any
+6 onelicenseecandeductfromgrossvideolotteryrevenueshallbe12.5percentinanycalendaryear.
+7
+8 AmendRSA287-J:6,I-IIasinsertedbysection4ofthebillbyreplacingitwiththefollowing:
+9
+10 I. Each VLT licensee shall collect a sum equal to 32.5 percent of gross video lottery revenue
+11 fordistributionunderparagraphII.
+12 II.(a) Each licensee shall distribute 35 percent of the amount collected under paragraph I to
+13 charitable organizations with whom the licensee contracts on each licensed game date. Each VLT
+14 licenseemustcontractwith2licensedcharitableorganizationsforeachgamedate.
+15 (b) The remainder of the total amount collected by the licensee under paragraph I shall
+16 bepaidtothecommissionanddistributedasfollows:
+17 (1) 25percenttothespecialfund established underRSA284:21-jforuse as provided
+18 inthatsection;
+19 (2) 25 percent to the elderly-disabled-blind-deaf exemption reimbursement fund
+20 establishedunderRSA72:42-a;and
+21 (3) 50percenttothegeneralfund.

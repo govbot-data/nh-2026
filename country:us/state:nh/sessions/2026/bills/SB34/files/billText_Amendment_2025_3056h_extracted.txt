@@ -1,0 +1,34 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2025-3056h
+Media Type: application/pdf
+
+================================================================================
+
+Rep.Noble,Hills.2
+October27,2025
+2025-3056h
+07/05
+AmendmenttoSB34
+1 Amendthebillbyreplacingsection1withthefollowing:
+2
+3 1 MedicaidtoSchoolsProgram;ParentalConsentRequired. AmendRSA186-C:25,VIIandVIII
+4 toreadasfollows:
+5 VII. Beginning on September 1, 2018, the commissioner of the department of health and
+6 human services shall submit an annual report to the senate president, the speaker of the house of
+7 representatives, the chairpersons of the house and senate policy committees with
+8 jurisdiction over education, the chairpersons of the house and senate policy committees
+9 withjurisdictionoverhealthandhumanservices,andthechairpersonsofthehouseandsenate
+10 finance committees regarding the total cost of the Medicaid to schools program and the number of
+11 studentswhoreceivedservicesthroughtheprogramduringthepriorschoolyear.
+12 VIII. Written parental consent shall be obtained for each new service provided to a
+13 Medicaid enrolled child pursuant to RSA 200:27-a. For the purpose of this paragraph and
+14 RSA200:27-a,eachnew service shallmeaneachnew MedicaidInternational Classification
+15 ofDiseases(ICD)diagnosticcode.
+16 IX. The program shall terminate statewide if the federal government or state adopts any
+17 policycontrarytoapolicyrequiringparentalcontrolofallmedicalservicesprovidedtochildren. Ifa
+18 localschooldistrictadoptssuchacontrarypolicy,theprogramshallterminateforthatschoolonly.
+19
+20 Amendthebillbyreplacingsection3withthefollowing:
+21
+22 3 EffectiveDate. Thisactshalltakeeffectuponitspassage.

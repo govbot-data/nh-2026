@@ -1,0 +1,107 @@
+Title: 
+Official Title: 
+Source: versions - As Amended by the Senate
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SB591-FN-ASAMENDEDBYTHESENATE
+03/05/2026 0779s
+2026SESSION
+26-2169
+06/09
+591-FN
+SENATEBILL
+ANACT relativetoelectricutilityinvestmentindistributedenergyresources.
+SPONSORS: Sen. Avard, Dist 12; Sen. Lang, Dist 2; Sen. Pearl, Dist 17; Sen. Carson, Dist 14;
+Sen.Birdsell,Dist19;Rep.Notter,Hills.12
+COMMITTEE: EnergyandNaturalResources
+─────────────────────────────────────────────────────────────────
+AMENDEDANALYSIS
+This bill amends certain standards governing electric utility investment in distributed energy
+resources.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB591-FN-ASAMENDEDBYTHESENATE
+03/05/2026 0779s 26-2169
+06/09
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Six
+ANACT relativetoelectricutilityinvestmentindistributedenergyresources.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 1 Electric Utility Investment in Distributed Energy Resources. Amend RSA 374-G:4, II-III to
+2 readasfollows:
+3 II. Distributed electric generation owned by or receiving investments from an electric utility
+4 under this section shall be limited to a cumulative maximum in megawatts of [6] 10 percent of the
+5 utility'stotaldistributionpeakloadinmegawatts. This limitationshallnot applyto[front-of-meter]
+6 energy storage[, the energy storage pilot approved by commission order number 26,209,] or demand
+7 response.
+8 [III. In addition, once the cumulative generation authorized under this chapter for a given
+9 public utility reaches 3 percent of the utility's total distribution peak load in megawatts, then that
+10 utilityshall not be allowed to add anyadditional non-renewable generation under this chapter, until
+11 the cumulative renewable generation installed pursuant to this chapter, as a percentage of total
+12 generation installed pursuant to this chapter, shall equal or exceed twice the sum of the then-
+13 applicablepercentagerequirementsforclassIandclassIIunderRSA362-F:3.]
+14 2 ElectricUtilityInvestment inDistributed EnergyResources; Authorization. Amend RSA374-
+15 G:5,II(h)toreadasfollows:
+16 (h) Whether the expected value of the economic benefits, direct and indirect, of the
+17 investment to the utility's ratepayers over the life of the investment outweigh the economic costs to
+18 theutility'sratepayers.
+19 3 EffectiveDate. Thisactshalltakeeffect60daysafteritspassage.
+
+LBA
+26-2169
+4/6/26
+SB591-FN-FISCALNOTE
+ASAMENDEDBYTHESENATE(AMENDMENT#2026-0779s)
+ANACT allowingutilitycompaniestoownorbuildgenerationfacilities.
+FISCALIMPACT: Thisbilldoesnotprovidefunding.
+Estimated State Impact
+FY2026 FY2027 FY2028 FY2029
+Revenue $0 $0 $0 $0
+RevenueFund(s) None
+Indeterminable Indeterminable Indeterminable
+Increase Increase Increase
+Expenditures* $0 Indeterminable Indeterminable Indeterminable
+Increase(State Increase(State Increase(State
+UtilityCosts) UtilityCosts) UtilityCosts)
+UtilityAssessmentsperRSA363-A:1,GeneralFund,HighwayFundand
+FundingSource(s)
+VariousAgencyFunds
+Appropriations* $0 $0 $0 $0
+FundingSource(s) None
+*Expenditure=Costofbill *Appropriation=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2026 FY2027 FY2028 FY2029
+CountyRevenue $0 $0 $0 $0
+CountyExpenditures $0 Indeterminable Indeterminable Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalExpenditures $0 Indeterminable Indeterminable Indeterminable
+The Office of Legislative Budget Assistant is unable to provide a complete fiscal note for this
+bill, as amended, as it is awaiting information from the Public Utilities Commission. The
+Commission was originally contacted on 03/05/26 and again on 03/27/26 for a fiscal note
+worksheet. Whencompleted,arevisedfiscalnotewillbeforwardedtotheClerk'sOffice.
+METHODOLOGY:
+This bill authorizes limited exceptions allowing electric distribution utilities to invest in
+distributed energy resources, subject to approval by the Public Utilities Commission, and
+declares it state policy to permit such investments when such action serves the public interest
+andprovidesbenefitstoratepayersandtaxpayers.
+
+The Department of Energy states this bill would increase the Department’s workload related to
+review of utility petitions seeking approval to invest in distributed energy resources. The
+Department indicates it would require specialized consulting expertise to evaluate proposed
+projectsandassesswhethertheyservethepublicinterestandprovidebenefitstoratepayersand
+taxpayers. The Department estimates consulting costs would range from $150,000 to $250,000
+per petition and states these costs would be paid by the petitioning utility through a special
+assessment. As a result, the Department reports no direct impact to state funds; however,
+increased utility costs would ultimately be recoverable from ratepayers. The Department
+further notes that the State of New Hampshire represents approximately 1% of electric sales
+statewide, and any increase in electric rates would result in higher state utility costs, which are
+indeterminable. Lastly, county and local governments may experience increased electric costs
+resultingfromfutureratechanges. Thefiscalimpactisindeterminable.
+AGENCIESCONTACTED:
+DepartmentofEnergyandPublicUtilitiesCommission

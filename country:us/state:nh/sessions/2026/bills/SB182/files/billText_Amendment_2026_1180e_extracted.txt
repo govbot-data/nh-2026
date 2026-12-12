@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-1180e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+March12,2026
+2026-1180-EBA
+09/05
+EnrolledBillAmendmenttoSB182
+TheCommitteeonEnrolledBillstowhichwasreferredSB182
+ANACT relativetothematernalmortalityreviewcommittee.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoSB182
+This enrolled bill amendment amends the title to reflect the bill's contents and makes a
+grammaticalcorrection.
+EnrolledBillAmendmenttoSB182
+Amendthetitleofthebillbyreplacingitwiththefollowing:
+ANACT relativetothematernalmortalityreviewpanel.
+AmendRSA132:30,VI(b)asinsertedbysection3ofthebillbyreplacingline4withthefollowing:
+responsibleforthedisseminationofrecommendationstotheirrespectiveinstitutions

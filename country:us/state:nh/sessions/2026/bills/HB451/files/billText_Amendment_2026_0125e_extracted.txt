@@ -1,0 +1,24 @@
+Title: 
+Official Title: 
+Source: versions - Amendment: #2026-0125e
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+January15,2026
+2026-0125-EBA
+05/09
+EnrolledBillAmendmenttoHB451-FN
+TheCommitteeonEnrolledBillstowhichwasreferredHB451-FN
+ANACT establishingthepaintproductstewardshipprogram.
+Having considered the same, report the same with the following amendment, and the
+recommendationthatthebillasamendedoughttopass.
+FORTHECOMMITTEE
+__________________________________
+─────────────────────────────────────────────────────────────────
+ExplanationtoEnrolledBillAmendmenttoHB451-FN
+Thisenrolledbillamendmentmakesagrammaticalcorrection.
+EnrolledBillAmendmenttoHB451-FN
+AmendRSA149-M:65,VIIasinsertedbysection1ofthebillbyreplacingline1withthefollowing:
+VII. "Manufacturer"meansamanufacturerofapaintproductwhosells,offersforsale,or
